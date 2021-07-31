@@ -1,4 +1,9 @@
 
+## Table of Contents:
+
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
+
+
 
 # General:
 
@@ -41,6 +46,116 @@ Public opinion has a near zero affect on policy/law, except for the top 10% inco
 The wealthy turnout to vote at a rate of almost 99% while those making below $10,000 vote at a rate of 49%: http://www.vox.com/2014/10/24/7055091/class-and-turnout
 
 Supporters of a political party change their policy views “immediately and substantially” after that party switches its position on an issue, a sign that political elites could be shaping the opinions of voters. Findings call into question whether democracies genuinely represent the views of voters. (Nov 2020) https://academictimes.com/party-supporters-shift-views-to-match-partisan-stances/
+
+
+&#x200B;
+
+---
+
+&#x200B;
+
+# The problems/negatives of low-tax and "small government" policies:
+
+
+Lower taxes simply changes who pays for stuff. It switches it from the rich to the poor. Tax cuts are essentially a regressive tax: https://www.reddit.com/r/Economics/comments/4a4hzc/nobel_prize_economist_says_american_inequality/d0xmglb  
+
+*"Early stage capitalism is like the beginning of Monopoly, when everyone can afford to move around the board a couple of times and it seems basically fair because you don't often get completely screwed for landing on the wrong spot. Late stage capitalism is like the end of Monopoly, where no one can afford to move around the board because one guy already owns all the stuff."* - This can be counteracted with things like higher taxes on the rich, minimum wage, unions, welfare/social safety nets, etc..
+
+Einstein predicted the inequality we're currently plagued with in his article titled "Why Socialism": https://www.reddit.com/r/politics/comments/3jqwp8/americas_silentbutdeadly_billionaires_how_our/curoths
+
+Lack of mental illness treatment, law services for the poor https://www.youtube.com/watch?v=bJ4nKLhARqw
+
+Less money to pay for public infrastructure (safety & fuels economy), safety/anti-pollution regulations, education, life-saving research, programs that can end extreme poverty & homelessness and help the disabled and elderly.
+
+Long Run Impacts of Childhood Access to the Safety Net: http://www.nber.org/papers/w18535
+
+Example social services program for low income parents/kids that would never be done without government. Preventing long-term negative affects associated with childhood poverty: https://www.youtube.com/watch?v=bqAhCGW2Bvc&t=44m15s 
+
+In 1981 Ronald Reagan cut 1.46B out of the child nutrition budget, forcing schools to get rid of cooking equipment and replace lunches with cheap and simple processed foods. Fast food industries made contracts with schools in order to get children used to eating fast food. This severely negatively impacted public health and obesity. Source: Fed Up (2014) https://www.youtube.com/watch?v=71j8TPwkTQE 
+
+List of studies on the detrimental affects of poverty: https://www.youtube.com/watch?v=eyEP2H3QsII&t=12m2s
+
+Detriments of economic inequality: http://www.plymouth.gov.uk/plymouth_fairness_inequality.pdf 
+
+OECD study; income inequality actually hampers economic growth in some of the world’s wealthiest countries, while the redistribution of wealth via taxes and benefits doesn't: http://www.independent.co.uk/voices/comment/its-official-benefits-and-high-taxes-make-us-all-richer-while-inequality-takes-a-hammer-to-a-9914941.html - http://www.ibtimes.com/tax-cuts-poor-middle-class-not-rich-create-jobs-research-shows-1892251
+
+Political/economic policy is a major cause of economic inequality: http://www.hup.harvard.edu/catalog.php?isbn=9780674430006
+
+Economic benefits from various stimulus: https://i.imgur.com/XEwR4qk.jpg 
+
+Consequences of austerity: http://www.alternet.org/economy/paul-krugman-austerity-killing-world-economy - http://www.nytimes.com/2015/11/06/opinion/austeritys-grim-legacy.html
+
+Adam Smith criticized austerity in relation to the wealth gap of the 1% getting larger: https://www.youtube.com/watch?v=m4ylSG54i-A&t=1m24s 
+
+The notion that the private sector is more efficient generally is simply not empirically supportable: http://www.outsidethebeltway.com/is-government-inefficient/ 
+
+Privatization Benefits the 1%, While Public Services Benefit Everyone: http://thecontributor.com/public-beats-private-six-reasons-why
+
+The current state of economic inequality in America – https://www.youtube.com/watch?v=QPKKQnijnsM – https://i.imgur.com/0gqqMmN.png – by age: http://www.demos.org/blog/9/8/14/wealth-distributed-extremely-unevenly-within-every-age-group
+
+&#x200B;
+
+---
+
+&#x200B;
+
+
+
+
+
+
+
+
+
+
+&#x200B;
+
+---
+
+&#x200B;
+
+
+
+
+
+
+
+
+
+
+
+&#x200B;
+
+---
+
+&#x200B;
+
+
+
+
+
+
+
+
+
+
+
+
+
+&#x200B;
+
+---
+
+&#x200B;
+
+
+
+
+
+
+
+
+
 
 
 &#x200B;
