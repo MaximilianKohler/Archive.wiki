@@ -470,37 +470,3 @@ Zip code with most Obamacare enrollments votes republican: http://www.cnn.com/20
 
 &#x200B;
 
-
-
-
-
-
-
-
-
-
-
-
-&#x200B;
-
----
-
-&#x200B;
-
-
-
-
-
-
-
-
-
-
-
-
-&#x200B;
-
----
-
-&#x200B;
-
