@@ -31,12 +31,12 @@ a4tech 750bf, IE 1.1, 3.0, razer copperhead, diamondback 3g, DA, mx518, g5 or g5
 
 Of the ones I've tested recently (sensor performance rank only):
  
-* 1) MLT04, HT-M Hati 3360, G102/203, G403
+* 1.) MLT04, HT-M Hati 3360, G102/203, G403
 * 1.5) Model O. 
-* 2) FinalMouse 2015, DA4g
-* 3) KPM, Aurora
-* 4) 3366/g502, Avior/Naos 7k pre-firmware update that is said to have improved the mouse, but I had already returned mine so I couldn't test it.
-* 5) AM, FK, DA 3.5g, Rival, FK1
+* 2.) FinalMouse 2015, DA4g
+* 3.) KPM, Aurora
+* 4.) 3366/g502, Avior/Naos 7k pre-firmware update that is said to have improved the mouse, but I had already returned mine so I couldn't test it.
+* 5.) AM, FK, DA 3.5g, Rival, FK1
 
 
 ### Older info:
