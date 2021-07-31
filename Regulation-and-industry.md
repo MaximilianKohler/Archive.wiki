@@ -19,11 +19,11 @@
 * [[Cosmetics/makeup|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#cosmetics-makeup]]
 * [[Heavy metals|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#heavy-metals]]
 * [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
-* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
-* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
-* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
-* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
-* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
+* [[Pollution|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#pollution]]
+  * [[Air pollution|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#air-pollution]]
+    * [[Remedies|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#remedies]]
+  * [[Water pollution|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#water-pollution]]
+* [[Bottled water|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#bottled-water]]
 
 
 
