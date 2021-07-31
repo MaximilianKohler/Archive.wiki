@@ -1,13 +1,17 @@
+This stuff is way out of date. My text files are much larger. Maybe when I get time I'll update it. 
+
 
 ## Table of Contents:
 
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
 * [[Problems with low tax/small government|https://github.com/MaximilianKohler/Archive/wiki/Politics#the-problemsnegatives-of-low-tax-and-small-government-policies]]
+* [[Healthcare|https://github.com/MaximilianKohler/Archive/wiki/Politics#healthcare]]
+* [[Housing|https://github.com/MaximilianKohler/Archive/wiki/Politics#housing]]
+* [[Debunking some welfare myths|https://github.com/MaximilianKohler/Archive/wiki/Politics#debunking-some-welfare-myths]]
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
-
 
 
 
@@ -223,7 +227,7 @@ Food stamp fraud (lack of) – http://mediamatters.org/blog/2013/08/19/fox-misle
 
 &#x200B;
 
-##Regulation; the need for strong and well funded regulation:
+# Regulation; the need for strong and well funded regulation:
 
 See Upton Sinclair's book "The Jungle".
 
