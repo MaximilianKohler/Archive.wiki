@@ -9,6 +9,7 @@ This stuff is way out of date. My text files are much larger. Maybe when I get t
 * [[Housing|https://github.com/MaximilianKohler/Archive/wiki/Politics#housing]]
 * [[Debunking some welfare myths|https://github.com/MaximilianKohler/Archive/wiki/Politics#debunking-some-welfare-myths]]
 * [[Regulation|https://github.com/MaximilianKohler/Archive/wiki/Politics#regulation-the-need-for-strong-and-well-funded-regulation]]
+* [[Immigration|https://github.com/MaximilianKohler/Archive/wiki/Politics#immigration]]
 * [[Republican's relationship with facts|https://github.com/MaximilianKohler/Archive/wiki/Politics#republicans-relationship-with-facts]]
 
 
