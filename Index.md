@@ -1,2 +1,0 @@
-## Maximilian Kohler's archive. 
-
