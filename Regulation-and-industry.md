@@ -13,13 +13,17 @@
   * [[Flame retardants|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#flame-retardants]]
   * [[Teflon|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#teflon]]
   * [[Titanium Dioxide|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#titanium-dioxide]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
-
+* [[Plastic|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#plastic]]
+  * [[BPA|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#bpa]]
+  * [[Microplastics|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#microplastics]]
+* [[Cosmetics/makeup|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#cosmetics-makeup]]
+* [[Heavy metals|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#heavy-metals]]
+* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
+* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
+* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
+* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
+* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
+* [[Turmeric|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#turmeric]]
 
 
 
