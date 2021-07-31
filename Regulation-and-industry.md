@@ -2,6 +2,25 @@
 ## Table of Contents:
 
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+* [[My experiences|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#my-experiences]]
+* [[Corruption|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#corruption]]
+* [[FDA|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#fda]]
+* [[FAA|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#faa]]
+* [[EPA|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#epa]]
+* [[Finance|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#finance]]
+* [[Self-regulation|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#self-regulation]]
+* [[Toxic chemicals and other toxins|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#toxic-chemicals--other-toxins]]
+  * [[Flame retardants|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#flame-retardants]]
+  * [[Teflon|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#teflon]]
+  * [[Titanium Dioxide|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#titanium-dioxide]]
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#general]]
+
+
 
 
 # General:
@@ -30,19 +49,19 @@ Study finds that welders exposed to airborne manganese at estimated levels below
 
 
 
-# My experiences:
+## My experiences:
 FDA publicly lies about "no illnesses regarding these products (Prescript-Assist probiotic) have been reported to date". (2018): https://archive.fo/Tg30u 
 
 FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019): https://archive.fo/KRy7n  
 
 
 
-# Corruption:
+## Corruption:
 Post-Hurricane Harvey, NASA tried to fly a pollution-spotting plane over Houston. The EPA said no. | The key decision-maker was Honeycutt, known for his energy industry-friendly views on toxic chemicals and pollutants. (Mar 2019) https://www.latimes.com/local/california/la-me-nasa-jet-epa-hurricane-harvey-20190305-story.html 
 
 
 
-# FDA:
+## FDA:
 Clinical Trial Transparency:The FDA Should and Can Do More (2017): https://law.yale.edu/system/files/area/center/ghjp/documents/kapczynski_kim_fda_blueprint_commentary.pdf 
 
 FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019) https://archive.fo/KRy7n 
@@ -78,7 +97,7 @@ As of 2017, 3/4th of the FDA budget (approximately $700 million) is funded by th
 LASIK eye surgery should be taken off market, former FDA adviser says (Nov 2019) https://www.cbsnews.com/news/lasik-eye-surgery-retired-fda-adviser-says-procedure-should-be-taken-off-market/ "Essentially we ignored the data on vision distortions that persisted for years"
 
 
-# FAA: 
+## FAA: 
 
 FAA allows Boeing to regulate themselves, this resulted in incompetence and safety problems that lead to crashes and deaths: https://www.youtube.com/watch?v=rPY7KM8goGs
 
@@ -87,7 +106,7 @@ Boeing knew of 737 Max software error for a year before telling FAA https://www.
 Whistleblower says 737 factory was in chaos https://youtu.be/E-axI641oo8?t=1380
 
 
-# EPA: 
+## EPA: 
 
 EPA 28 years behind on chemicals review: http://america.aljazeera.com/articles/2014/6/27/epa-chemical-regulation.html 
 
@@ -101,7 +120,7 @@ E.P.A. Approved Toxic Chemicals for Fracking a Decade Ago, New Files Show. The c
 
 
 
-# Finance:
+## Finance:
 
 The Big Short 2015 shows the corruption, idiocy, self-centeredness, sociopathy and psychopathy, lack of regulation, etc. that lead to the housing market crash. 
 
