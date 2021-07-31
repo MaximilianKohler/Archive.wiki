@@ -2,11 +2,11 @@ Full archive: https://docs.google.com/document/d/19vNGyPbHPtcaTbIM2z6vUMJxZZD8rk
 
 **My reviews:** https://www.youtube.com/playlist?list=PLZ2riVNLJly0KG7Z8albMETEmbRB8bCzd
 
--
+
 
 **EDIT**: all the overclock.net links seem to be broken unfortunately. 
 
--
+
 
 **Current, up to date recommendations:**
 
@@ -16,7 +16,7 @@ Full archive: https://docs.google.com/document/d/19vNGyPbHPtcaTbIM2z6vUMJxZZD8rk
 
 **HT-M Hati 3360** is the best in every way as of 2020. 
 
-* Gaming mice and non-FPS games: https://old.reddit.com/r/MouseReview/comments/2xm4k2/gaming_mice_and_nonfps_games/ 
+* Gaming mice and non-FPS games: https://old.reddit.com/r/MouseReview/comments/2xm4k2/gaming_mice_and_nonfps_games/ - https://archive.ph/00AlJ 
 
 * Confidence in my testing abilities; sensor performance importance; admit to confirmation bias: ~~http://www.overclock.net/t/1531877/finalmouse-2015/2500_50#post_24432833~~
 
@@ -31,12 +31,12 @@ a4tech 750bf, IE 1.1, 3.0, razer copperhead, diamondback 3g, DA, mx518, g5 or g5
 
 Of the ones I've tested recently (sensor performance rank only):
  
-* 1. MLT04, HT-M Hati 3360, G102/203, G403
-* 1.5 Model O. 
-* 2. FinalMouse 2015, DA4g
-* 3. KPM, Aurora
-* 4. 3366/g502, Avior/Naos 7k pre-firmware update that is said to have improved the mouse, but I had already returned mine so I couldn't test it.
-* 5. AM, FK, DA 3.5g, Rival, FK1
+* 1) MLT04, HT-M Hati 3360, G102/203, G403
+* 1.5) Model O. 
+* 2) FinalMouse 2015, DA4g
+* 3) KPM, Aurora
+* 4) 3366/g502, Avior/Naos 7k pre-firmware update that is said to have improved the mouse, but I had already returned mine so I couldn't test it.
+* 5) AM, FK, DA 3.5g, Rival, FK1
 
 
 ### Older info:
