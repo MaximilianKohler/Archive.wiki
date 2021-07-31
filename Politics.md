@@ -8,10 +8,9 @@ This stuff is way out of date. My text files are much larger. Maybe when I get t
 * [[Healthcare|https://github.com/MaximilianKohler/Archive/wiki/Politics#healthcare]]
 * [[Housing|https://github.com/MaximilianKohler/Archive/wiki/Politics#housing]]
 * [[Debunking some welfare myths|https://github.com/MaximilianKohler/Archive/wiki/Politics#debunking-some-welfare-myths]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Politics#general]]
+* [[Regulation|https://github.com/MaximilianKohler/Archive/wiki/Politics#regulation-the-need-for-strong-and-well-funded-regulation]]
+* [[Republican's relationship with facts|https://github.com/MaximilianKohler/Archive/wiki/Politics#republicans-relationship-with-facts]]
+
 
 
 
@@ -314,7 +313,7 @@ Bank regulation problems; regulatory capture; regulatory system is understaffed 
 &#x200B;
 
 
-##Immigration: 
+# Immigration: 
 
 http://openborders.info
 
@@ -375,7 +374,7 @@ Canada proportionally has many more immigrants than the US: https://www.reddit.c
 &#x200B;
 
 
-## Republicans' relationship with facts:
+# Republicans' relationship with facts:
 
 Republican House rep David Brumbaugh: “If we take care of the morality, God will take care of the economy,” http://news.nationalpost.com/news/world/oklahoma-only-needs-a-signature-from-its-governor-to-revoke-licenses-of-doctors-that-perform-abortions 
 
