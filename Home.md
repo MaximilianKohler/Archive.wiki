@@ -8,7 +8,7 @@ See page list on the side.
 
 My blog index: https://maximiliankohler.blogspot.com/p/blog-page.html
 
-My general goals:<br>
+**My general goals**:<br>
 Copied from a recent discussion. 
 > My memory is extremely poor due to my poor health, and I haven't been thinking about things like that because it's largely useless until I'm at the point where I can actually do it. I've been focusing on finding stool donors. I have some extra time today though, so I've thought on it a bit. But my brain function is poor.
 > 
