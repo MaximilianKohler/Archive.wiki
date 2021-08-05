@@ -586,6 +586,8 @@ Is wasteful: https://archive.fo/66GXg
 
 Wasteful and contaminated: https://archive.fo/WvPzB 
 
+Bottled water is 3,500 times worse for the environment than tap water, say scientists (2021) https://www.euronews.com/green/2021/08/05/bottled-water-is-3-500-times-worse-for-the-environment-than-tap-water-say-scientists
+
 High levels of arsenic in bottled water sold at Whole Foods, Target, Walmart, study says (June 2019) https://www.usatoday.com/story/money/food/2019/06/20/penafiel-starkey-water-sold-target-whole-foods-has-high-arsenic/1513176001/ - https://www.consumerreports.org/water-quality/arsenic-in-some-bottled-water-brands-at-unsafe-levels/
 
 
