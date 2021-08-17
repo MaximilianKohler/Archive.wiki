@@ -87,9 +87,9 @@ We at PropOrNot have thus far identified over 200 websites that reliably echo Ru
 
 Fox News is intentional misinformation, anti-intellectualism, lies, malicious distortion, ignorant, belligerent, bigoted, spreading of irrational fear, for the purpose of propaganda.
 
-Summary post: https://archive.is/5LFXr 
+Summary comment: https://archive.is/5LFXr 
 
-Summary comment: https://archive.fo/ecwyn 
+Summary comment 2: https://archive.fo/ecwyn 
 
 https://old.reddit.com/r/FoxFiction/ 
 
