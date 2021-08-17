@@ -3,7 +3,82 @@ I'll add more when I get the time.
 
 ## Table of Contents:
 
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Media#General]]
+  * [[Censorship|https://github.com/MaximilianKohler/Archive/wiki/Media#Censorship]]
+  * [[Fake News Sites|https://github.com/MaximilianKohler/Archive/wiki/Media#Fake-News-Sites]]
 * [[Fox News|https://github.com/MaximilianKohler/Archive/wiki/Media#Fox-news]]
+
+
+
+
+# General:
+
+## Censorship:
+
+Great breakdown on free speech, state censorship, corporate censorship, the first amendment, and reasons for the left-wing to be anti-censorship: https://www.youtube.com/watch?v=UNtdXdALsTQ 
+
+
+Tactical framing (focus on partisanship/politics of an issue rather than the specifics/substance): https://www.youtube.com/watch?v=UpqFaf8vQfk 
+
+
+Study links U.S. political polarization to TV news deregulation following Telecommunications Act of 1996: https://archive.ph/wip/tVvRC
+
+Media bias comparison chart: https://www.allgeneralizationsarefalse.com/media-bias-chart-3-1-minor-updates-based-constructive-feedback/ - moved to: https://www.adfontesmedia.com/interactive-media-bias-chart-2/ 
+
+https://mediabiasfactcheck.com/sources-for-review/ 
+
+
+90% of American media controlled by 6 corporations.
+
+https://www.businessinsider.com/these-6-corporations-control-90-of-the-media-in-america-2012-6
+
+https://fortune.com/longform/media-company-ownership-consolidation/
+
+https://www.pbs.org/independentlens/democracyondeadline/mediaownership.html
+
+
+Comparison of liberal vs conservative news feeds; exposing the bubbles people live in: http://graphics.wsj.com/blue-feed-red-feed/ 
+
+The science of protecting people's feelings: why we pretend all opinions are equal: http://www.washingtonpost.com/news/energy-environment/wp/2015/03/10/the-science-of-protecting-peoples-feelings-why-we-pretend-all-opinions-are-equal/
+
+As Democratic Voters Shift Left, ‘Liberal Media’ Keep Shifting Right: http://fair.org/home/as-democratic-voters-shift-left-liberal-media-keep-shifting-right/ 
+
+Krystal Ball and Saagar Enjeti discuss reasons for media bias (including bias against Sanders in 2019): https://www.youtube.com/watch?v=j6Ia02L1qQo&t=2s 
+
+We in the media suck because we have rewarded their (GOP) rampant dishonesty and buffoonery with nonstop news coverage. Which, of course, has encouraged more dishonesty and buffoonery: https://www.washingtonpost.com/opinions/lessons-learned/2015/10/29/7d23d98e-7e78-11e5-b575-d8dcfedb4ea1_story.html 
+
+GOP's defense when getting fact-checked is accusations of "liberal media bias". Dems do not do the same thing when asked hard questions. GOP CNBC debate; "gotcha questions": https://archive.ph/wip/Us1t2 
+
+How the media has helped normalize the GOP crazy: https://archive.ph/wip/DaZae 
+
+Summary/comparison of news channels: https://archive.ph/wip/uwX0k 
+
+Credder.com - review site for news media. AMA: https://archive.ph/wip/96WEr 
+
+Multiple: https://archive.is/M5XAg 
+
+
+
+
+## Fake news sites:
+
+NYT covers fake news on facebook during 2016 election: http://www.nytimes.com/2016/11/15/opinion/mark-zuckerberg-is-in-denial.html 
+
+Denver Post showing an example of fake site called "Denver Guardian": http://www.denverpost.com/2016/11/05/there-is-no-such-thing-as-the-denver-guardian/ 
+
+Reddit user's list of fake sites: https://archive.ph/7ApK4 
+
+BuzzFeed News identified more than 100 pro-Trump websites being run from a single town in the former Yugoslav Republic of Macedonia: https://www.buzzfeed.com/craigsilverman/how-macedonia-became-a-global-hub-for-pro-trump-misinfo 
+
+Fake news outperformed real news on facebook in final months of 2016 election: https://www.buzzfeed.com/craigsilverman/viral-fake-election-news-outperformed-real-news-on-facebook 
+
+Facebook fake-news writer: ‘I think Donald Trump is in the White House because of me’ https://www.washingtonpost.com/news/the-intersect/wp/2016/11/17/facebook-fake-news-writer-i-think-donald-trump-is-in-the-white-house-because-of-me
+
+We at PropOrNot have thus far identified over 200 websites that reliably echo Russian propaganda: http://www.propornot.com/p/the-list.html 
+
+
+
+
 
 
 
