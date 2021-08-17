@@ -8,7 +8,7 @@ I'll add more when I get the time.
 
 
 
-#Fox News:
+# Fox News:
 
 Fox News is intentional misinformation, anti-intellectualism, lies, malicious distortion, ignorant, belligerent, bigoted, spreading of irrational fear, for the purpose of propaganda.
 
