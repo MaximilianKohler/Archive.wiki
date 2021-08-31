@@ -2,9 +2,13 @@ I've been on reddit for over a decade now. Reddit has become a cesspool of heavi
 
 Abuse multireddit: https://web.archive.org/web/20210710055446/https://old.reddit.com/user/maximiliankohler/m/abuse/
 
-Summary thread that links out to much more:
+[Reveddit.com](https://www.reveddit.com/) - created by /u/rhaksw 
 
-[Link showing admins are behind it] comming soon. 
+Summary thread that links out to much more: https://web.archive.org/web/20210223233517/https://old.reddit.com/r/technology/comments/apu3oz/with_the_recent_chinese_company_tencent_in_the/ - https://archive.ph/jlSHZ 
+
+/u/Kavster92 describes the same degradation of comment quality 2/21/2019: https://archive.fo/ze7Oi#selection-2549.0-2549.1 
+
+[**Link showing admins are behind it**] comming soon. 
 
 Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there should be no posts here where users are showing off any bans from any other community". https://web.archive.org/web/20210831110123/https://old.reddit.com/r/WatchRedditDie/comments/pen9rn/removed_as_wrd_moderator_by_admins/ - https://archive.ph/ZN7I0 
 
@@ -14,11 +18,11 @@ Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there 
 
 ## Table of Contents:
 
-* [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit]]
-* [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit]]
-* [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit]]
-* [[Mod abuse|https://github.com/MaximilianKohler/Archive/wiki/Reddit]]
-
+* [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddits-promises--reneging]]
+* [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit#subreddit-bans--quarantines]]
+* [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit#other-problematic-admin-behavior]]
+* [[Mod abuse|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
+* [[Astroturfing|https://github.com/MaximilianKohler/Archive/wiki/Reddit#astroturfing]]
 
 
 
@@ -96,6 +100,86 @@ Admins always ignore critical questions about moderator abuse, subreddit banning
 05/16/2020: The admins are telling mods of multiple subs that all criticism and discussion of the powermods of this site is now banned. Mods are being explicitly told they must delete this type of rule-abiding content. https://web.archive.org/web/20210831115151/https://old.reddit.com/r/undelete/comments/gkk1ju/the_admins_are_telling_mods_of_multiple_subs_that/ - https://archive.ph/p9ZoI 
 
 06/15/2021: Limiting Access to Removed and Deleted Post Pages https://web.archive.org/web/20210615071242/https://old.reddit.com/r/changelog/comments/nzvq2t/limiting_access_to_removed_and_deleted_post_pages/ - https://archive.ph/lOcXm 
+
+
+
+
+# Mod abuse:
+
+Should moderators provide removal explanations? Analysis of 32 million Reddit posts finds that providing a reason why a post was removed reduced the likelihood of that user having a post removed in the future. (Nov 2019) https://shagunjhaver.com/files/research/jhaver-2019-transparency.pdf - https://web.archive.org/web/20201112020244/https://shagunjhaver.com/files/research/jhaver-2019-transparency.pdf 
+
+First mention of Moderator Guidelines: https://web.archive.org/web/20181128060334/https://old.reddit.com/r/modnews/comments/5y33op/updating_you_on_modtools_and_community_dialogue/ - https://archive.ph/wip/Zs6VA - https://old.reddit.com/help/healthycommunities/ - https://archive.fo/DFGhm 
+https://web.archive.org/web/20180517120510/https://www.redditinc.com/policies/moderator-guidelines
+https://web.archive.org/web/20180512120236/https://old.reddit.com/help/healthycommunities/ 
+
+Dear admins, thanks a lot for the mod guidelines! Now when can we expect to see them enforced? https://web.archive.org/web/20210831122927/https://old.reddit.com/r/ModSupport/comments/6a5lnl/dear_admins_thanks_a_lot_for_the_mod_guidelines/ - Text from deleted OP: http://archive.fo/eVMAs
+
+List of mod abuse (/r/modnews comment): https://archive.fo/BVjWE 
+
+Information sharing severely limited by mods on reddit (/r/bestof comment): https://archive.fo/eCglw - mentioning mod activity gets your comment removed. "How ironic that my comment explaining how mods restrict this kind of content all over reddit was removed by a mod": https://web.archive.org/web/20210831123327/https://old.reddit.com/r/bestof/comments/a8iijc/poweruser_upoppinkream_explains_why_she_spends_a/eccvp4n/?context=1 - https://archive.ph/wip/YIZ9v
+
+Front page thread with virtually every comment agreeing. /r/adviceanimals in 2016, and it's only gotten worse since then: https://web.archive.org/web/20210831123814/https://old.reddit.com/r/AdviceAnimals/comments/4m8kii/the_inmates_are_truly_running_the_asylum/ - https://archive.fo/9zNrX 
+
+More in 2019: https://archive.fo/hmQ0x - https://archive.fo/I3hDx - https://archive.fo/E7t1x 
+
+2021: https://web.archive.org/web/20210322035035/https://old.reddit.com/r/unpopularopinion/comments/m0uv62/most_reddit_mods_will_just_ban_you_if_they_dont/ - https://archive.ph/wip/qIQ2h - removed: https://archive.fo/wip/JdyMJ 
+
+Reddit mod censorship (/r/worldnews comment 2014): https://web.archive.org/web/20210831124232/https://old.reddit.com/r/worldnews/comments/21x7lf/new_leaks_show_nsa_gchq_infiltrating_private/cghp8mz/ - https://archive.fo/y2VGn 
+
+Jan 2019, Reddit drops from 8th most visited site in 2017 to 24th in 2018 and everyone is calling out the mod abuse issues (/r/inthenews): https://archive.fo/yiZJ2 - https://web.archive.org/web/20210831124343/https://old.reddit.com/r/inthenews/comments/ajpn8p/reddit_plummets_from_8th_most_visited_site_in_the/ 
+
+Please restrict the ability of subs/mods to remove mentions of other subreddits. A lot of subs are doing this now and it kills any ability for new subs to grow. https://web.archive.org/web/20210711014508/https://old.reddit.com/r/ideasfortheadmins/comments/6ocf85/please_restrict_the_ability_of_subsmods_to_remove/ - https://archive.ph/yPhib - /r/health mods see this post and shadow ban me in retaliation for it. 
+
+Hundreds of users finding out that huge amounts of their content has been secretly removed (2020): https://web.archive.org/web/20210831124529/https://old.reddit.com/r/technology/comments/jp4j76/google_admits_to_censoring_the_world_socialist/gbckafs/ - https://archive.vn/fHiT0 
+
+Suggestion for mods to sue reddit for non-payment: https://web.archive.org/web/20210831124533/https://old.reddit.com/r/undelete/comments/aobkyr/meta_reddit_is_in_talks_to_secure_a_150_million/efzxvkr/ - https://archive.ph/wip/5qlVo 
+
+More discussion about terrible mods & policies: https://web.archive.org/web/20210831124703/https://old.reddit.com/r/undelete/comments/5uzjxu/til_that_due_to_hyper_aggressive_moderation/ddygf9n/?context=1 - https://archive.ph/wip/bGjZy - https://web.archive.org/web/20210831124712/https://old.reddit.com/r/undelete/comments/5uzjxu/til_that_due_to_hyper_aggressive_moderation/ddya4q5/ - https://archive.ph/wip/0WYOg 
+
+12/14/2020: Reddit suspends my account for "harassment" for tagging mods to let them know they were the subject of various mod abuse reports: https://www.dropbox.com/s/54npi1pcqq4hzof/reddit%20suspends%20account%20for%20harassment.pdf?dl=0. Comments removed by Reddit admins: https://archive.vn/eBCw6. Given that username tagging is a basic function of reddit, that reddit designed, it makes zero sense for them to categorize using it as "harassment". I tagged each mod a single time. I did not tag them in multiple threads or multiple times. I had never previously tagged any of those users as far as I can remember. It seems obvious that they're trying to send a message that "we support corrupt and abusive mods". 
+
+This is why I need a reddit alternative. This is what I want from a reddit alternative. Any reddit alternative that does not safeguard for these problems will not succeed, or will go down the same path as reddit. https://web.archive.org/web/20210224164835/https://old.reddit.com/r/RedditAlternatives/comments/aphbov/this_is_why_i_need_a_reddit_alternative_this_is/ - https://archive.ph/06gdd 
+
+
+&#x200B;
+
+/u/maxwellhill, banned term list, r/politics and r/technology booted from Reddit’s list of default subreddits for a laundry list of issues that include controversial domain banning and, most notably, moderator drama. "Maxwellhill and anutensil are on one end of the moderation philosophy spectrum and theredditpope are on the opposite end" (2014): https://www.dailydot.com/layer8/reddit-maxwellhill-moderator-technology-flaw/ 
+
+/u/anutensil "poisonous rot", "uses and abuses people": https://archive.fo/kP9GU - https://web.archive.org/web/20210831130241/https://old.reddit.com/r/technology/comments/23arho/re_banned_keywords_and_moderation_of_rtechnology/cgv81t1/ 
+
+Not confirmed, but research suggests that /u/maxwellhill, the Reddit account with the 8th most link karma of all time, powermod of frontpage subs like r/worldnews and r/technology, first account to reach a million Karma, is/was operated by Ghislaine Maxwell https://web.archive.org/web/20210225173223/https://old.reddit.com/r/conspiracy/comments/hnfx0r/not_confirmed_but_research_suggests_that/ - https://archive.ph/3MLzk - also suggests connection with /u/anutensil. 
+
+
+
+
+
+
+# Astroturfing:
+
+Astroturfing on reddit is extremely easy and cheap: https://web.archive.org/web/20210831121912/https://old.reddit.com/r/videos/comments/5ihyvu/reddit_for_sale_how_we_bought_the_top_spot_for_200/ - https://archive.ph/mQnsP - https://www.youtube.com/watch?v=FxNvUWN3vYk - https://thenextweb.com/evergreen/2017/07/11/astroturfing-reddit-is-the-future-of-political-campaigning/ - https://web.archive.org/web/20170711150218/http://www.hack-pr.com/library/how-we-hacked-reddit-to-generate-5-million-media-impressions-in-3-days 
+
+https://web.archive.org/web/20190428040941/https://old.reddit.com/r/videos/comments/bb7t71/reddit_for_sale_how_we_bought_the_top_spot_for/ - https://archive.ph/3Xzkl - https://www.youtube.com/watch?v=6SAkUs3urrg 
+
+Disinformation on Reddit and How we Can Beat It Together - Smarter Every Day 232 (Mar 2020) https://web.archive.org/web/20210212054739/https://old.reddit.com/r/videos/comments/hn4vs7/disinformation_on_reddit_and_how_we_can_beat_it/ - https://archive.ph/TCEm3 - https://www.youtube.com/watch?v=soYkEqDp760 
+
+Vote botting is easy: https://web.archive.org/web/20210831122139/https://old.reddit.com/r/undelete/comments/6ko7wl/reddit_admins_delete_subredditpost_after/ - https://archive.ph/wip/kbRlP - https://www.soar.sh/service/buy-reddit-upvotes/ 
+
+Reddit is Being Manipulated By Big Financial Services Companies: http://www.forbes.com/sites/jaymcgregor/2017/02/20/reddit-is-being-manipulated-by-big-financial-services-companies - https://archive.fo/muNt5 
+
+Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw 
+
+Reddit Is Cringe | The Story of Why Reddit Is Trash (Feb 2021) https://www.youtube.com/watch?v=yr6WA2sMT7A 
+
+Was Joe Rogan targeted by a disinformation campaign on reddit because he has people on to criticize it? https://www.youtube.com/watch?v=yr6WA2sMT7A?t=483. He regularly has people on that criticize the rampant group-think, and other related problematic behaviors of reddit. Like their mindless pro-lockdown circle jerk https://www.youtube.com/watch?v=xP97gfzijgc. Example of the disinformation campaign: https://archive.ph/z7HRC#selection-55227.10-55227.11 
+
+/r/political_tweets sudden growth https://i.imgur.com/z3nh1zT.jpg - https://archive.ph/wip/TguXS 
+
+Stormfront raiding reddit: https://web.archive.org/web/20210831122621/https://old.reddit.com/r/news/comments/4nw1ah/facebook_and_reddit_accused_of_censorship_after/d47fl85/?context=3 – https://archive.ph/wip/BbaBh - http://imgur.com/a/VQUgh 
+
+
+
+
+
 
 
 
