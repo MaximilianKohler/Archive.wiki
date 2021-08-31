@@ -128,7 +128,7 @@ Reddit mod censorship (/r/worldnews comment 2014): https://web.archive.org/web/2
 
 Jan 2019, Reddit drops from 8th most visited site in 2017 to 24th in 2018 and everyone is calling out the mod abuse issues (/r/inthenews): https://archive.fo/yiZJ2 - https://web.archive.org/web/20210831124343/https://old.reddit.com/r/inthenews/comments/ajpn8p/reddit_plummets_from_8th_most_visited_site_in_the/ 
 
-Please restrict the ability of subs/mods to remove mentions of other subreddits. A lot of subs are doing this now and it kills any ability for new subs to grow. https://web.archive.org/web/20210711014508/https://old.reddit.com/r/ideasfortheadmins/comments/6ocf85/please_restrict_the_ability_of_subsmods_to_remove/ - https://archive.ph/yPhib - /r/health mods see this post and shadow ban me in retaliation for it. 
+Please restrict the ability of subs/mods to remove mentions of other subreddits. A lot of subs are doing this now and it kills any ability for new subs to grow. https://web.archive.org/web/20210711014508/https://old.reddit.com/r/ideasfortheadmins/comments/6ocf85/please_restrict_the_ability_of_subsmods_to_remove/ - https://archive.ph/yPhib - /r/health mods see this post and shadow ban me in retaliation for it: https://www.dropbox.com/s/qc3haozivqbaykx/r-health%20mods%20ban%20for%20rideasfortheadmins%20post.pdf?dl=0
 
 Hundreds of users finding out that huge amounts of their content has been secretly removed (2020): https://web.archive.org/web/20210831124529/https://old.reddit.com/r/technology/comments/jp4j76/google_admits_to_censoring_the_world_socialist/gbckafs/ - https://archive.vn/fHiT0 
 
