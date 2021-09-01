@@ -25,7 +25,7 @@ At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20
 * [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddits-promises--reneging]]
 * [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit#subreddit-bans--quarantines]]
 * [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit#other-problematic-admin-behavior]]
-* [[Mod abuse|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
+* [[Mod abuse - general|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
 * [[Mod abuse - long list of examples|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse---long-list-of-examples]]
 * [[Astroturfing|https://github.com/MaximilianKohler/Archive/wiki/Reddit#astroturfing]]
 
