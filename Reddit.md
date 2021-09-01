@@ -114,7 +114,7 @@ https://web.archive.org/web/20180512120236/https://old.reddit.com/help/healthyco
 
 Dear admins, thanks a lot for the mod guidelines! Now when can we expect to see them enforced? https://web.archive.org/web/20210831122927/https://old.reddit.com/r/ModSupport/comments/6a5lnl/dear_admins_thanks_a_lot_for_the_mod_guidelines/ - Text from deleted OP: http://archive.fo/eVMAs
 
-List of mod abuse (/r/modnews comment): https://archive.fo/BVjWE 
+List of mod abuse (older /r/modnews comment): https://archive.fo/BVjWE 
 
 Information sharing severely limited by mods on reddit (/r/bestof comment): https://archive.fo/eCglw - mentioning mod activity gets your comment removed. "How ironic that my comment explaining how mods restrict this kind of content all over reddit was removed by a mod": https://web.archive.org/web/20210831123327/https://old.reddit.com/r/bestof/comments/a8iijc/poweruser_upoppinkream_explains_why_she_spends_a/eccvp4n/?context=1 - https://archive.ph/wip/YIZ9v
 
@@ -149,7 +149,15 @@ This is why I need a reddit alternative. This is what I want from a reddit alter
 
 Not confirmed, but research suggests that /u/maxwellhill, the Reddit account with the 8th most link karma of all time, powermod of frontpage subs like r/worldnews and r/technology, first account to reach a million Karma, is/was operated by Ghislaine Maxwell https://web.archive.org/web/20210225173223/https://old.reddit.com/r/conspiracy/comments/hnfx0r/not_confirmed_but_research_suggests_that/ - https://archive.ph/3MLzk - also suggests connection with /u/anutensil. 
 
+&#x200B;
 
+Despite all this, and despite the fact that extreme mod abuse & corruption has been one of the main complaints over the years, the admins have not only done nothing to address it, but actively support it via changes such as:
+
+* Mods can answer modmail anonymously (reply as subreddit - and this is set as the default) so you can't tell who the bad apple is. 
+* A single mod can archive a modmail to prevent other mods from seeing it. 
+* Mod lists are hidden from logged out users, and thus archive sites, so there is no record of mods & mod changes. 
+* Mods can mute users in modmail for a month to prevent them from disputing their ban. 
+* Restricting subs/users from discussing unjust bans. 
 
 
 
