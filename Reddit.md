@@ -181,9 +181,7 @@ Subs I'm personally banned from (covered below):
 
 /r/askreddit:
 
-https://web.archive.org/web/20210831142309/https://old.reddit.com/r/undelete/comments/8g347l/raskreddit_user_asks_what_was_the_removing_the/ - https://archive.ph/wip/6UdN4 
-
-5/29/2018: https://archive.ph/AIcgc#selection-8795.10-8799.0 - https://web.archive.org/web/20210831142429/https://old.reddit.com/r/undelete/comments/8n0aq4/askreddit_had_a_very_popular_growing_thread/ 
+5/29/2018: AskReddit had a very popular, growing thread asking people how they felt after killing in self defense. Mods removed comments and banned users for too many comments showing guns saved lives. https://archive.ph/AIcgc#selection-8795.10-8799.0 - https://web.archive.org/web/20210831142429/https://old.reddit.com/r/undelete/comments/8n0aq4/askreddit_had_a_very_popular_growing_thread/ 
 
 &#x200B;
 
@@ -195,7 +193,10 @@ Information sharing severely limited by mods on reddit (/r/bestof comment): http
 
 &#x200B;
 
-/r/bestoflegaladvice https://archive.fo/ALQzn - https://web.archive.org/web/20180928151126/https://old.reddit.com/r/bestof/comments/9jg2zz/uwaxpapers_excoriates_the_legal_advice_subreddit/ 
+/r/bestoflegaladvice and /r/legaladvice https://archive.fo/ALQzn - https://web.archive.org/web/20180928151126/https://old.reddit.com/r/bestof/comments/9jg2zz/uwaxpapers_excoriates_the_legal_advice_subreddit/ 
+
+Almost all the mods of /r/legaladvice are current or former cops. /r/ask_lawyers is better, though less populated and will not give advice on specific cases. BUT they do require that all comment responses are posted by verified lawyers. So if you ask about case law or a hypothetical situation, you will probably get a far better response.  
+
 
 &#x200B;
 
@@ -588,13 +589,6 @@ https://web.archive.org/web/20210726041254/https://old.reddit.com/r/DeclineIntoC
 /r/ReportTheBadModerator https://archive.vn/2hH5K#selection-2979.24-2979.26 - /u/jaykresge - A perfect example of another incompetent fool running reddit. Trying to rectify other mod's behavior while his own behavior is so problematic. Makes up rules on the fly. Even has a "we will make up whatever rules we want" rule: https://archive.vn/iaPoj, which seems totally ironic/satirical yet he seems completely serious. Removes comments he doesn't like, without any justification. Just another kid in his own little playground. 
 
 Moved to /r/ModerationMediation. 
-
-
-
-
-&#x200B;
-
-Almost all the mods of /r/legaladvice are current or former cops. /r/ask_lawyers is better, though less populated and will not give advice on specific cases. BUT they do require that all comment responses are posted by verified lawyers. So if you ask about case law or a hypothetical situation, you will probably get a far better response. https://archive.fo/ALQzn - https://web.archive.org/web/20180928151126/https://old.reddit.com/r/bestof/comments/9jg2zz/uwaxpapers_excoriates_the_legal_advice_subreddit/ 
 
 
 
