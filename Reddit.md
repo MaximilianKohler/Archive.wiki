@@ -1,4 +1,4 @@
-I've been on reddit for over a decade now. Reddit has become a cesspool of heavily manipulated and biased content. The cause is largely corrupt and abusive moderators. But the Reddit admins proved to me recently that the admins are 100% behind the actions these mods take. 
+I've been on reddit for over a decade now. Reddit has become a cesspool of heavily manipulated and biased content. The cause is largely corrupt and abusive moderators. People have consistently shifted the blame from Reddit to the random mods who "got there first", but the Reddit admins proved to me recently that the admins are 100% behind the actions these mods take, and the admins purposely put corrupt and abusive mods in places of power. 
 
 Abuse multireddit: https://web.archive.org/web/20210710055446/https://old.reddit.com/user/maximiliankohler/m/abuse/
 
