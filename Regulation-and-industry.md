@@ -503,6 +503,15 @@ Microscopic particles in air pollution inhaled by pregnant women may damage feta
 California loses up to $1 billion in crops each year because of air pollution, according to research that looked at trends from 1980 to 2015. Table grapes — the kind for snacking — were the most vulnerable among seven crops badly affected by smog, including: wine grapes, strawberries, walnuts (Mar 2020) https://www.theverge.com/2020/3/16/21181725/air-pollution-california-crops-agriculture-1-billion
 
 
+### Indoor air pollution:
+
+Polluted air killing half a million babies a year across globe. State of Global Air report says indoor air quality causing two-thirds of the deaths and affecting health in the womb (Oct 2020) https://www.theguardian.com/environment/2020/oct/21/polluted-air-killing-half-a-million-babies-a-year-across-globe 
+
+Toxic ‘forever chemicals’ contaminate indoor air at worrying levels, study finds (Aug 2021, PFAS) https://www.theguardian.com/society/2021/aug/31/pfas-toxic-forever-chemicals-air-breathing 
+
+
+
+
 ### Remedies:
 
 Installing air filters in classrooms has surprisingly large educational benefits - a few months of air filtering dramatically improves test scores (Jan 2020) https://www.vox.com/2020/1/8/21051869/indoor-air-pollution-student-achievement 
