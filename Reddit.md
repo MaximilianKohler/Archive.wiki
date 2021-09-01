@@ -169,10 +169,15 @@ Despite all this, and despite the fact that extreme mod abuse & corruption has b
 # Mod abuse - long list of examples:
 
 
-Reddit mod abuse - long list of examples of mod abuse I've seen and experienced over the years
+Long list of examples of mod abuse I've seen and experienced over the years. 
 
+Subs I'm personally banned from (covered below):
 
+/r/progressive, /r/liberal, /r/health, /r/fitness, /r/nutrition, /r/iama, /r/diabetes, /r/medicine, /r/ketoscience, /r/ID_News, /r/psychiatry, /r/CFS, /r/atheism, /r/Starcraft, /r/psychology, /r/publichealth, /r/beyondthebump, /r/banned, /r/askscience, /r/subredditcancer, /r/malefashionadvice, /r/breastfeeding, /r/antinatalism, /r/inthenews, 
 
+---
+
+&#x200B;
 
 /r/askreddit:
 
