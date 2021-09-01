@@ -1,4 +1,6 @@
-I've been on reddit for over a decade now. Reddit has become a cesspool of heavily manipulated and biased content. The cause is largely corrupt and abusive moderators. People have consistently shifted the blame from Reddit to the random mods who "got there first", but the Reddit admins proved to me recently that the admins are 100% behind the actions these mods take, and the admins purposely put corrupt and abusive mods in places of power. 
+I've been on reddit for around a decade now. Reddit has become a cesspool of heavily manipulated and biased content. The cause is largely corrupt and abusive moderators. People have consistently shifted the blame from Reddit to the random mods who "got there first", but the Reddit admins proved to me recently that the admins are 100% behind the actions these mods take, and the admins purposely put corrupt and abusive mods in places of power. 
+
+To me, Reddit is dead. There is nothing of value left on this website, save for a very small handful of subs that haven't yet been corrupted. Everything else is heavily manipulated and biased. Most of the content is now extremely poor quality. The idea and general function of Reddit is fantastic, and fills an extremely useful and important niche. But the way the Admins allow it to be run completely destroys all the value it has. 
 
 Abuse multireddit: https://web.archive.org/web/20210710055446/https://old.reddit.com/user/maximiliankohler/m/abuse/
 
@@ -24,6 +26,7 @@ At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20
 * [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit#subreddit-bans--quarantines]]
 * [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit#other-problematic-admin-behavior]]
 * [[Mod abuse|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
+* [[Mod abuse - long list of examples|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
 * [[Astroturfing|https://github.com/MaximilianKohler/Archive/wiki/Reddit#astroturfing]]
 
 
@@ -108,17 +111,17 @@ Admins always ignore critical questions about moderator abuse, subreddit banning
 
 # Mod abuse:
 
+This is why I need a reddit alternative. This is what I want from a reddit alternative. Any reddit alternative that does not safeguard for these problems will not succeed, or will go down the same path as reddit. https://web.archive.org/web/20210224164835/https://old.reddit.com/r/RedditAlternatives/comments/aphbov/this_is_why_i_need_a_reddit_alternative_this_is/ - https://archive.ph/06gdd 
+
 Should moderators provide removal explanations? Analysis of 32 million Reddit posts finds that providing a reason why a post was removed reduced the likelihood of that user having a post removed in the future. (Nov 2019) https://shagunjhaver.com/files/research/jhaver-2019-transparency.pdf - https://web.archive.org/web/20201112020244/https://shagunjhaver.com/files/research/jhaver-2019-transparency.pdf 
 
-First mention of Moderator Guidelines: https://web.archive.org/web/20181128060334/https://old.reddit.com/r/modnews/comments/5y33op/updating_you_on_modtools_and_community_dialogue/ - https://archive.ph/wip/Zs6VA - https://old.reddit.com/help/healthycommunities/ - https://archive.fo/DFGhm 
-https://web.archive.org/web/20180517120510/https://www.redditinc.com/policies/moderator-guidelines
-https://web.archive.org/web/20180512120236/https://old.reddit.com/help/healthycommunities/ 
+First mention of Moderator Guidelines: https://web.archive.org/web/20181128060334/https://old.reddit.com/r/modnews/comments/5y33op/updating_you_on_modtools_and_community_dialogue/ - https://archive.ph/wip/Zs6VA 
 
 Dear admins, thanks a lot for the mod guidelines! Now when can we expect to see them enforced? https://web.archive.org/web/20210831122927/https://old.reddit.com/r/ModSupport/comments/6a5lnl/dear_admins_thanks_a_lot_for_the_mod_guidelines/ - Text from deleted OP: http://archive.fo/eVMAs
 
 List of mod abuse (older /r/modnews comment): https://archive.fo/BVjWE 
 
-Information sharing severely limited by mods on reddit (/r/bestof comment): https://archive.fo/eCglw - mentioning mod activity gets your comment removed. "How ironic that my comment explaining how mods restrict this kind of content all over reddit was removed by a mod": https://web.archive.org/web/20210831123327/https://old.reddit.com/r/bestof/comments/a8iijc/poweruser_upoppinkream_explains_why_she_spends_a/eccvp4n/?context=1 - https://archive.ph/wip/YIZ9v
+Information sharing severely limited by mods on reddit (/r/bestof comment): https://archive.fo/eCglw "How ironic that my comment explaining how mods restrict this kind of content all over reddit was removed by a mod": https://web.archive.org/web/20210831123327/https://old.reddit.com/r/bestof/comments/a8iijc/poweruser_upoppinkream_explains_why_she_spends_a/eccvp4n/?context=1 - https://archive.ph/wip/YIZ9v
 
 Front page thread with virtually every comment agreeing. /r/adviceanimals in 2016, and it's only gotten worse since then: https://web.archive.org/web/20210831123814/https://old.reddit.com/r/AdviceAnimals/comments/4m8kii/the_inmates_are_truly_running_the_asylum/ - https://archive.fo/9zNrX 
 
@@ -139,8 +142,6 @@ Suggestion for mods to sue reddit for non-payment: https://web.archive.org/web/2
 More discussion about terrible mods & policies: https://web.archive.org/web/20210831124703/https://old.reddit.com/r/undelete/comments/5uzjxu/til_that_due_to_hyper_aggressive_moderation/ddygf9n/?context=1 - https://archive.ph/wip/bGjZy - https://web.archive.org/web/20210831124712/https://old.reddit.com/r/undelete/comments/5uzjxu/til_that_due_to_hyper_aggressive_moderation/ddya4q5/ - https://archive.ph/wip/0WYOg 
 
 12/14/2020: Reddit suspends my account for "harassment" for tagging mods to let them know they were the subject of various mod abuse reports: https://www.dropbox.com/s/54npi1pcqq4hzof/reddit%20suspends%20account%20for%20harassment.pdf?dl=0. Comments removed by Reddit admins: https://archive.vn/eBCw6. Given that username tagging is a basic function of reddit, that reddit designed, it makes zero sense for them to categorize using it as "harassment". I tagged each mod a single time. I did not tag them in multiple threads or multiple times. I had never previously tagged any of those users as far as I can remember. It seems obvious that they're trying to send a message that "we support corrupt and abusive mods". 
-
-This is why I need a reddit alternative. This is what I want from a reddit alternative. Any reddit alternative that does not safeguard for these problems will not succeed, or will go down the same path as reddit. https://web.archive.org/web/20210224164835/https://old.reddit.com/r/RedditAlternatives/comments/aphbov/this_is_why_i_need_a_reddit_alternative_this_is/ - https://archive.ph/06gdd 
 
 
 &#x200B;
@@ -163,6 +164,488 @@ Despite all this, and despite the fact that extreme mod abuse & corruption has b
 
 
 
+
+
+# Mod abuse - long list of examples:
+
+
+Reddit mod abuse - long list of examples of mod abuse I've seen and experienced over the years
+
+
+
+
+/r/askreddit:
+
+https://web.archive.org/web/20210831142309/https://old.reddit.com/r/undelete/comments/8g347l/raskreddit_user_asks_what_was_the_removing_the/ - https://archive.ph/wip/6UdN4 
+
+5/29/2018: https://archive.ph/AIcgc#selection-8795.10-8799.0 - https://web.archive.org/web/20210831142429/https://old.reddit.com/r/undelete/comments/8n0aq4/askreddit_had_a_very_popular_growing_thread/ 
+
+&#x200B;
+
+/r/bestof:
+
+Silent comment removals, mods don't respond: https://www.reveddit.com/v/bestof/comments/b2xslo/reddit_legal_sends_a_dmca_shutdown_warning_to_a/eiw44wg/
+
+Information sharing severely limited by mods on reddit (/r/bestof comment): https://archive.fo/eCglw - mentioning mod activity gets your comment removed. "How ironic that my comment explaining how mods restrict this kind of content all over reddit was removed by a mod": https://web.archive.org/web/20210831123327/https://old.reddit.com/r/bestof/comments/a8iijc/poweruser_upoppinkream_explains_why_she_spends_a/eccvp4n/?context=1 - https://archive.ph/wip/YIZ9v 
+
+&#x200B;
+
+/r/bestoflegaladvice https://archive.fo/ALQzn - https://web.archive.org/web/20180928151126/https://old.reddit.com/r/bestof/comments/9jg2zz/uwaxpapers_excoriates_the_legal_advice_subreddit/ 
+
+&#x200B;
+
+/r/bigbrother https://archive.fo/npwqL - https://web.archive.org/web/20210831143253/https://old.reddit.com/r/banned/comments/a4hsic/rbigbrother_banned_me_they_did_not_explain_why_i/ 
+
+&#x200B;
+
+/r/conspiracy - Ban reason: "Posted Dusty Diatribe" - Public mod log proves that /r/Conspiracy moderators have a policy to ban and censor users for linking to a modmail leak in /r/undelete which shows that /r/conspiracy moderators subjectively enforce their rules (always in favor of pro-Trump content). https://web.archive.org/web/20210224140607/https://old.reddit.com/r/undelete/comments/6suc9h/ban_reason_posted_dusty_diatribe_public_mod_log/ - https://archive.ph/wip/iRkIE 
+
+&#x200B;
+
+/r/documentaries: lots of silent removals. Eg: https://archive.vn/2NvoV#selection-1857.21-1857.22
+
+&#x200B;
+
+/r/eli5:
+https://archive.fo/DCIPv - https://web.archive.org/web/20210831143717/https://old.reddit.com/r/undelete/comments/9fz5gl/137416568_almost_half_of_us_cellphone_calls_will/e610zr5/ 
+
+&#x200B;
+
+/r/HailCorporate mod uses subreddit to shill his cryptocurrency. Users get pissed, mod begins deleting 5 posts alone and banning users. "It's not censorship, it's actual moderation." https://archive.li/Q5CdG - https://web.archive.org/web/20210831143806/https://old.reddit.com/r/undelete/comments/8crwzv/rhailcorporate_mod_ironically_uses_subreddit_to/ - https://archive.ph/wip/Qeu4Q 
+
+&#x200B;
+
+/r/movies: 
+https://archive.fo/SBKZU - https://web.archive.org/web/20210831143852/https://old.reddit.com/r/undelete/comments/9kfxy3/54309818_tom_hardy_my_favourite_40_minutes_of/ 
+
+&#x200B;
+
+/r/iama: some of the mods are reasonable, but one corrupt mod at the top removes thread and bans me for nonexistent rule, seemingly because I criticized redditors' behavior: https://www.dropbox.com/s/eutzqbp9po5hdqd/r-IAMA%20modmail%20re%20ban.pdf?dl=0
+
+
+&#x200B;
+
+/r/science:
+
+I used to think /r/science was one of the best modded subs. But the more I discover the more I think it's one of the most egregious examples. https://web.archive.org/web/20181012064406/https://old.reddit.com/r/undelete/comments/63swt6/i_used_to_think_rscience_was_one_of_the_best/ - https://archive.ph/MK71t 
+
+/r/science 2/28/2018: https://archive.fo/aSakj - https://web.archive.org/web/20210831144450/https://old.reddit.com/r/undelete/comments/80wcl1/overzelous_rscience_mod_removing_any_hint_that/ 
+
+/r/science 5/19/2018: /r/Science mods have tantrum and make a fake news thread announcing they'll no longer do AMAs because reddit makes them less visible. In truth they were using vote manipulation tactics to slingshot their AMAs and reddit told them to stop that. https://archive.li/0UB19 - https://web.archive.org/web/20210831144606/https://old.reddit.com/r/undelete/comments/8klwcr/rscience_mods_have_tantrum_and_make_a_fake_news/ - "thatguydr [+1] M H 33 points 6 hours ago 
+As one of the billion mods of science, I can verify that nallen has actually removed posts in the spez thread that are criticizing him. I took screenshots, as I assume I'll be stripped of that ability as soon as he reads this. :) What an absolute jerk of a human being."
+
+/u/spez's reply: https://archive.li/sLKgw - https://web.archive.org/web/20210831144735/https://old.reddit.com/r/science/comments/8khscc/rscience_will_no_longer_be_hosting_amas/dz8nky8/ 
+
+Example of the terrible moderation in /r/science ruining an AMA: https://steemit.com/science/@dhimmel/censorship-gone-awry-on-reddit-the-aftermath-of-our-r-science-ama 
+
+Censoring comments with high quality scientific citations during COVID:
+
+Comments #1: https://archive.vn/T6b6L#selection-229.41-229.42 
+
+Comment #2: https://archive.vn/6F7Gq#selection-2319.9-2319.10 - removed: https://archive.vn/usRHp 
+
+Modmail: https://www.dropbox.com/s/lff3ekdmq1z4hzo/r-science%20COVID%20censorship%202020-12-07.pdf?dl=0 
+
+
+&#x200B;
+
+/r/sciences falls down the same path: https://archive.fo/BbZ6S#selection-1637.8-1637.9 - https://archive.fo/BsXH8 - https://archive.fo/92sdk#selection-1623.11-1627.0 despite the founder/mod telling me "I can guarantee you we’d never stifle conversation like that"
+
+
+&#x200B;
+
+/r/askscience: 
+
+https://i.imgur.com/8TcG4Jw.png
+
+More corrupt megalomaniacs controlling reddit. https://web.archive.org/web/20210831145433/https://old.reddit.com/r/DeclineIntoCensorship/comments/mw53de/raskscience_more_corrupt_megalomaniacs/
+
+&#x200B;
+
+/r/ID_News:
+
+Permanently banned for having the audacity to have a different, entirely fact/evidence-based opinion on COVID-19. 
+https://web.archive.org/web/20210831145542/https://old.reddit.com/r/RedditCensors/comments/hartcb/permanently_banned_from_rid_news_without_warning/ - https://archive.ph/iQtIq 
+
+Comment in /r/redditsecurity about it https://web.archive.org/web/20210217172114/https://old.reddit.com/r/redditsecurity/comments/ll758a/2020_overview_reddit_security_and_transparency/gns8odd/ - https://archive.ph/wip/2rH8O 
+
+
+&#x200B;
+
+/r/COVID19:
+
+/r/COVID19 mods are unscientific, corrupt, and incompetent. https://web.archive.org/web/20210414072929/https://old.reddit.com/r/WatchRedditDie/comments/mq3vk0/rcovid19_mods_are_unscientific_corrupt_and/ - https://archive.ph/HWS75 
+
+
+&#x200B;
+
+/r/psychiatry:
+
+/r/psychiatry mod displays appallingly anti-scientific, highly biased behavior and censorship. "I do not see reason to further tolerate your posting here" - Yet another mod treating reddit like their own personal playground. https://web.archive.org/web/20210831145814/https://old.reddit.com/r/RedditCensors/comments/hefehq/rpsychiatry_mod_displays_appallingly/ - https://archive.ph/vE0lD 
+
+&#x200B;
+
+/r/psychology:
+
+/r/psychology mods, corrupt, authoritarian, anti-science censorship and abuse. https://web.archive.org/web/20201227184315/https://old.reddit.com/r/WatchRedditDie/comments/kagqff/rpsychology_mods_corrupt_authoritarian/ - https://archive.ph/gmFfD 
+
+&#x200B;
+
+/r/publichealth:
+
+Long time contributing member gets comment secretly censored, and permanently banned from /r/publichealth for sharing scientific anti-lockdown citations in a neutral, objective manner https://web.archive.org/web/20210730074825/https://old.reddit.com/r/WatchRedditDie/comments/otyikn/long_time_contributing_member_gets_comment/ - https://archive.ph/FTJQz 
+
+
+
+&#x200B;
+
+Elon Musk calls out reddit's /r/space for being full of censorship https://i.imgur.com/JpgEPUd.jpg - https://twitter.com/elonmusk/status/1100659678235652096 - https://archive.ph/kxlAx 
+
+&#x200B;
+
+/r/history not all that it's cracked up to be? https://archive.li/OVU3w - https://web.archive.org/web/20181012064406/https://old.reddit.com/r/undelete/comments/63swt6/i_used_to_think_rscience_was_one_of_the_best/ 
+
+&#x200B;
+
+/r/Seattle is moderated by dirtbags that use the sub to promote their own business interests while banning anything even vaguely commercial posted by anyone else. They also auto-ban anyone that mentions the existence of any of the alternative subs or questions the moderation of that sub. https://web.archive.org/web/20210831151112/https://old.reddit.com/r/undelete/comments/557ulc/moderator_careless_on_rseattle_bans_removes/ - https://archive.ph/wip/F4Qza 
+
+&#x200B;
+
+/r/canada:
+6/30/2018: https://archive.li/rEZBX - https://web.archive.org/web/20210831151326/https://old.reddit.com/r/onguardforthee/comments/7ywg8v/rcanada_moderator_uperma_im_a_white_nationalist/ - https://archive.ph/HG3oK 
+
+&#x200B;
+
+/r/bitcoin mods corruption: https://web.archive.org/web/20210831151246/https://old.reddit.com/r/videos/comments/5ihyvu/reddit_for_sale_how_we_bought_the_top_spot_for_200/db8h8t7/ - https://archive.ph/wip/kjq8e. For those who are new to crypto, here is a (brief and incomplete) history of censorship in /r/Bitcoin https://web.archive.org/web/20210801002529/https://old.reddit.com/r/btc/comments/is40km/for_those_who_are_new_to_crypto_here_is_a_brief/  - https://medium.com/@johnblocke/a-brief-and-incomplete-history-of-censorship-in-r-bitcoin-c85a290fe43 
+
+
+&#x200B;
+
+/r/news:
+
+Article talking about it happening after the Orlando shooting in June, 2016: https://www.washingtonpost.com/news/the-intersect/wp/2016/06/13/redditors-checked-rnews-for-updates-on-the-orlando-shooting-instead-they-found-a-war/ 
+
+People couldn't find out about the shooting until the big news companies got their articles up. They were forced to start a megathread here: https://web.archive.org/web/20190818201940/https://old.reddit.com/r/AskReddit/comments/4nqnrm/breaking_news_orlando_nightclub_massshooting/ - https://archive.ph/s2OHv 
+
+Questionable deletions of content: https://archive.vn/S99kD#selection-5385.9-5387.0  
+
+State of the subreddit and the Orlando Shooting https://web.archive.org/web/20210831151430/https://old.reddit.com/r/news/comments/4nsiw1/state_of_the_subreddit_and_the_orlando_shooting/ - https://archive.ph/wip/wPngy 
+
+/r/news continue their censorship even after the big controversy: https://archive.vn/dk7OM - https://web.archive.org/web/20190507005248/https://www.reddit.com/r/undelete/comments/4qd0xl/rnews_has_deleted_42_of_all_comments_in_their_top/ 
+
+Unjustly ban people for exposing them: https://archive.vn/KUxGV - https://web.archive.org/web/20210831151808/https://old.reddit.com/r/undelete/comments/5ahzpf/rnews_still_pretending_they_didnt_censor_the/d9glw3l/ 
+
+Still at it 5/23/2017: https://archive.vn/hQva8 - https://web.archive.org/web/20210831151833/https://old.reddit.com/r/undelete/comments/6cv0fn/holy_fucking_crap_4423_comments_have_been/ 
+
+/r/news & /r/TwoXChromosomes still abusively banning people (more in comments): https://archive.vn/s03ep - https://web.archive.org/web/20210831181752/https://old.reddit.com/r/undelete/comments/6knqct/im_a_sevenyear_user_of_reddit_today_a_mod_from/ 
+
+/r/news & /r/inthenews still at it: https://antisocialontheinternet.blogspot.com/2017/05/root.html 
+
+/r/news same shit 8/12/17: https://archive.vn/37ELo - https://web.archive.org/web/20210831181752/https://old.reddit.com/r/undelete/comments/6knqct/im_a_sevenyear_user_of_reddit_today_a_mod_from/ 
+
+/r/news 9/7/2017: https://archive.vn/GzEnq - https://web.archive.org/web/20210831181856/https://old.reddit.com/r/undelete/comments/6ymx79/53103976_12yearold_boy_who_transitioned_to_female/dmot2y1/ 
+
+/r/news 2/25/2018: https://archive.fo/gBifk - https://web.archive.org/web/20210831182014/https://old.reddit.com/r/undelete/comments/802xwz/rnews_censoring_stories_about_nra_response_to/ 
+
+/r/news 6/16/2018: https://archive.li/RaclN - https://web.archive.org/web/20210831182051/https://old.reddit.com/r/undelete/comments/8reai1/rnews_unsurprisingly_nukes_massively_upvoted/ 
+
+/r/news 8/4/2018 banning people for talking about their moderation policies in /r/undelete: https://archive.fo/IrAC4 - https://web.archive.org/web/20210831182209/https://old.reddit.com/r/undelete/comments/94jvye/heads_up_you_will_be_banned_from_rnews_if_you/ 
+
+10/7/2018 https://archive.fo/m6fNk - https://web.archive.org/web/20210831182459/https://old.reddit.com/r/undelete/comments/9m5yef/heads_up_mods_at_rnews_put_people_in_the_automod/ 
+
+/r/news 12/30/2018 pro-Israeli censorship: https://archive.fo/2FbbI - https://web.archive.org/web/20210831182719/https://old.reddit.com/r/undelete/comments/aaxte6/11164711706_aclu_sues_texas_over_law_that_says/ 
+
+/r/news 2/10/2019 removes post about Uighur musician Abdurehim Heyit who was killed in a Chinese detention camp. https://archive.vn/UqYAN 
+
+
+## /u/douglasmacarthur stuff:
+
+I was unceremoniously dismissed after eight years as the lead moderator of r/news on February 17th, and am working on a long write-up of how I got that position and how I lost it, and how the content you see online is chosen.  https://archive.vn/0SP9m - https://web.archive.org/web/20210221164242/https://old.reddit.com/r/douglasmacarthur/comments/lp0u9a/i_was_unceremoniously_dismissed_after_eight_years/ 
+
+/r/douglasmacarthur https://archive.vn/uGOBu - https://web.archive.org/web/20210831183654/https://old.reddit.com/r/douglasmacarthur/ 
+
+Brief note on r/news drama https://archive.vn/E7qIq - https://web.archive.org/web/20210831183719/https://old.reddit.com/r/douglasmacarthur/comments/lmno8q/brief_note_on_rnews_drama/ 
+
+https://old.reddit.com/r/rNewsWatch - banned for being unmoderated. https://archive.vn/BfvJ0 after they suspended his account: https://archive.vn/H0AT1 
+
+
+&#x200B;
+
+/r/inthenews:
+
+Requesting /r/inthenews. It's unmoderated. https://web.archive.org/web/20210322012658/https://old.reddit.com/r/redditrequest/comments/lzdxhw/requesting_rinthenews_its_unmoderated/ - https://archive.ph/wip/Ul57j 
+
+/r/inthenews is recruiting new moderators https://archive.vn/0rDhn - https://archive.vn/kyVyU 
+
+/u/redtaboo "new mods needed" https://web.archive.org/web/20210321223535/https://old.reddit.com/r/inthenews/comments/m0k6tq/new_moderators_needed/ - https://archive.ph/B1oMO - 07/29/2021 2 days ago they added a bunch of power mods and mods of large subs. People who didn't even apply. https://old.reddit.com/r/inthenews/comments/m0k6tq/new_moderators_needed/h723hcm/ - then he silently censored my comment and locked the thread: https://archive.ph/dDDor - https://archive.ph/hm4ze and then shadowbanned me!
+
+
+&#x200B;
+
+/r/worldnews:
+
+/r/worldnews banning anyone who disparages Islam: https://web.archive.org/web/20210831184318/https://old.reddit.com/r/RedditCensors/comments/6sq45l/rworldnews_officially_implements_sharia_law_by/ - https://archive.ph/tsf6o 
+
+/r/worldnews censorship: https://archive.vn/5UfIq - https://web.archive.org/web/20210831184402/https://old.reddit.com/r/undelete/comments/7y5732/redditor_says_reddit_is_no_better_than_twitter_or/ 
+
+/r/worldnews mod wants to limit access to ceddit: https://archive.vn/5UfIq - https://archive.fo/maPxD - https://web.archive.org/web/20210831184402/https://old.reddit.com/r/undelete/comments/7y5732/redditor_says_reddit_is_no_better_than_twitter_or/ - https://web.archive.org/web/20210831184512/https://old.reddit.com/r/undelete/comments/abkl54/rworldnews_moderator_is_trying_to_stop_ceddit_and/ 
+
+
+&#x200B;
+
+/r/india mod team is pure cancer, they ban everyone and delete everything that doesn't suite their narrative. /r/indiadiscussion/ is a sub dedicated to log and discuss the the blatant abuse of power by /r/India mods. https://archive.vn/iIRKx#selection-2265.10-2265.11  - https://archive.vn/TjwpM - https://medium.com/@krantikaari_r/how-indias-biggest-sub-reddit-is-being-silently-censored-16ac656624e6 - https://archive.ph/wip/jyRVM - https://web.archive.org/web/20210831184724/https://old.reddit.com/r/AskReddit/comments/6cn70w/what_dark_secrets_do_popular_subreddits_have_in/dhw789u/ 
+
+
+&#x200B;
+
+/r/California: 
+
+"Auto-removes all comments with profanity, insults, slurs" - used as an excuse to censor my COVID post: https://archive.ph/vZN23
+
+/u/BlankVerse censors comment with a large amount of scientific citations debunking his misinformation. My comment doesn't show, but there are a bunch of other censored comments: https://archive.ph/wip/kAoJu 
+
+/r/California mod spreads COVID misinformation and secretly censors users who use high quality scientific citations to debunk him. The mod seems to get off on manipulating/controlling thousands of people.  https://web.archive.org/web/20210801233001/https://old.reddit.com/r/DeclineIntoCensorship/comments/kqzdi9/rcalifornia_mod_spreads_covid_misinformation_and/ - https://archive.ph/p4aqo 
+
+This is actually common with that mod, and /r/golden_state was created due to that: https://archive.ph/YezPj - https://archive.ph/Ve4AR#selection-5091.10-5095.0 - https://web.archive.org/web/20210327223622/https://old.reddit.com/r/California_Politics/comments/mej4lt/list_of_safest_communities_in_california/gsipiyp/ - https://web.archive.org/web/20210831190115/https://old.reddit.com/r/Golden_State/comments/ib8mk5/welcome_to_rgolden_state_read_this_first/ 
+
+&#x200B;
+
+/r/california_politics censored COVID discussion: https://archive.vn/Dc5VT#selection-1709.9-1709.10 
+
+Then muted for 28 days after mod demonstrates complete apathy for facts, evidence, and science: https://www.dropbox.com/s/ypwejqx0n5bsxb0/r-california_politics%20modmail%20COVID%20censorship.pdf?dl=0 
+
+
+&#x200B;
+
+/r/health: 
+
+/r/health mods strange behavior http://i.imgur.com/Go4Gl2g.png - https://archive.ph/wip/Y8grt 
+
+Former /r/health mod exposes abusive mods & practices. Gets banned by them for it. https://web.archive.org/web/20210831190714/https://old.reddit.com/r/undelete/comments/5sp749/former_rhealth_mod_exposes_abusive_mods_practices/ - https://archive.ph/VSIvj 
+
+Follow up on /r/health mod issues. https://archive.li/g7xPl - https://web.archive.org/web/20210831190759/https://old.reddit.com/r/ModSupport/comments/5slosl/follow_up_on_rhealth_mod_issues/ 
+
+r-health mods ban for r/ideasfortheadmins post https://www.dropbox.com/s/qc3haozivqbaykx/r-health%20mods%20ban%20for%20rideasfortheadmins%20post.pdf?dl=0
+
+08/01/2021: They modded a new guy, I asked to be unbanned (shadowban), and instead they permanently ban me: https://web.archive.org/web/20210801011232/https://old.reddit.com/r/Health/comments/ovixox/new_mod_and_im_excited_to_join_yall/ - https://archive.ph/wip/wxGUx 
+
+
+&#x200B;
+
+/r/nutrition and /r/HealthyFood have a ban-happy mod https://archive.fo/cgzB3 - https://archive.fo/UYxif 
+
+&#x200B;
+
+/r/food: https://archive.li/hTMBr - https://web.archive.org/web/20210831191837/https://old.reddit.com/r/bestof/comments/8awb3w/user_points_out_that_ops_dog_is_in_the_background/dx2osdb/ 
+
+
+&#x200B;
+
+/r/fitness bans for thread https://archive.fo/uBCup - https://archive.fo/ZKY1A that users asked for https://archive.fo/CfpsB
+
+&#x200B;
+
+/r/zerocarb 
+/r/carnivore
+/r/PaleolithicKetogenic 
+https://archive.fo/BB9TD#selection-2211.10-2215.0 - https://gist.github.com/srid/fa1ff2af2514bad678421f95a784fab9 - https://web.archive.org/web/20210831192406/https://old.reddit.com/r/ScientificNutrition/comments/d56a0i/thank_you_for_doing_a_great_job_moderating_this/ 
+
+/u/dem0n0cracy from /r/ketoscience, immature, low intelligence, anti-science https://old.reddit.com/r/HumanMicrobiome/comments/bp0bn8/ive_seen_some_people_ask_how_they_could/ - https://archive.fo/Nr6Hn - https://archive.ph/wip/m0ZXs 
+
+Banned from /r/ketoscience in retaliation by /u/dem0n0cracy after he continually displayed rule-breaking, anti-scientific, willfully ignorant, pig headed, religious-zealot-like behavior, despite many warnings https://web.archive.org/web/20210831192458/https://old.reddit.com/r/HumanMicrobiome/comments/alrq1q/what_is_a_healthy_diet/efhumuy/ - https://archive.ph/Bvp0K 
+
+/u/dem0n0cracy displays an incredible amount of cognitive dissonance and projection in /r/scientificnutrition: https://archive.vn/jrGhv#selection-2309.10-2313.0 
+
+/u/dem0n0cracy continued behavior in /r/scientificnutrition: https://archive.vn/xMTCT - https://archive.vn/p3GB8 
+
+
+&#x200B;
+
+/r/babybumps:
+
+Banned from /r/BabyBumps for sharing a meta analysis (Oct 2019). Suppresses objective science to protect people's feelings and their personal desires regardless of the costs to the child. https://archive.ph/wip/uSbuW - https://www.dropbox.com/s/k0vfl2r1yyb6hwv/r-babybumps%20permaban%20Oct%202019.pdf?dl=0 
+
+/u/ernieball - the most active mod - was removed from /r/beyondthebump https://archive.fo/xdcIW 
+
+
+&#x200B;
+
+/r/beyondthebump:
+
+r/beyondthebump - Long time contributing member receives permanent ban with no reason, seemingly for discussing the notion that the needs of the child should be taken into consideration rather than only the wants of the parent. https://web.archive.org/web/20210507083851/https://old.reddit.com/r/DeclineIntoCensorship/comments/n3x16l/rbeyondthebump_long_time_contributing_member/ - https://archive.ph/pMd1a 
+
+
+&#x200B;
+
+/r/breastfeeding:
+
+06/15/2021: Banned after this thread: https://web.archive.org/web/20210616114424/https://old.reddit.com/r/breastfeeding/comments/o0c2wn/new_technologies_claiming_to_copy_human_milk/ - https://archive.ph/Toz32 - https://archive.ph/wip/AyYSh 
+
+No response in modmail. 
+
+&#x200B;
+
+/r/CFS permanent ban https://archive.vn/vn3UT - https://web.archive.org/web/20210901090551/https://old.reddit.com/r/Microbiome/comments/jp4n8u/i_think_my_chronic_fatigue_is_gut_related/gbdyhxn/?context=3 
+
+
+&#x200B;
+
+/r/diabetes: Censored and banned https://archive.ph/huVaw - https://archive.ph/kVDgX
+
+
+&#x200B;
+
+/r/starcraft mod corruption, abuse, censorship, manipulation of discussions. If you give random people the power to do anything they want without any checks and balances, they will abuse their power. It's as simple as that. Appalling that Reddit Inc has ignored this basic reality for so many years. https://web.archive.org/web/20210901090805/https://old.reddit.com/r/DeclineIntoCensorship/comments/k5ypyr/rstarcraft_mod_corruption_abuse_censorship/ - https://archive.ph/eP431
+
+
+&#x200B;
+
+/r/WritingPrompt mod abuse: https://archive.fo/Qq26t - https://web.archive.org/web/20210901120326/https://old.reddit.com/r/undelete/comments/7060ug/askreddit_thread_asks_what_is_a_total_ripoff_yet/dn173jh/ 
+
+
+&#x200B;
+
+/r/malefashionadvice:
+
+Mod approved post then banned me for it later: https://archive.ph/sRus8 - https://archive.ph/cpnAF - https://web.archive.org/web/20210322060556/https://old.reddit.com/r/malefashionadvice/comments/m5lt2c/psa_please_contact_the_companies_you_buy_clothes/
+https://old.reddit.com/message/messages/zrjq7m - https://old.reddit.com/message/messages/zrquh4 "eugenicists not welcome". 
+
+
+&#x200B;
+
+/r/videos: https://archive.li/qmMRq - https://web.archive.org/web/20180407003252/https://www.reddit.com/r/undelete/comments/8acrlq/rvideos_completely_nukes_thread_about_a_man/ 
+
+
+&#x200B;
+
+/r/vive 2/10/2019 https://archive.fo/eHQjx - https://web.archive.org/web/20200406235321/https://old.reddit.com/r/Vive/comments/ak4gro/500500_needs_to_step_down/ 
+
+
+&#x200B;
+
+/r/youtube:
+
+12/13/2018 https://archive.fo/Imimn - https://web.archive.org/web/20210901120929/https://old.reddit.com/r/undelete/comments/a5u4rf/68240641425_youtube_rewind_2018_is_now_the_most/ 
+
+
+&#x200B;
+
+/r/LateStageCapitalism:
+
+Autobans for participation in /r/undelete https://web.archive.org/web/20210901121111/https://old.reddit.com/r/undelete/comments/6652z1/rlatestagecapitalism_will_autoban_you_for/ - https://archive.ph/wip/WCBoM 
+
+No debating allowed, you get banned for criticizing that policy: https://old.reddit.com/r/undelete/comments/6652z1/rlatestagecapitalism_will_autoban_you_for/dgg08iq/ - https://archive.ph/wip/0Nfry 
+
+More trigger-happy bans: https://old.reddit.com/r/undelete/comments/6652z1/rlatestagecapitalism_will_autoban_you_for/dgft5ty/ - https://archive.ph/wip/TbTil 
+
+
+&#x200B;
+
+/r/socialism bans World Socialist Web Site because it was critical of the #MeToo movement https://archive.vn/35xYK - https://web.archive.org/web/20210901121253/https://old.reddit.com/r/SubredditDrama/comments/1xvtpw/wswsorg_now_temporarily_blacklisted_from/ 
+
+
+&#x200B;
+
+/r/atheism:
+
+/r/atheism mod defends NBC airing Scientology ad in a thread and removes criticism of Scientology. I posted about this in the comments and the entire conversation was removed, I was then banned: https://archive.fo/lRNho - https://web.archive.org/web/20210901122139/https://old.reddit.com/r/undelete/comments/7v7r0c/ratheism_mod_defends_nbc_airing_scientology_ad_in/ 
+
+Permanently banned from /r/atheism for advocating for language accuracy, and against extremism. /r/atheism mods deliver even more evidence that the most megalomaniacal, power drunk, incompetent, corrupt, and abusive people run reddit. https://web.archive.org/web/20210901122520/https://old.reddit.com/r/WatchRedditDie/comments/gh29dn/permanently_banned_from_ratheism_for_advocating/ - https://archive.ph/ob7Z3
+
+
+&#x200B;
+
+/r/antinatalism - Yet more megalomaniacs controlling reddit it seems.
+https://web.archive.org/web/20210726041254/https://old.reddit.com/r/DeclineIntoCensorship/comments/orchjz/rantinatalism_yet_more_megalomaniacs_controlling/ - https://archive.ph/hmzWp 
+
+
+&#x200B;
+
+/r/banned and /r/subredditcancer are compromised. Ultimate power corrupts ultimately. https://web.archive.org/web/20210804124246/https://old.reddit.com/r/WatchRedditDie/comments/ox4m73/rbanned_and_rsubredditcancer_are_compromised/ - https://archive.ph/TIuVH 
+
+
+&#x200B;
+
+/r/GlobalOffensive & leagueoflegends: https://archive.li/QlbyN - https://web.archive.org/web/20180331172712/https://www.reddit.com/r/GlobalOffensive/comments/88irm4/sirscoots_raises_an_interesting_on_the_state_of/ 
+
+
+&#x200B;
+
+/r/teslamotors "link farm run by a guy called Fred Lambert" http://www.thedrive.com/tech/21838/the-truth-behind-electreks-dark-alliance-with-tesla “The Truth Behind Electrek's Shady Alliance with Tesla. How the most popular electric car news site quietly wages a proxy war on behalf of Elon Musk.”
+
+
+&#x200B;
+
+/r/truereddit silently censoring heavily cited comments against lockdowns during COVID: https://archive.vn/62q9F#selection-259.23-259.24 
+
+&#x200B;
+
+/r/ReportTheBadModerator https://archive.vn/2hH5K#selection-2979.24-2979.26 - /u/jaykresge - A perfect example of another incompetent fool running reddit. Trying to rectify other mod's behavior while his own behavior is so problematic. Makes up rules on the fly. Even has a "we will make up whatever rules we want" rule: https://archive.vn/iaPoj, which seems totally ironic/satirical yet he seems completely serious. Removes comments he doesn't like, without any justification. Just another kid in his own little playground. 
+
+Moved to /r/ModerationMediation. 
+
+
+
+
+&#x200B;
+
+Almost all the mods of /r/legaladvice are current or former cops. /r/ask_lawyers is better, though less populated and will not give advice on specific cases. BUT they do require that all comment responses are posted by verified lawyers. So if you ask about case law or a hypothetical situation, you will probably get a far better response. https://archive.fo/ALQzn - https://web.archive.org/web/20180928151126/https://old.reddit.com/r/bestof/comments/9jg2zz/uwaxpapers_excoriates_the_legal_advice_subreddit/ 
+
+
+
+
+&#x200B;
+
+## Political:
+
+/r/progressive + /r/liberal are compromised subs. Hard proof that /r/progressive has been captured by Clinton propagandists: https://archive.fo/VqfTK - https://web.archive.org/web/20210901125649/https://old.reddit.com/r/Kossacks_for_Sanders/comments/55v5ah/hard_proof_that_rprogressive_has_been_captured_by/ 
+
+Same thing happened to another guy: https://archive.fo/JlwDp - https://web.archive.org/web/20200727113940/https://old.reddit.com/r/Kossacks_for_Sanders/comments/5sudq3/democrats_lose_by_appealing_to_the_party_instead/ddhwbls/ 
+
+
+&#x200B;
+
+/r/democrats is compromised: https://web.archive.org/web/20210901125914/https://old.reddit.com/r/Oppression/comments/69ibjx/shadowbanned_from_rdemocrats_for_being_too/ - https://archive.ph/wip/5rWcN 
+
+
+&#x200B;
+
+/r/Tulsi may be compromised. https://archive.fo/8UhN1 - removing 2/3rds of submissions, removing lots of content critical of the DNC. More discussion, including /r/Tulsi removing mention of Tulsi AMA in /r/wayofthebern: https://archive.fo/KiF8P 
+
+
+&#x200B;
+
+/r/the_donald scale of censorship: https://i.imgur.com/2iBGWmF.png - https://archive.ph/eqTkq/71b668db5752d7ef5ba6697f1c4e30fbc2c8eaa4.png 
+
+
+&#x200B;
+
+/r/libertarian was taken over by fascists: https://archive.fo/hqDjX - https://web.archive.org/web/20210901130211/https://old.reddit.com/r/undelete/comments/aglcrw/my_post_was_removed_from_rlibertarian_for_asking/ 
+
+
+&#x200B;
+
+/r/OurPresident accused of being a sock puppet/propaganda sub: https://archive.vn/GBYqy#selection-2277.8-2281.0 - https://web.archive.org/web/20210901130304/https://old.reddit.com/r/videos/comments/hn4vs7/disinformation_on_reddit_and_how_we_can_beat_it/fx9yfpv/ (my own observations agree with their analysis) 
+
+
+&#x200B;
+
+/r/climatechange is actively letting climate denialist trolls spread their beliefs https://archive.vn/zRgyd - https://web.archive.org/web/20210901130404/https://old.reddit.com/r/videos/comments/hn4vs7/disinformation_on_reddit_and_how_we_can_beat_it/fx9l2n0/ 
+
+
+&#x200B;
+
+/r/SandersForPresident:
+
+Permanently banned and muted from r/SandersForPresident for complaining about having a comment removed that did not break the rules. https://web.archive.org/web/20210901130450/https://old.reddit.com/r/RedditCensors/comments/jym2hr/permanently_banned_and_muted_from/ - https://archive.ph/zU8it 
+
+
+
+
+
+
+
+&#x200B;
 
 # Astroturfing:
 
