@@ -174,7 +174,7 @@ Despite all this, and despite the fact that extreme mod abuse & corruption has b
 # Mod abuse - long list of examples:
 
 
-Long list of examples of mod abuse I've seen and experienced over the years. 
+Long list of examples of mod abuse I've seen and experienced over the years. Of course there are many more -- daily reports on subs like /r/subredditcancer, /r/watchredditdie, /r/declineintocensorship, etc..
 
 Subs I'm personally banned from (covered below):
 
