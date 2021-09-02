@@ -178,7 +178,7 @@ Long list of examples of mod abuse I've seen and experienced over the years.
 
 Subs I'm personally banned from (covered below):
 
-/r/progressive, /r/liberal, /r/health, /r/fitness, /r/nutrition, /r/iama, /r/diabetes, /r/medicine, /r/ketoscience, /r/ID_News, /r/psychiatry, /r/CFS, /r/atheism, /r/Starcraft, /r/psychology, /r/publichealth, /r/beyondthebump, /r/banned, /r/askscience, /r/subredditcancer, /r/malefashionadvice, /r/breastfeeding, /r/antinatalism, /r/inthenews, 
+/r/progressive, /r/liberal, /r/health, /r/fitness, /r/nutrition, /r/iama, /r/diabetes, /r/medicine, /r/ketoscience, /r/ID_News, /r/psychiatry, /r/CFS, /r/atheism, /r/Starcraft, /r/psychology, /r/publichealth, /r/beyondthebump, /r/banned, /r/askscience, /r/subredditcancer, /r/malefashionadvice, /r/breastfeeding, /r/antinatalism, /r/inthenews, /r/ontario, 
 
 ---
 
@@ -643,6 +643,10 @@ Same thing happened to another guy: https://archive.fo/JlwDp - https://web.archi
 
 Permanently banned and muted from r/SandersForPresident for complaining about having a comment removed that did not break the rules. https://web.archive.org/web/20210901130450/https://old.reddit.com/r/RedditCensors/comments/jym2hr/permanently_banned_and_muted_from/ - https://archive.ph/zU8it 
 
+
+&#x200B;
+
+Permanently banned from /r/Ontario https://old.reddit.com/message/messages/15k6ke4 for questioning a "proof of /r/NoNewNormal brigading" https://archive.ph/KLHuY 
 
 
 
