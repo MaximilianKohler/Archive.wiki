@@ -79,6 +79,9 @@ Quarantined /r/waterniggas for the word "nigga", but /r/4chan is fine even thoug
 
 2021-09-02: Admins come up with extremely sketchy reason to ban /r/NoNewNormal https://archive.ph/MZomH - https://web.archive.org/web/20210901234012/https://old.reddit.com/r/redditsecurity/comments/pfyqqn/covid_denialism_and_policy_clarifications/ after /u/Spez had said a few days prior that Reddit would not acquiesce to the demands of people who have been manipulating Reddit towards one viewpoint, and want dissenters silenced https://web.archive.org/web/20210831043145/https://old.reddit.com/r/ScienceUncensored/comments/pbxihl/uspez_responds_to_the_we_call_upon_reddit_to_take/ - https://archive.ph/mxUE5. Many of the users in comments are rightfully calling Reddit out for the BS excuse ([Eg](https://archive.ph/wNebK)), while the vast majority are calling for even more extreme action. 
 
+At the same time they started quarantining subs for "medical advice" https://web.archive.org/web/20210901211552/https://old.reddit.com/quarantine?dest=https%3A%2F%2Fold.reddit.com%2Fr%2Fcovidlonghaulers - https://archive.ph/S1Zfr 
+
+
 
 
 &#x200B;
