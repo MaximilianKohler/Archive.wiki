@@ -10,6 +10,8 @@ Summary thread that links out to much more: https://web.archive.org/web/20210223
 
 /u/Kavster92 describes the same degradation of comment quality 2/21/2019: https://archive.fo/ze7Oi#selection-2549.0-2549.1 
 
+The manipulation of reddit got even worse during COVID: https://web.archive.org/web/20210904051852/https://old.reddit.com/r/arizonapolitics/comments/iaswj7/im_finally_taking_the_time_to_do_a_full_write_up/ - https://archive.ph/vZN23 
+
 [**Link showing admins are behind it**] comming soon. 
 
 Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there should be no posts here where users are showing off any bans from any other community". https://web.archive.org/web/20210831110123/https://old.reddit.com/r/WatchRedditDie/comments/pen9rn/removed_as_wrd_moderator_by_admins/ - https://archive.ph/ZN7I0. Archives of top links for WatchRedditDie [[1](https://archive.ph/3ivsK)][[2](https://web.archive.org/web/20210117035528/https://old.reddit.com/r/WatchRedditDie/top/?sort=top&t=all)] and DelineIntoCensorship [[1](https://archive.ph/3JIkJ)][[2](https://web.archive.org/web/20210117084311/https://old.reddit.com/r/DeclineIntoCensorship/top/?sort=top&t=all)]. 
