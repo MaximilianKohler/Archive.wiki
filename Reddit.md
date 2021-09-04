@@ -159,6 +159,8 @@ More discussion about terrible mods & policies: https://web.archive.org/web/2021
 
 Not confirmed, but research suggests that /u/maxwellhill, the Reddit account with the 8th most link karma of all time, powermod of frontpage subs like r/worldnews and r/technology, first account to reach a million Karma, is/was operated by Ghislaine Maxwell https://web.archive.org/web/20210225173223/https://old.reddit.com/r/conspiracy/comments/hnfx0r/not_confirmed_but_research_suggests_that/ - https://archive.ph/3MLzk - also suggests connection with /u/anutensil. 
 
+/u/progress18: https://web.archive.org/web/20210831175104/https://old.reddit.com/user/progress18 - look at the subs they mod ([something Reddit has been actively trying to hide](https://archive.ph/olgzk#selection-1063.0-1063.10)). They are clearly a political user. You can see examples below of /r/democrats and /r/liberal being manipulated by the mods towards the center-right, and /r/health being generally corrupt and abusive. Despite years of history as a corrupt moderator, reddit admin /u/redtaboo purposely places /u/progress18 in a position of power on /r/inthenews. And /u/progress18 immediately shadowbans me and then fabricates a ridiculous excuse to permanently ban me when I question the shadowban. 
+
 &#x200B;
 
 Despite all this, and despite the fact that extreme mod abuse & corruption has been one of the main complaints over the years, the admins have not only done nothing to address it, but actively support it via changes such as:
