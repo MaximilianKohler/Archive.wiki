@@ -151,9 +151,7 @@ More discussion about terrible mods & policies: https://web.archive.org/web/2021
 12/14/2020: Reddit suspends my account for "harassment" for tagging mods to let them know they were the subject of various mod abuse reports: https://www.dropbox.com/s/54npi1pcqq4hzof/reddit%20suspends%20account%20for%20harassment.pdf?dl=0. Comments removed by Reddit admins: https://archive.vn/eBCw6. Given that username tagging is a basic function of reddit, that reddit designed, it makes zero sense for them to categorize using it as "harassment". I tagged each mod a single time. I did not tag them in multiple threads or multiple times. I had never previously tagged any of those users as far as I can remember. It seems obvious that they're trying to send a message that "we support corrupt and abusive mods". 
 
 
-&#x200B;
-
-## Specific examples:
+### Specific examples:
 
 [/u/maxwellhill](https://web.archive.org/web/20210827070212/https://old.reddit.com/user/maxwellhill), banned term list, r/politics and r/technology booted from Reddit’s list of default subreddits for a laundry list of issues that include controversial domain banning and, most notably, moderator drama. "Maxwellhill and anutensil are on one end of the moderation philosophy spectrum and theredditpope are on the opposite end" (2014): https://www.dailydot.com/layer8/reddit-maxwellhill-moderator-technology-flaw/ 
 
