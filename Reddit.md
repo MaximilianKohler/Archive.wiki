@@ -12,7 +12,7 @@ Summary thread that links out to much more: https://web.archive.org/web/20210223
 
 The manipulation of reddit got even worse during COVID: https://web.archive.org/web/20210904051852/https://old.reddit.com/r/arizonapolitics/comments/iaswj7/im_finally_taking_the_time_to_do_a_full_write_up/ - https://archive.ph/vZN23 
 
-[**Link showing admins are behind it**] comming soon. 
+If anyone still thinks it's just random mods who are at fault, the reddit admins just proved to me that's not true. The admins are 100% behind the corrupt mods. /r/news /r/worldnews /r/inthenews. This may be my last post on this topic since Reddit is now banning subs for covering mod abuse https://web.archive.org/web/20210908064438/https://old.reddit.com/r/RedditCensorship/comments/pjlxxx/if_anyone_still_thinks_its_just_random_mods_who/ 
 
 Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there should be no posts here where users are showing off any bans from any other community". https://web.archive.org/web/20210831110123/https://old.reddit.com/r/WatchRedditDie/comments/pen9rn/removed_as_wrd_moderator_by_admins/ - https://archive.ph/ZN7I0. Archives of top links for WatchRedditDie [[1](https://archive.ph/3ivsK)][[2](https://web.archive.org/web/20210117035528/https://old.reddit.com/r/WatchRedditDie/top/?sort=top&t=all)] and DelineIntoCensorship [[1](https://archive.ph/3JIkJ)][[2](https://web.archive.org/web/20210117084311/https://old.reddit.com/r/DeclineIntoCensorship/top/?sort=top&t=all)]. 
 
