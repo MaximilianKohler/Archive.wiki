@@ -8,7 +8,7 @@ Abuse multireddit: https://web.archive.org/web/20210710055446/https://old.reddit
 
 Summary thread that links out to much more: https://web.archive.org/web/20210223233517/https://old.reddit.com/r/technology/comments/apu3oz/with_the_recent_chinese_company_tencent_in_the/ - https://archive.ph/jlSHZ 
 
-/u/Kavster92 describes the same degradation of comment quality 2/21/2019: https://archive.fo/ze7Oi#selection-2549.0-2549.1 
+/u/Kavster92 describes the same degradation of comment quality 2/21/2019: https://web.archive.org/web/20210831130025/https://old.reddit.com/r/technology/comments/asvzot/advertisers_boycott_youtube_after_pedophiles/egxmlo6/ - https://archive.fo/ze7Oi#selection-2549.0-2549.1 
 
 The manipulation of reddit got even worse during COVID: https://web.archive.org/web/20210904051852/https://old.reddit.com/r/arizonapolitics/comments/iaswj7/im_finally_taking_the_time_to_do_a_full_write_up/ - https://archive.ph/vZN23 
 
