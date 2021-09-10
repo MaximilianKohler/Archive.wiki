@@ -10,25 +10,26 @@ Are my body and mind really in peak condition, enough to create a high functioni
 ## Table of Contents:
 
 * [[Adoption|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
+* [[Alcohol|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Alcohol]]
 * [[Age|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Age]]
 * [[Baby food|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Baby-food]]
 * [[Breastfeeding|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Breastfeeding]]
-  * [[Factors contributing to lack of breastfeeding|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
-  * [[Complexity of breastmilk|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
-  * [[Formula|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
-* [[Caffine|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
-* [[C-sections|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
+  * [[Factors contributing to lack of breastfeeding|https://github.com/MaximilianKohler/Archive/wiki/Maternity#factors-contributing-to-lack-of-breastfeeding]]
+  * [[Complexity of breastmilk|https://github.com/MaximilianKohler/Archive/wiki/Maternity#complexity-of-breastmilk]]
+  * [[Formula|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Formula]]
+* [[Caffeine|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Caffeine]]
+* [[C-sections|https://github.com/MaximilianKohler/Archive/wiki/Maternity#c-sections]]
 * [[Childhood environment|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Childhood-environment]]
 * [[Ear infections|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Ear-infections]]
 * [[Father|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Father]]
-* [[Health and diet|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
+* [[Health and diet|https://github.com/MaximilianKohler/Archive/wiki/Maternity#health-and-diet]]
 * [[Home birth|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Home-birth]]
-  * [[Water birth|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
-* [[Microbiome|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
-  * [[GBS (Group-B Strep)|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
+  * [[Water birth|https://github.com/MaximilianKohler/Archive/wiki/Maternity#water-birth]]
+* [[Microbiome|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Microbiome]]
+  * [[GBS (Group-B Strep)|https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep]]
 * [[Placenta eating|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Placenta-eating]]
 * [[Pregnancy|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Pregnancy]]
-* [[Sex ed|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Adoption]]
+* [[Sex ed|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sex-ed]]
 * [[Spanking|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Spanking]]
 * [[Misc|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Miscellaneous]]
 
@@ -112,7 +113,7 @@ New report finds toxic heavy metals in popular baby foods. FDA failed to warn co
 
 Lead found in 20% of baby food samples, especially juices and veggies. The baby food versions of apple juice, grape juice and carrots had detectable lead more often than the regular versions (2017): http://www.cnn.com/2017/06/16/health/lead-baby-food-partner/index.html 
 
--
+
 
 It may be safer to use whole foods, and source spices from trustworthy sources that test them for contaminants like heavy metals and publish the test results. 
 
@@ -120,7 +121,7 @@ It may be safer to use whole foods, and source spices from trustworthy sources t
 
 
 
-# Breast feeding:
+# Breastfeeding:
 
 Buy breast milk: https://www.onlythebreast.com/ 
 
@@ -167,7 +168,7 @@ Mothers’ breast milk can provide protection against infection that lasts for l
 Improved Estimates of the Benefits of Breastfeeding Using Sibling Comparisons to Reduce Selection Bias (2005): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1361236/ "Nearly all of the correlations found in the between-family model become statistically insignificant in the within-family model. **The notable exception is a persistent positive correlation between breastfeeding and cognitive ability**. This study provides persuasive evidence of a causal connection between breastfeeding and intelligence. However, it also suggests that nonexperimental studies of breastfeeding overstate some of its other long-term benefits, even if controls are included for race, ethnicity, income, and education."
 
 
--
+
 
 ## Factors contributing to lack of breastfeeding:
 
@@ -193,13 +194,13 @@ Factors affecting the initiation of breastfeeding: implications for breastfeedin
 
 
 
--
+
 
 ## Complexity of breastmilk:
 
 Changes in breast milk oligosaccharides depending on season: http://www.nature.com/articles/srep40466
 
--
+
 
 Breastmilk Composition is Dynamic: Infant Feeds, Mother Responds http://milkgenomics.org/article/breastmilk-composition-dynamic-infant-feeds-mother-responds/ 
 
@@ -215,7 +216,7 @@ Composition of breast milk microbiome varies based on a number of factors—incl
 
 Breastfeeding Practices Influence the Breast Milk Microbiota Depending on Pre-Gestational Maternal BMI and Weight Gain over Pregnancy (Apr 2021, n=136) https://www.mdpi.com/2072-6643/13/5/1518/htm "Our results confirm the importance of controlling weight during pregnancy and breastfeeding practices in terms of milk microbiota."
 
--
+
 
 Breast milk from unhealthy mothers is bad/worse/unhealthy: https://doi.org/10.1093/ecco-jcc/jjy186 "The profile of human milk metabolome, cytokines and antibodies in inflammatory bowel diseases versus healthy mothers and potential impact on the newborn (2018)"
 
@@ -223,7 +224,7 @@ LSU Health New Orleans researchers report that women’s pre-pregnancy overweigh
 
 Review, 2018: Review shows that donor milk does not promote the growth and development of preterm infants as well as maternal milk https://onlinelibrary.wiley.com/doi/abs/10.1111/apa.14702 "Many of the components in raw maternal breast milk were lacking in pasteurised donor milk, which was inferior in promoting the growth and development of very preterm infants"
 
--
+
 
 
 ## Formula:
@@ -235,7 +236,7 @@ Nestle's dark history of marketing formula:
 * https://en.wikipedia.org/wiki/Nestl%C3%A9_boycott#Baby_milk_controversy
 * https://www.zmescience.com/science/nestle-company-pollution-children/#Baby_Formula_and_Boycott
 
--
+
 
 New technologies claiming to copy human milk reuse old marketing tactics to sell baby formula and undermine breastfeeding (Jun 2021) https://theconversation.com/new-technologies-claiming-to-copy-human-milk-reuse-old-marketing-tactics-to-sell-baby-formula-and-undermine-breastfeeding-159771
 
@@ -266,7 +267,7 @@ WHO recommends the c-section rate be 10%. http://www.who.int/reproductivehealth/
 
 Most countries are 2–5x over that https://www.statista.com/statistics/283123/cesarean-sections-in-oecd-countries/ — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4743929.
 
--
+
 
 Poor health markers are primary risk factors for c-section: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3515046/ — http://www.cnn.com/2009/HEALTH/11/11/caesarean.section.risks/
 
@@ -276,11 +277,11 @@ There are also many non-medical risk factors in places where elective c-sections
 
 A user disputes the accuracy of LeapFrog and suggests https://health.usnews.com/best-hospitals and https://www.medicare.gov/hospitalcompare/search.html instead: https://archive.fo/MxQnw#selection-1689.8-1693.0
 
--
+
 
 Antibiotics for c-section births are just as effective when given after the umbilical cord is clamped as before clamping - the current practice - and could benefit newborns' developing microbiomes (Dec 2020, n=55,901) Study challenges current recommendations aimed at preventing infections https://www.rutgers.edu/news/antibiotics-c-sections-effective-after-umbilical-cord-clamped
 
--
+
 
 See http://HumanMicrobiome.info/Maternity for more on c-sections. 
 
@@ -451,7 +452,7 @@ A new study has definitively shown that regular exposure to **THC**, the main ps
 
 
 
-#Sex-ed:
+# Sex-ed:
 
 Sex education:
 
@@ -474,7 +475,7 @@ The debate on spanking kids is over — here's why you should never do it. Accor
 
 
 
-#Miscellaneous: 
+# Miscellaneous: 
 
 Plastic baby bottles shed millions of microplastics when shaken (Oct 2020) https://www.newscientist.com/article/2257599-plastic-baby-bottles-shed-millions-of-microplastics-when-shaken/ Microplastic release from the degradation of polypropylene feeding bottles during infant formula preparation.
 
