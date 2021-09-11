@@ -83,6 +83,8 @@ Quarantined /r/waterniggas for the word "nigga", but /r/4chan is fine even thoug
 
 At the same time they started quarantining subs for "medical advice" https://web.archive.org/web/20210901211552/https://old.reddit.com/quarantine?dest=https%3A%2F%2Fold.reddit.com%2Fr%2Fcovidlonghaulers - https://archive.ph/S1Zfr 
 
+Sep 10, 2021: r/NoMandatoryVax banned. https://archive.ph/k5Buu "Now that NoNewNormal is gone, they can ban any derivative subreddit without backlash because they are still small communities. This is what Reddit always does. Kills a large community over a long period of time and then wipes out every small community that branches from it in order to wipe them all off the platform, despite if any of those derivative subreddits are actually breaking the rules or not."
+
 
 
 
