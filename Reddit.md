@@ -10,7 +10,7 @@ Summary thread that links out to much more: https://web.archive.org/web/20210223
 
 /u/Kavster92 describes the same degradation of comment quality 2/21/2019: https://web.archive.org/web/20210831130025/https://old.reddit.com/r/technology/comments/asvzot/advertisers_boycott_youtube_after_pedophiles/egxmlo6/ - https://archive.fo/ze7Oi#selection-2549.0-2549.1 
 
-The manipulation of reddit got even worse during COVID: https://web.archive.org/web/20210904051852/https://old.reddit.com/r/arizonapolitics/comments/iaswj7/im_finally_taking_the_time_to_do_a_full_write_up/ - https://archive.ph/vZN23 
+The manipulation of reddit got even worse during COVID: https://web.archive.org/web/20210904051852/https://old.reddit.com/r/arizonapolitics/comments/iaswj7/im_finally_taking_the_time_to_do_a_full_write_up/ - https://archive.ph/vZN23 - beyond that write up, I unsubscribed from a number of political and non-political subs I'd been subscribed to for years due to the fact that mods were taking this opportunity to push their own agenda/preferences regarding off-topic things like COVID onto the users. A huge portion of non-COVID subs were inundated with COVID stuff - often by the mods themselves. 
 
 If anyone still thinks it's just random mods who are at fault, the reddit admins just proved to me that's not true. The admins are 100% behind the corrupt mods. /r/news /r/worldnews /r/inthenews. This may be my last post on this topic since Reddit is now banning subs for covering mod abuse https://web.archive.org/web/20210909133303/https://old.reddit.com/r/RedditCensors/comments/pk91dd/if_anyone_still_thinks_its_just_random_mods_who/ - https://archive.ph/yvfgT
 
