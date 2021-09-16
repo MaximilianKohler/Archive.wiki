@@ -685,8 +685,35 @@ Was Joe Rogan targeted by a disinformation campaign on reddit because he has peo
 
 /r/political_tweets sudden growth https://i.imgur.com/z3nh1zT.jpg - https://archive.ph/wip/TguXS 
 
+Former fracking "PR worker" explains how astroturfing is done: https://archive.fo/n3hKf  
+
+Another example: https://archive.is/PoUMo 
+
+Hillary Clinton 2016 campaign admits to paid astroturfing; CTR, correct the record: http://www.thedailybeast.com/articles/2016/04/21/hillary-pac-spends-1-million-to-correct-commenters-on-reddit-and-facebook.html - http://www.latimes.com/politics/la-na-clinton-digital-trolling-20160506-snap-htmlstory.html - https://www.opensecrets.org/pacs/lookup2.php?strID=C00578997 || Another Hillary astroturfing PAC: http://www.nytimes.com/2016/09/16/us/politics/hillary-clinton-presidential-race.html || Reddit users point it out as well: https://archive.fo/3Dgom  - https://archive.fo/Iaz1M 
+
+Confession from shill: https://archive.fo/sxn2L  
+
+Examples: https://archive.fo/2hSjj  - https://archive.fo/HRQXq  - https://archive.fo/8qy16#selection-21943.12-21949.0  
+
+Someone claiming to be CTR offers pro-Sanders mod 28k to shill for Hillary: https://archive.fo/Yyq8w  
+
+New evidence of CTR's reddit infiltration: https://archive.fo/0ONRo  
+
+Shareblue banned from /r/politics (25 Jan 2018) https://web.archive.org/web/20210916200717/https://old.reddit.com/r/politics/comments/7szc5h/announcement_shareblue_has_been_removed_from_the/ - https://archive.md/ko4Hu  
+
+CTR takeover of /r/progressive & /r/liberal: https://archive.fo/VqfTK  
+
+6/30/2018: many small (city/country) subs are being taken over: https://archive.li/hN4aD 
+
+Viral “Manspreading” Video is Staged Kremlin Propaganda designed to increase extreme views and "taking sides" (2018): https://archive.fo/QiAZP 
+
+At least 89 subs have been targeted by Russian propaganda. (2019): https://www.engadget.com/2019/02/04/russia-spam-account-problem-reddit-propaganda/ 
+
+/r/politics still being astroturfed/brigaded by pro-DNC groups 2/5/2019: https://archive.fo/gizvZ
+
 Stormfront raiding reddit: https://web.archive.org/web/20210831122621/https://old.reddit.com/r/news/comments/4nw1ah/facebook_and_reddit_accused_of_censorship_after/d47fl85/?context=3 – https://archive.ph/wip/BbaBh - http://imgur.com/a/VQUgh 
 
+Not really astroturfing, but tactics used to control the narrative and shift blame: https://archive.vn/EnucL 
 
 
 
