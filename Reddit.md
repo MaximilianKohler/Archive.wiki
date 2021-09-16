@@ -18,11 +18,11 @@ Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust ban
 
 At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20525.12)][[2](https://archive.ph/SP7SI)] /r/The_Cabal, which was dedicated to covering mod and admin abuse as well. Recent archives [[1](https://web.archive.org/web/20210827064625/https://old.reddit.com/r/The_Cabal/)][[2](https://archive.ph/nmXbT)]. Top links of all time [[1](https://web.archive.org/web/20210117041505/https://old.reddit.com/r/The_Cabal/top/?sort=top&t=all)]. 
 
-Why I Hate Reddit Mods. Reddit mods are destroying the internet. And they're being paid for it. (Aug 2021) https://www.youtube.com/watch?v=0SQ-TJKPPIg
-
 Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw 
 
 Reddit Is Cringe | The Story of Why Reddit Is Trash (Feb 2021) https://www.youtube.com/watch?v=yr6WA2sMT7A 
+
+Why I Hate Reddit Mods. Reddit mods are destroying the internet. And they're being paid for it. (Aug 2021) https://www.youtube.com/watch?v=0SQ-TJKPPIg
 
 
 
