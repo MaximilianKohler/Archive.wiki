@@ -18,7 +18,11 @@ Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust ban
 
 At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20525.12)][[2](https://archive.ph/SP7SI)] /r/The_Cabal, which was dedicated to covering mod and admin abuse as well. Recent archives [[1](https://web.archive.org/web/20210827064625/https://old.reddit.com/r/The_Cabal/)][[2](https://archive.ph/nmXbT)]. Top links of all time [[1](https://web.archive.org/web/20210117041505/https://old.reddit.com/r/The_Cabal/top/?sort=top&t=all)]. 
 
+Why I Hate Reddit Mods. Reddit mods are destroying the internet. And they're being paid for it. (Aug 2021) https://www.youtube.com/watch?v=0SQ-TJKPPIg
 
+Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw 
+
+Reddit Is Cringe | The Story of Why Reddit Is Trash (Feb 2021) https://www.youtube.com/watch?v=yr6WA2sMT7A 
 
 
 
@@ -672,10 +676,6 @@ Disinformation on Reddit and How we Can Beat It Together - Smarter Every Day 232
 Vote botting is easy: https://web.archive.org/web/20210831122139/https://old.reddit.com/r/undelete/comments/6ko7wl/reddit_admins_delete_subredditpost_after/ - https://archive.ph/wip/kbRlP - https://www.soar.sh/service/buy-reddit-upvotes/ 
 
 Reddit is Being Manipulated By Big Financial Services Companies: http://www.forbes.com/sites/jaymcgregor/2017/02/20/reddit-is-being-manipulated-by-big-financial-services-companies - https://archive.fo/muNt5 
-
-Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw 
-
-Reddit Is Cringe | The Story of Why Reddit Is Trash (Feb 2021) https://www.youtube.com/watch?v=yr6WA2sMT7A 
 
 Was Joe Rogan targeted by a disinformation campaign on reddit because he has people on to criticize it? https://www.youtube.com/watch?v=yr6WA2sMT7A?t=483. He regularly has people on that criticize the rampant group-think, and other related problematic behaviors of reddit. Like their mindless pro-lockdown circle jerk https://www.youtube.com/watch?v=xP97gfzijgc. Example of the disinformation campaign: https://archive.ph/z7HRC#selection-55227.10-55227.11 
 
