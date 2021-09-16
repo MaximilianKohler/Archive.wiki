@@ -28,6 +28,8 @@ Why I Hate Reddit Mods. Reddit mods are destroying the internet. And they're bei
 
 
 
+&#x200B;
+
 ## Table of Contents:
 
 * [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddits-promises--reneging]]
