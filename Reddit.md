@@ -24,8 +24,6 @@ Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw
 
 Reddit Is Cringe | The Story of Why Reddit Is Trash (Feb 2021) https://www.youtube.com/watch?v=yr6WA2sMT7A 
 
-Why I Hate Reddit Mods. Reddit mods are destroying the internet. And they're being paid for it. (Aug 2021) https://www.youtube.com/watch?v=0SQ-TJKPPIg
-
 
 
 &#x200B;
