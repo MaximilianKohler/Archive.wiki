@@ -329,6 +329,11 @@ Researchers find microplastics in every human tissue studied (2020) https://www.
 
 For the first time, researchers say they found microplastics in the placenta (Dec 2020) https://www.ctvnews.ca/health/for-the-first-time-researchers-say-they-found-microplastics-in-the-placenta-1.5229706 
 
+Mouse study shows microplastics infiltrate blood brain barrier (Nov 2021) https://newatlas.com/environment/microplastics-blood-brain-barrier/ 
+
+
+
+
 Microplastics can change soil properties and affect plant performance (April 2019): https://pubs.acs.org/doi/abs/10.1021/acs.est.9b01339
 
 Synthetic fabrics, such as polar fleece and nylon, shed microscopic plastic fibres when washed. Synthetic clothing has released about 5.6 million tonnes of microfibres since 1950, polluting land and water alike. (Sep 2020) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237839 
