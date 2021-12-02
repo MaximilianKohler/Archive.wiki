@@ -276,6 +276,17 @@ Pregnant women warned of 80% increased risk of miscarriage from food heated in p
 
 AAP warns of plastics, with recommendations for consumers, health sector, and government (2018): http://pediatrics.aappublications.org/content/142/2/e20181408 Food Additives and Child Health. Discussion: https://archive.fo/C9tcS 
 
+Evidence linking pregnant women’s exposure to phthalates, found in plastic packaging and common consumer products, to altered cognitive outcomes and slower information processing in their infants, with males more likely to be affected. (Feb 2021) https://news.illinois.edu/view/6367/708605600 
+
+Phthalates and attributable mortality: A population-based longitudinal cohort study and cost analysis (Oct 2021) https://www.sciencedirect.com/science/article/abs/pii/S0269749121016031 "Phthalate exposures were associated with all-cause and cardiovascular mortality"
+
+Neurotoxicity of Ortho-Phthalates: Recommendations for Critical Policy Reforms to Protect Brain Development in Children (Mar 2021) https://ajph.aphapublications.org/doi/full/10.2105/AJPH.2020.306014 
+
+Epigenetic mechanism can explain how chemicals in plastic may cause lower IQ levels in children (May 2021, n=799) https://www.uu.se/en/press/press-release/?id=5528&typ=pm&lang=en 
+
+Chemical pollutants in the home degrade fertility in both men and dogs, study finds (Mar 2019): https://www.eurekalert.org/pub_releases/2019-03/uon-cpi030119.php Independent and combined effects of diethylhexyl phthalate and polychlorinated biphenyl 153 on sperm quality in the human and dog https://www.nature.com/articles/s41598-019-39913-9 
+
+Study links high cholesterol, cardiovascular disease to plastics https://medicalxpress.com/news/2021-12-links-high-cholesterol-cardiovascular-disease.html Effects of Dicyclohexyl Phthalate Exposure on PXR Activation and Lipid Homeostasis in Mice (Dec 2021) 
 
 
 Plankton are eating the plastic dumped into the ocean. It bioaccumulates in the food chain when they get eaten. https://www.pbs.org/newshour/science/giant-plankton-eat-transport-plastic-ocean 
