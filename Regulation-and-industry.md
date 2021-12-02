@@ -319,6 +319,11 @@ Microplastics Hurt Gut Health (Mar 2019): https://www.forbes.com/sites/linhanhca
 
 Nanoplastics alter intestinal microbiome and threaten human health. (Aug 2020) Insights into nanoplastics effects on human health https://www.eurekalert.org/pub_releases/2020-12/uadb-nai122120.php 
 
+Microplastics may alter our cell metabolism. https://www.zmescience.com/science/microplastics-may-alter-our-cell-metabolism/ Polystyrene microplastics induce an immunometabolic active state in macrophages (May 2021) 
+
+
+
+
 Microplastic contamination found in common source of groundwater, researchers report. A new study is the first to report microplastics in fractured limestone aquifers - a groundwater source that accounts for 25 percent of the global drinking water supply. (2019): https://www.eurekalert.org/pub_releases/2019-01/uoia-mcf012519.php 
 
 Microplastics found in every marine mammal surveyed in UK study. The research on 50 stranded creatures, including porpoises, dolphins, grey seals and a pygmy sperm whale, found an average of 5.5 particles in their guts, the most comprehensive analysis of microplastics in wild cetaceans and seals. (2019): https://www.theguardian.com/environment/2019/jan/31/microplastics-found-every-marine-mammal-uk-study 
