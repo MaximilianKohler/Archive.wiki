@@ -332,6 +332,8 @@ Nanoplastics alter intestinal microbiome and threaten human health. (Aug 2020) I
 
 Microplastics may alter our cell metabolism. https://www.zmescience.com/science/microplastics-may-alter-our-cell-metabolism/ Polystyrene microplastics induce an immunometabolic active state in macrophages (May 2021) 
 
+Review, Nov 2021: A rapid review and meta-regression analyses of the toxicological impacts of microplastic exposure in human cells https://www.zmescience.com/science/microplastics-human-health-09122021/ "found that four specific types of harm to human cells (cell death, damage to cell membranes and allergic response) were directly caused by the microplastic that people eat"
+
 
 
 
