@@ -358,9 +358,9 @@ Synthetic fabrics, such as polar fleece and nylon, shed microscopic plastic fibr
 
 "Our results demonstrate for the first time that direct release of microfibers from garments to air as a consequence of wear is of equal importance to releases to water" (Feb 2020) https://pubs.acs.org/doi/abs/10.1021/acs.est.9b06892
 
+Researchers found substantial amounts of microplastics in freshly fallen snow in Europe and the Arctic, indicating widespread dispersion of airborne microplastic. (Aug 2019) https://archive.ph/NGk9g 
 
-
-
+A large amount of city dust is microplastics [[1](https://link.springer.com/article/10.1007/s11356-017-9674-1)][[2](https://www.sciencedirect.com/science/article/abs/pii/S0045653520329556)][[3](https://www.sciencedirect.com/science/article/pii/S016041201931952X)][[4](https://www.scientificamerican.com/article/thousands-of-tons-of-microplastics-are-falling-from-the-sky/)][[5](https://www.iucn.org/news/secretariat/201702/invisible-plastic-particles-textiles-and-tyres-major-source-ocean-pollution-%E2%80%93-iucn-study)][[6](https://www.horiba.com/en_en/science-in-action/where-do-microplastics-come-from/)].  
 
 
 
