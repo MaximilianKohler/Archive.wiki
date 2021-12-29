@@ -414,6 +414,10 @@ Johnson & Johnson Under Criminal Investigation For Concealing Cancer Risks Of Ba
 
 # Heavy metals:
 
+See also "[Water Pollution](https://github.com/MaximilianKohler/Archive/wiki/Regulation-and-industry#water-pollution)" section. 
+
+A first-ever national analysis found that an estimated 72% of Colorado children under age 6 had lead detected in their blood, well above the national rate of 51%. (Sep 2021, n=1,141,441) https://www.axios.com/local/denver/2021/11/18/colorado-children-lead-blood-water-pipes Individual- and Community-Level Factors Associated With Detectable and Elevated Blood Lead Levels in US ChildrenResults From a National Clinical Laboratory
+
 Russian researchers, together with their foreign colleagues, have demonstrated that environmental metal and metalloid pollution (lead, mercury, aluminum, and arsenic) may induce autism spectrum disorders (ASDs) (2018): https://medicalxpress.com/news/2018-09-toxic-metal-pollution-linked-autism.html 
 
 
