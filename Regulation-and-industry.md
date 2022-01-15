@@ -330,6 +330,8 @@ Microplastics Hurt Gut Health (Mar 2019): https://www.forbes.com/sites/linhanhca
 
 Nanoplastics alter intestinal microbiome and threaten human health. (Aug 2020) Insights into nanoplastics effects on human health https://www.eurekalert.org/pub_releases/2020-12/uadb-nai122120.php 
 
+PET microplastics affect human gut microbiota communities during simulated gastrointestinal digestion, first evidence of plausible polymer biodegradation during human digestion (Jan 2022) https://www.nature.com/articles/s41598-021-04489-w 
+
 Microplastics may alter our cell metabolism. https://www.zmescience.com/science/microplastics-may-alter-our-cell-metabolism/ Polystyrene microplastics induce an immunometabolic active state in macrophages (May 2021) 
 
 Review, Nov 2021: A rapid review and meta-regression analyses of the toxicological impacts of microplastic exposure in human cells https://www.zmescience.com/science/microplastics-human-health-09122021/ "found that four specific types of harm to human cells (cell death, damage to cell membranes and allergic response) were directly caused by the microplastic that people eat"
