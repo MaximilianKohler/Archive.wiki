@@ -198,7 +198,7 @@ https://archive.fo/ZX660#selection-8913.10-8913.11
 
 # Toxic chemicals & other toxins:
 
-Healthcare costs & how to avoid (3, 6, 7, PC, plastics): https://archive.fo/6uvQp 
+Chemical pollution has passed safe limit for humanity, say scientists (Jan 2022) https://www.theguardian.com/environment/2022/jan/18/chemical-pollution-has-passed-safe-limit-for-humanity-say-scientists
 
 12 Hormone-Altering Chemicals and How to Avoid Them http://www.ewg.org/research/dirty-dozen-list-endocrine-disruptors 
 
@@ -266,6 +266,7 @@ Precancerous growths in 40% of rats. Is added to skim milk: https://archive.fo/D
 
 
 # Plastic:
+
 Problems with plastic; toxicity, pollution. The Recycling Scam. The promotion of recycling has proven particularly useful to the industry in shifting responsibility for the waste to consumers, but much of what is “recycled” ends up in landfills or incinerators, and we’re well past the point where anything short of limiting production will alleviate the problem. (Jul 2019) https://theintercept.com/2019/07/20/plastics-industry-plastic-recycling/ 
 
 Sperm counts are on the decline – could plastics be to blame? A recent study that tested both men and dogs added to concerns that chemicals in the environment are damaging the quality and quantity of sperm (May 2019) https://www.theguardian.com/us-news/2019/may/24/toxic-america-sperm-counts-plastics-research 
@@ -296,7 +297,11 @@ And kills other ocean animals: https://www.theguardian.com/environment/2016/jun/
 How plastic from clothing gets into seafood (2019): https://www.youtube.com/watch?v=beUhzQAkanM 
 
 
+Healthcare costs & how to avoid (3, 6, 7, PC, plastics): https://archive.fo/6uvQp 
+
+
 ## BPA:
+
 Bisphenol A and human health: A review of the literature (2013): https://doi.org/10.1016/j.reprotox.2013.08.008 
 
 Daily exposure to BPA in amounts that are FDA-approved to be “safe” may still be altering insulin release and be enough to have implications for the development of Type 2 diabetes and other metabolic diseases, finds the first study of its kind. https://archive.fo/KCgCa (only 8 people). Experimental BPA Exposure and Glucose-Stimulated Insulin Response in Adult Men and Women (2018): https://doi.org/10.1210/js.2018-00151
