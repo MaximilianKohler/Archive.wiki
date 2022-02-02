@@ -194,6 +194,8 @@ Subs I'm personally banned from (covered below):
 
 /r/progressive, /r/liberal, /r/health, /r/fitness, /r/nutrition, /r/iama, /r/diabetes, /r/medicine, /r/ketoscience, /r/zerocarb (shadowban), /r/ID_News, /r/psychiatry, /r/CFS, /r/atheism, /r/Starcraft, /r/psychology, /r/publichealth, /r/babybumps, /r/beyondthebump, /r/banned, /r/askscience, /r/subredditcancer, /r/malefashionadvice, /r/breastfeeding, /r/antinatalism, /r/inthenews, /r/ontario, 
 
+Jan 2022: These subs autobanned me for commenting in /r/LockdownSkepticism: /r/pics, /r/HolUp, /r/Showerthoughts, /r/rant, /r/PoliticalHumor, /r/thanosdidnothingwrong, /r/sandiego.
+
 ---
 
 &#x200B;
