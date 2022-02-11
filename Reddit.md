@@ -16,6 +16,12 @@ If anyone still thinks it's just random mods who are at fault, the reddit admins
 
 Reddit’s 2021 Mod Summit was incredibly revealing. These aren't people I'd trust to tie my shoe laces, much less run one of the biggest and most important websites in the world. And their new "true block" announcement is a perfect example that they're either horribly corrupt or incompetent. (Dec 2021) https://web.archive.org/web/20211228045659/https://old.reddit.com/r/DeclineIntoCensorship/comments/rptsn5/reddits_2021_mod_summit_was_incredibly_revealing/
 
+Examples of true block being abused shortly after it went live:
+
+1. We need to talk about people weaponizing the block feature. https://web.archive.org/web/20220126213522/https://old.reddit.com/r/ModSupport/comments/sd7zsa/we_need_to_talk_about_people_weaponizing_the/
+2. Testing Reddit's new block feature and its effects on spreading misinformation and propaganda. https://web.archive.org/web/20220202172730/https://old.reddit.com/r/TheoryOfReddit/comments/sdcsx3/testing_reddits_new_block_feature_and_its_effects/ 
+
+
 Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there should be no posts here where users are showing off any bans from any other community". https://web.archive.org/web/20210831110123/https://old.reddit.com/r/WatchRedditDie/comments/pen9rn/removed_as_wrd_moderator_by_admins/ - https://archive.ph/ZN7I0. Archives of top links for WatchRedditDie [[1](https://archive.ph/3ivsK)][[2](https://web.archive.org/web/20210117035528/https://old.reddit.com/r/WatchRedditDie/top/?sort=top&t=all)] and DeclineIntoCensorship [[1](https://archive.ph/3JIkJ)][[2](https://web.archive.org/web/20210117084311/https://old.reddit.com/r/DeclineIntoCensorship/top/?sort=top&t=all)]. 
 
 At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20525.12)][[2](https://archive.ph/SP7SI)] /r/The_Cabal, which was dedicated to covering mod and admin abuse as well. Recent archives [[1](https://web.archive.org/web/20210827064625/https://old.reddit.com/r/The_Cabal/)][[2](https://archive.ph/nmXbT)]. Top links of all time [[1](https://web.archive.org/web/20210117041505/https://old.reddit.com/r/The_Cabal/top/?sort=top&t=all)]. 
