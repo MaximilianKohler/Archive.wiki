@@ -55,6 +55,8 @@ http://www.instantfamily.org
 
 # Alcohol: 
 
+C.D.C. tells sexually active women of childbearing age not to drink alcohol unless they are on birth control https://www.cdc.gov/vitalsigns/fasd/index.html 
+
 PBS coverage of fetal alcohol disorder: https://archive.fo/aDAhM
 
 No amount of alcohol is safe (2015): https://www.livescience.com/52515-pregnant-women-no-drinking-alcohol.html
