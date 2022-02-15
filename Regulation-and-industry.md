@@ -589,6 +589,7 @@ At least 33 US cities used water testing 'cheats' over lead concerns: http://www
 
 "NYC fudged records to show day care centers’ water was tested for lead, but no tests were performed. DOHMH — the agency that's required to inspect all 11,000 child care centers in New York City annually — had more or less given up on the task." (2016) http://www.nydailynews.com/new-york/nyc-faked-day-care-centers-lead-water-level-test-records-article-1.2686760 
 
+&#x200B;
 
 
 Teflon, PFOA, PFAS contaminating water supply (Aug 2016): https://thinkprogress.org/millions-of-americans-may-be-drinking-toxic-water-harvard-study-finds-5778082bf7aa/ 
@@ -612,6 +613,8 @@ Another documentary and press articles on GEN X: https://archive.fo/m5CA1
 Microplastic contamination found in common source of groundwater, researchers report. A new study is the first to report microplastics in fractured limestone aquifers - a groundwater source that accounts for 25 percent of the global drinking water supply. (2019): https://www.eurekalert.org/pub_releases/2019-01/uoia-mcf012519.php 
 
 Drug pollution in rivers reaching damaging levels for animals and ecosystems. Between 1995 and 2015 it found that rising concentrations of the drugs and the increasing number of water tables affected meant the risks to aquatic ecosystems are 10 to 20 times higher than two decades earlier.  (Feb 2019): https://www.independent.co.uk/environment/drug-pollution-in-rivers-reaching-damaging-levels-for-animals-and-ecosystems-scientists-warn-a8792566.html 
+
+Drugs have dangerously polluted the world’s rivers, scientists warn. Pharmaceutical pollution poses ‘global threat to human and environmental health’, major study finds (Feb 2022) https://www.theguardian.com/environment/2022/feb/14/drugs-have-dangerously-polluted-the-worlds-rivers-scientists-warn
 
 3/7/2019 update on Flint water situation, and info on Portland water contamination: https://archive.fo/yLV2d
 
