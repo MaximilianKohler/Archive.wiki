@@ -99,7 +99,7 @@ At the same time they started quarantining subs for "medical advice" https://web
 
 Sep 10, 2021: r/NoMandatoryVax banned. [A seemingly completely legitimate topic](https://www.nytimes.com/2021/09/10/opinion/politics/biden-vaccine-mandate.html) gets completely shut down by Reddit with the excuse that it was similar to a previously banned community. https://archive.ph/k5Buu "Now that NoNewNormal is gone, they can ban any derivative subreddit without backlash because they are still small communities. This is what Reddit always does. Kills a large community over a long period of time and then wipes out every small community that branches from it in order to wipe them all off the platform, despite if any of those derivative subreddits are actually breaking the rules or not."
 
-
+Mar 2022: They [quarantine](https://archive.ph/94pWY) /r/Russia, and remove a mod of that sub for acting in "bad faith". While ignoring the fact that mods manipulating subs' content according to their own biases & agendas is the norm across reddit https://web.archive.org/web/20220306013314/https://old.reddit.com/r/reddit/comments/t6mdb8/supporting_ukraine_and_our_community/
 
 
 &#x200B;
