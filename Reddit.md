@@ -689,9 +689,24 @@ Vote botting is easy: https://web.archive.org/web/20210831122139/https://old.red
 
 Reddit is Being Manipulated By Big Financial Services Companies: http://www.forbes.com/sites/jaymcgregor/2017/02/20/reddit-is-being-manipulated-by-big-financial-services-companies - https://archive.fo/muNt5 
 
+Reddit has removed their blog post identifying Eglin Air Force Base as the most reddit-addicted "city" - Eglin is often cited as the source of some government social-media propaganda/astroturfing programs (2016) https://web.archive.org/web/20210103192111/https://old.reddit.com/r/Blackout2015/comments/4ylml3/reddit_has_removed_their_blog_post_identifying/ 
+
 Was Joe Rogan targeted by a disinformation campaign on reddit because he has people on to criticize it? https://www.youtube.com/watch?v=yr6WA2sMT7A?t=483. He regularly has people on that criticize the rampant group-think, and other related problematic behaviors of reddit. Like their mindless pro-lockdown circle jerk https://www.youtube.com/watch?v=xP97gfzijgc. Example of the disinformation campaign: https://archive.ph/z7HRC#selection-55227.10-55227.11 
 
+Disinformation comment where the links don't support the claims, and most of them bizarrely lead back to the original comment. This is a perfect example of "people will believe anything that looks authoritative, especially if it's what they want to hear": https://archive.ph/wip/Q2YCO - https://web.archive.org/web/20210912170253/https://old.reddit.com/r/ToiletPaperUSA/comments/ln1sif/turning_point_usa_and_young_americas_foundation/h21ph7s/ - https://archive.ph/QL01y 
+
+/r/OurPresident accused of being a sock puppet/propaganda sub: https://archive.vn/GBYqy#selection-2277.8-2281.0 - https://web.archive.org/web/20210901130304/https://old.reddit.com/r/videos/comments/hn4vs7/disinformation_on_reddit_and_how_we_can_beat_it/fx9yfpv/ (my own observations agree with their analysis) 
+
+"FYI, lrlourpresident, mod of subreddits like MurderedByAOC and OurPresident, has been offline since the US put in serious sanctions against Russia for Ukraine." https://web.archive.org/web/20220323093010/https://old.reddit.com/r/ActiveMeasures/comments/titwwg/fyi_lrlourpresident_mod_of_subreddits_like/ /u/lrlourpresident - https://web.archive.org/web/20220323030718/https://old.reddit.com/user/lrlourpresident 
+
 /r/political_tweets sudden growth https://i.imgur.com/z3nh1zT.jpg - https://archive.ph/wip/TguXS 
+
+/r/TheseFuckingAccounts - suspicious user activity
+
+/r/ActiveMeasures/ - space to discuss Russia-style propaganda and censorship in both the United States and around the world, with a particular emphasis on examples found within the reddit community. 
+
+
+
 
 Former fracking "PR worker" explains how astroturfing is done: https://archive.fo/n3hKf  
 
