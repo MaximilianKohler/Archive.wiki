@@ -30,6 +30,7 @@ Are my body and mind really in peak condition, enough to create a high functioni
 * [[Placenta eating|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Placenta-eating]]
 * [[Pregnancy|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Pregnancy]]
 * [[Sex ed|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sex-ed]]
+* [[Sleep|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sleep]]
 * [[Spanking|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Spanking]]
 * [[Misc|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Miscellaneous]]
 
@@ -464,6 +465,13 @@ How the Dutch Do Sex Ed. In the Netherlands, one of the world’s most gender-eq
 Norwegian state sex ed videos: https://old.reddit.com/r/Documentaries/comments/375dtx/puberty_2015_sexual_education_norwegian_state/crju8ek
 
 
+
+
+
+
+# Sleep:
+
+What really happens when babies are left to cry it out? Some parents see "sleep training" as the key to a good night's rest. Others argue that it's distressing for babies. What do scientists say about its risks and benefits? (Mar 2022) https://www.bbc.com/future/article/20220322-how-sleep-training-affects-babies
 
 
 
