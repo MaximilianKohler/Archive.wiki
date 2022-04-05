@@ -1,6 +1,6 @@
 Archive of various subjects I had previously kept at https://web.archive.org/web/20210618042450/https://old.reddit.com/r/MaxKArchive/. 
 
-Moving things here because the Reddit admins have steered Reddit into the sewer. https://web.archive.org/web/20210710055446/https://old.reddit.com/user/maximiliankohler/m/abuse/
+Moving things here because the Reddit admins have steered Reddit into the sewer. https://github.com/MaximilianKohler/Archive/wiki/Reddit
 
 I will update with more links soon. 
 
