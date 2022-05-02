@@ -432,6 +432,8 @@ The 2019 US guidelines ignored those systematic reviews & new evidence, and down
 
 2017 article: https://evidencebasedbirth.com/groupbstrep/
 
+2008 Swedish article says antibiotics should only be given for GBS under certain conditions: https://www.dagensmedicin.se/artiklar/2019/03/01/tumme-upp-for-antidot-och-sglt-hammare/ 
+
 
 
 
