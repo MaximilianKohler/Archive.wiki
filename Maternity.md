@@ -156,6 +156,8 @@ Longer duration of breastfeeding is linked with increased intelligence in adulth
 
 A few studies haven’t found a tie to cognitive capacity, but most have. Over all, a new review of 17 studies found a mean gain of three I.Q. points for children who were breast-fed: http://www.nytimes.com/2015/10/22/opinion/the-miracle-breast-milk-elixir.html –  A recent survey by Acta Paediatrica of 130 estimates found that **breast-feeding promotion on average increased exclusive breast-feeding by an astonishing 44 percent**. 
 
+Breastfeeding duration is associated with improved cognitive scores at ages 5 through 14, even after controlling for socioeconomic position and maternal cognitive ability (May 2022, n=7,855) https://neurosciencenews.com/breastfeeding-cognition-20663/ To what extent does confounding explain the association between breastfeeding duration and cognitive development up to age 14? Findings from the UK Millennium Cohort Study.
+
 Babies Who Are Breast-Fed Are Better Protected Against Pollution (2015): http://time.com/3895428/babies-breastfed-pollution-protection/
 
 Long-term effects of birth weight and breastfeeding duration on inflammation in early adulthood (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4043079/ - controlled for other variables. 
