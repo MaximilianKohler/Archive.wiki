@@ -48,6 +48,8 @@ Religious fundamentalists and dogmatic individuals are more likely to believe fa
 
 Study predicts political beliefs with 83% accuracy using brain scans: http://old.reddit.com/r/science/comments/18n7of/study_predicts_political_beliefs_with_83_percent/ 
 
+Brain scans of people taken while they performed various tasks – and even did nothing – accurately predicted whether they were politically conservative or liberal, according to the largest study of its kind. (Jun 2022, n=174) https://news.osu.edu/brain-scans-remarkably-good-at-predicting-political-ideology/ Functional Connectivity Signatures of Political Ideology. 
+
 Disgust response predicts left or right wing with 95% accuracy: http://www.newscientist.com/article/dn26481-left-or-rightwing-brains-disgust-response-tells-all.html 
 
 &#x200B;
@@ -68,11 +70,11 @@ Supporters of a political party change their policy views “immediately and sub
 # The problems/negatives of low-tax and "small government" policies:
 
 
-Lower taxes simply changes who pays for stuff. It switches it from the rich to the poor. Tax cuts are essentially a regressive tax: https://www.reddit.com/r/Economics/comments/4a4hzc/nobel_prize_economist_says_american_inequality/d0xmglb  
+Lower taxes simply changes who pays for stuff. It switches it from the rich to the poor. Tax cuts are essentially a regressive tax: https://old.reddit.com/r/Economics/comments/4a4hzc/nobel_prize_economist_says_american_inequality/d0xmglb  
 
 *"Early stage capitalism is like the beginning of Monopoly, when everyone can afford to move around the board a couple of times and it seems basically fair because you don't often get completely screwed for landing on the wrong spot. Late stage capitalism is like the end of Monopoly, where no one can afford to move around the board because one guy already owns all the stuff."* - This can be counteracted with things like higher taxes on the rich, minimum wage, unions, welfare/social safety nets, etc..
 
-Einstein predicted the inequality we're currently plagued with in his article titled "Why Socialism": https://www.reddit.com/r/politics/comments/3jqwp8/americas_silentbutdeadly_billionaires_how_our/curoths
+Einstein predicted the inequality we're currently plagued with in his article titled "Why Socialism": https://old.reddit.com/r/politics/comments/3jqwp8/americas_silentbutdeadly_billionaires_how_our/curoths
 
 Lack of mental illness treatment, law services for the poor https://www.youtube.com/watch?v=bJ4nKLhARqw
 
@@ -116,7 +118,7 @@ The current state of economic inequality in America – https://www.youtube.com/
 
 # Healthcare: 
 
-"As happens to many Americans, when he lost his job, he lost his health insurance. He now owes $171,569.44 for the six nights he spent at the hospital." http://www.reddit.com/r/politics/comments/1l5ahk/as_happens_to_many_americans_when_he_lost_his_job/
+"As happens to many Americans, when he lost his job, he lost his health insurance. He now owes $171,569.44 for the six nights he spent at the hospital." http://old.reddit.com/r/politics/comments/1l5ahk/as_happens_to_many_americans_when_he_lost_his_job/
 
 Prior to ObamaCare 45,000 deaths annually linked to lack of health coverage: http://news.harvard.edu/gazette/story/2009/09/new-study-finds-45000-deaths-annually-linked-to-lack-of-health-coverage/ 
 
@@ -124,7 +126,7 @@ Preventative care causes over 40% cost reduction: http://www.ncbi.nlm.nih.gov/pm
 
 Administrative overhead is 3x less for single payer: http://www.nejm.org/doi/full/10.1056/NEJMsa022033 
 
-Insurance companies add at least 40% to the cost of healthcare in the US – http://www.reddit.com/r/politics/comments/22vifz/the_united_states_of_america_ends_up_spending/cgqykwt
+Insurance companies add at least 40% to the cost of healthcare in the US – http://old.reddit.com/r/politics/comments/22vifz/the_united_states_of_america_ends_up_spending/cgqykwt
 
 Single payer would help address the obesity epidemic: http://www.pnhp.org/news/2015/may/obesity-epidemic-is-another-reason-for-single-payer 
 
@@ -132,21 +134,21 @@ US has the worst and most expensive healthcare in the world: http://www.thefisca
 
 Highest per capita spending with lowest life expectancy: http://www.businessinsider.com/life-expectancy-vs-healthcare-spending-2014-3 
 
-France spends half as much as the US and has the best system in the world – http://www.reddit.com/r/politics/comments/1oz3wc/privatization_benefits_the_1_while_public/ccx3ds5 Plus **the US already spends as much government money as a percentage of GDP on its healthcare system as most European countries, but without the benefits & coverage of universal healthcare**. 
+France spends half as much as the US and has the best system in the world – http://old.reddit.com/r/politics/comments/1oz3wc/privatization_benefits_the_1_while_public/ccx3ds5 Plus **the US already spends as much government money as a percentage of GDP on its healthcare system as most European countries, but without the benefits & coverage of universal healthcare**. 
 
 CBO says erasing state lines will NOT increase competition and lower prices: http://www.cbo.gov/sites/default/files/cbofiles/ftpdocs/66xx/doc6639/hr2355.pdf 
 
-Suicide rate up 30% as government slashes mental health budgets – http://www.reddit.com/r/politics/comments/1owts3/suicide_rate_climbs_by_30_percent_in_kansas_as/ 
+Suicide rate up 30% as government slashes mental health budgets – http://old.reddit.com/r/politics/comments/1owts3/suicide_rate_climbs_by_30_percent_in_kansas_as/ 
 
 Example of the affects of budget cuts; mental illness: https://www.youtube.com/watch?v=MG28QlexEDo 
 
-After Texas defunded Planned Parenthood, low-income women lost access to highly effective contraception and Medicaid births increased 27%: https://www.reddit.com/r/science/comments/445qql/after_texas_defunded_planned_parenthood_lowincome/ 
+After Texas defunded Planned Parenthood, low-income women lost access to highly effective contraception and Medicaid births increased 27%: https://old.reddit.com/r/science/comments/445qql/after_texas_defunded_planned_parenthood_lowincome/ 
 
 Florida leads U.S. in new HIV cases after years of cuts (from Republican Gov Rick Scott) in public health: http://www.miamiherald.com/news/state/florida/article56192770.html 
 
-Free birth control in Colorado dropped teen births by 40% and  teen abortions by 42%:  http://www.reddit.com/r/politics/comments/2a2qp7/colorado_offered_free_birth_control_and_teen/ – http://www.nytimes.com/2015/07/06/science/colorados-push-against-teenage-pregnancies-is-a-startling-success.html 
+Free birth control in Colorado dropped teen births by 40% and  teen abortions by 42%: http://old.reddit.com/r/politics/comments/2a2qp7/colorado_offered_free_birth_control_and_teen/ – http://www.nytimes.com/2015/07/06/science/colorados-push-against-teenage-pregnancies-is-a-startling-success.html 
 
-Free birth control and proper sex ed decrease teen pregnancy and abortion: https://www.reddit.com/r/science/comments/2i16hm/surprise_free_birth_control_and_sex_education/ 
+Free birth control and proper sex ed decrease teen pregnancy and abortion: https://old.reddit.com/r/science/comments/2i16hm/surprise_free_birth_control_and_sex_education/ 
 
 Offering free birth control is MUCH cheaper than the cost of children to the welfare system.
 
@@ -164,7 +166,7 @@ Offering free birth control is MUCH cheaper than the cost of children to the wel
 
 # Housing:
 
-It's cheaper to provide homeless & mentally ill people with housing – http://www.reddit.com/r/TrueReddit/comments/22i81i/housing_is_most_costeffective_treatment_for/  – http://www.reddit.com/r/politics/comments/26b7gh/stunning_data_proves_yet_again_housing_the/  – http://mic.com/articles/86251/study-reveals-it-costs-less-to-give-the-homeless-housing-than-to-leave-them-on-the-street  - http://thinkprogress.org/economy/2014/05/27/3441772/florida-homeless-financial-study/ 
+It's cheaper to provide homeless & mentally ill people with housing – http://old.reddit.com/r/TrueReddit/comments/22i81i/housing_is_most_costeffective_treatment_for/  – http://old.reddit.com/r/politics/comments/26b7gh/stunning_data_proves_yet_again_housing_the/  – http://mic.com/articles/86251/study-reveals-it-costs-less-to-give-the-homeless-housing-than-to-leave-them-on-the-street  - http://thinkprogress.org/economy/2014/05/27/3441772/florida-homeless-financial-study/ 
 
 Utah ends homelessness by providing housing: http://www.latimes.com/nation/la-na-utah-housing-first-20150524-story.html 
 
@@ -173,7 +175,7 @@ PBS Newshour piece on housing, poverty, eviction, and housing vouchers: https://
 
 ## Homeless:
 
-Only 16-20% of people who are homeless suffer from a mental illness. "In the documentary project, most of the people I interviewed became homeless due to medical expenses.": https://www.reddit.com/r/explainlikeimfive/comments/3t5t7n/eli5_why_is_it_so_easy_to_take_in_10k_refugees/cx3i9vv 
+Only 16-20% of people who are homeless suffer from a mental illness. "In the documentary project, most of the people I interviewed became homeless due to medical expenses.": https://old.reddit.com/r/explainlikeimfive/comments/3t5t7n/eli5_why_is_it_so_easy_to_take_in_10k_refugees/cx3i9vv 
 
 5 myths about the homeless: http://www.washingtonpost.com/wp-dyn/content/article/2010/07/09/AR2010070902357.html 
 
@@ -202,7 +204,7 @@ Study: Helping Poor People Doesn't Make Them "Lazy": https://www.youtube.com/wat
 
 In 18 European countries, study finds increasing employment commitment as social spending gets more generous and activating: http://wes.sagepub.com/content/early/2014/11/20/0950017014542499.abstract
 
-Unemployment benefits stimulate economy. Taking away unemployment benefits doesn't make people find jobs: http://thinkprogress.org/economy/2014/05/20/3439561/long-term-unemployment-jobs-illinois/ – http://www.reddit.com/r/politics/comments/2675pb/no_taking_away_unemployment_benefits_doesnt_make/ – http://www.dailykos.com/story/2014/09/12/1329302/-Republicans-Caught-in-A-Colossal-Lie-About-Unemployment-Benefits 
+Unemployment benefits stimulate economy. Taking away unemployment benefits doesn't make people find jobs: http://thinkprogress.org/economy/2014/05/20/3439561/long-term-unemployment-jobs-illinois/ – http://old.reddit.com/r/politics/comments/2675pb/no_taking_away_unemployment_benefits_doesnt_make/ – http://www.dailykos.com/story/2014/09/12/1329302/-Republicans-Caught-in-A-Colossal-Lie-About-Unemployment-Benefits 
 
 SSDI payments are 99.8% accurate. More people on the program because of baby boomers,  increased female work force participation, and state level cuts to worker's comp. Criteria are very strict. 2/3 applicants are denied. **1/5 die within 5 years of receiving benefits**: https://www.youtube.com/watch?v=MkQ04rGpre4&t=1m 
 
@@ -231,16 +233,16 @@ Food stamp fraud (lack of) – http://mediamatters.org/blog/2013/08/19/fox-misle
 
 See Upton Sinclair's book "The Jungle".
 
-Most regulation comes as a result from people dying. Example: [After children die from fires, Governor announces all daycares must be licensed and inspected](https://www.reddit.com/r/atheism/comments/2pl2dv/after_children_die_from_fires_virginia_governor/).
+Most regulation comes as a result from people dying. Example: [After children die from fires, Governor announces all daycares must be licensed and inspected](https://old.reddit.com/r/atheism/comments/2pl2dv/after_children_die_from_fires_virginia_governor/).
 
 *"A building inspector here. I understand why property owners hate us, but every line of building code was put there because someone somewhere paid with their life for imposed and enforced safety standards."*
-https://www.reddit.com/r/worldnews/comments/3qwc48/at_least_21_dead_80_wounded_in_blast_at_bucharest/cwj3kdl 
+https://old.reddit.com/r/worldnews/comments/3qwc48/at_least_21_dead_80_wounded_in_blast_at_bucharest/cwj3kdl 
 
-Costs of regulation; if someone doesn't pay for prevention someone will have to pay for treatment: https://www.reddit.com/r/news/comments/4h4tmi/scientists_say_fracking_wastewater_spills_are/d2nfev7
+Costs of regulation; if someone doesn't pay for prevention someone will have to pay for treatment: https://old.reddit.com/r/news/comments/4h4tmi/scientists_say_fracking_wastewater_spills_are/d2nfev7
 
 -------
 
-EPA 28 years behind on chemicals review due to lack of funding: https://www.reddit.com/r/news/comments/29finh/epa_lapses_28_years_on_chemicals_review_hundreds/
+EPA 28 years behind on chemicals review due to lack of funding: https://old.reddit.com/r/news/comments/29finh/epa_lapses_28_years_on_chemicals_review_hundreds/
 
 An example of the consequences of this:
 
@@ -252,40 +254,40 @@ Ban on leaded gasoline linked to reduction in crime: http://www.npr.org/template
 
 Schools across the country have lead-contaminated water due to lack of regulation: http://www.motherjones.com/environment/2016/03/newark-baltimore-camden-bosteon-flint-public-schools-bottled-water-lead-contamination – http://www.usatoday.com/story/news/nation/2016/03/17/drinking-water-lead-schools-day-cares/81220916/ 
 
-Lead contamination of public water systems across the country: https://www.reddit.com/r/news/comments/4e8azf/an_associated_press_investigation_of/ 
+Lead contamination of public water systems across the country: https://old.reddit.com/r/news/comments/4e8azf/an_associated_press_investigation_of/ 
 
 Lead poisoning is widespread across the country and disproportionately affects the poor: http://act.colorofchange.org/sign/congress-durbin-lead-bill-2016 
 
 
 
-Companies cannot be trusted to self-regulate, they lie and coverup for profit: http://www.reddit.com/r/news/comments/29finh/epa_lapses_28_years_on_chemicals_review_hundreds/cikmtfc 
+Companies cannot be trusted to self-regulate, they lie and coverup for profit: http://old.reddit.com/r/news/comments/29finh/epa_lapses_28_years_on_chemicals_review_hundreds/cikmtfc 
 
-[Companies building dam ignore geologists warnings, 4 years later dam causes 2500 deaths](https://www.reddit.com/r/todayilearned/comments/3mklc0/til_nuclear_generated_electricity_by_far_kills/cvftsgd)
+[Companies building dam ignore geologists warnings, 4 years later dam causes 2500 deaths](https://old.reddit.com/r/todayilearned/comments/3mklc0/til_nuclear_generated_electricity_by_far_kills/cvftsgd)
 
-FRONTLINE | A Dangerous Business (2003) - How the McWane corporation forces workers to operate in an unsafe and illegal manner, whilst simultaneously covering up their systematic flouting of safety regulations, leading to death, dismemberment and pollution, all to pad their bottom line: https://www.reddit.com/r/Documentaries/comments/3t5tf6/frontline_a_dangerous_business_2003_how_the/ 
+FRONTLINE | A Dangerous Business (2003) - How the McWane corporation forces workers to operate in an unsafe and illegal manner, whilst simultaneously covering up their systematic flouting of safety regulations, leading to death, dismemberment and pollution, all to pad their bottom line: https://old.reddit.com/r/Documentaries/comments/3t5tf6/frontline_a_dangerous_business_2003_how_the/ 
 
-[Peanut plant linked to deadly outbreak faked salmonella results](http://www.cbsnews.com/news/feds-peanut-plant-linked-to-deadly-outbreak-faked-salmonella-results/) – http://consumerist.com/2014/09/19/former-peanut-butter-moguls-found-guilty-of-knowingly-shipping-contaminated-food/  – [Caused 9 deaths](https://www.reddit.com/r/news/comments/3luw0z/peanut_company_ceo_sentenced_to_28_years_in/)
+[Peanut plant linked to deadly outbreak faked salmonella results](http://www.cbsnews.com/news/feds-peanut-plant-linked-to-deadly-outbreak-faked-salmonella-results/) – http://consumerist.com/2014/09/19/former-peanut-butter-moguls-found-guilty-of-knowingly-shipping-contaminated-food/  – [Caused 9 deaths](https://old.reddit.com/r/news/comments/3luw0z/peanut_company_ceo_sentenced_to_28_years_in/)
 
 [Company knowingly allows salmonella-contaminated chocolates to be sold](http://www.foodproductiondaily.com/Safety-Regulation/Court-fines-Cadbury-1.5m-over-salmonella-contamination)
 
 [Self-regulation has had disastrous consequences across the New Zealand economy, from mining to electricity to health and safety](http://news.xinhuanet.com/english/business/2014-02/20/c_133130902.htm)
 
 
-Bush deregulation of coal led to deaths: https://www.reddit.com/r/science/comments/2gjvv6/black_lung_making_comeback_among_miners_has/ckk2gov
+Bush deregulation of coal led to deaths: https://old.reddit.com/r/science/comments/2gjvv6/black_lung_making_comeback_among_miners_has/ckk2gov
 
-A month before a major catastrophe (due to lack of regulation – a clear demonstration of the consequences of these types of policies), libertarian senator Paul fought to nerf the EPA: http://www.reddit.com/r/politics/comments/22ngkn/meta_the_state_of_rpolitics_and_developing_as_a/cguzyx4
+A month before a major catastrophe (due to lack of regulation – a clear demonstration of the consequences of these types of policies), libertarian senator Paul fought to nerf the EPA: http://old.reddit.com/r/politics/comments/22ngkn/meta_the_state_of_rpolitics_and_developing_as_a/cguzyx4
 
-Lack of regulation results in buildings collapsing: https://www.reddit.com/r/worldnews/comments/2wlq7q/fire_rips_through_torch_skyscraper_in_dubai_one/cos5bv3
+Lack of regulation results in buildings collapsing: https://old.reddit.com/r/worldnews/comments/2wlq7q/fire_rips_through_torch_skyscraper_in_dubai_one/cos5bv3
 
 NOAA Report: Deepwater Horizon oil spill caused biggest dolphin die-off in Gulf's history: http://www.pbs.org/newshour/updates/noaa-identifies-bp-oil-spill-caused-massive-dolphin-deaths/
 
-Bayer sold HIV and Hepatitis C contaminated blood products that caused up to 10,000 people in U.S.A alone to contract HIV. After they found out they pulled it off the shelves in the U.S. and sold it to countries in Asia and Latin America so they wouldn't lose money from it.  https://www.reddit.com/r/todayilearned/comments/2kz9ei/til_bayer_sold_hiv_and_hepatitis_c_contaminated/
+Bayer sold HIV and Hepatitis C contaminated blood products that caused up to 10,000 people in U.S.A alone to contract HIV. After they found out they pulled it off the shelves in the U.S. and sold it to countries in Asia and Latin America so they wouldn't lose money from it.  https://old.reddit.com/r/todayilearned/comments/2kz9ei/til_bayer_sold_hiv_and_hepatitis_c_contaminated/
 
 [Ohio contractor orders illegal dumping of fracking waste and lies about it](http://www.dailykos.com/story/2014/08/07/1319854/-Ohio-contractor-gets-28-months-in-prison-for-ordering-dumping-of-fracking-waste-and-lying-about-it)
 
 GNC, Target, Walmart, Walgreens selling bogus herbal supplements, DNA tests found only 21% of tested supplements contained what the labels promised: https://www.consumeraffairs.com/news/gnc-target-walmart-walgreens-selling-bogus-herbal-supplements-ny-charges-020315.html
 
-Lax regulation caused lake Erie's water supply to become poisoned from over-fertilized fields and lawns, malfunctioning septic systems, and livestock pens: http://www.reddit.com/r/news/comments/2cf8xq/news_broke_overnight_in_toledo_ohio_microcystin/cjevz7h 
+Lax regulation caused lake Erie's water supply to become poisoned from over-fertilized fields and lawns, malfunctioning septic systems, and livestock pens: http://old.reddit.com/r/news/comments/2cf8xq/news_broke_overnight_in_toledo_ohio_microcystin/cjevz7h 
 
 Lack of regulation allowed Koch industries to put profit margins over safety, falsify maintenance records, cover up spills, and lie about volume of spills. Koch pleaded guilty to felony for covering up the fact that it had disconnected a key pollution-control device. Federal investigators documented both "severe corrosion" and "mechanical damage" in a Koch pipeline that exploded and killed 2 children: http://www.rollingstone.com/politics/news/inside-the-koch-brothers-toxic-empire-20140924?page=4 
 
@@ -295,7 +297,7 @@ ISPs are constantly trying to skirt net neutrality rules: https://www.battlefort
 
 [Deregulation's part in the financial crisis](http://www.insurancejournal.com/news/national/2011/01/27/182186.htm)
 
-Bank regulation problems; regulatory capture; regulatory system is understaffed – http://www.reddit.com/r/politics/comments/1umycn/why_arent_the_wall_street_criminals_prosecuted/cejxurd
+Bank regulation problems; regulatory capture; regulatory system is understaffed – http://old.reddit.com/r/politics/comments/1umycn/why_arent_the_wall_street_criminals_prosecuted/cejxurd
 
 
 
@@ -320,7 +322,7 @@ http://openborders.info
 
 Cato Institute says the solution is to deny welfare to non-citizens, rather than denying entry into the country: http://object.cato.org/sites/cato.org/files/serials/files/cato-journal/2012/1/cj32n1-11.pdf
 
-Kerr and Kerr 2011, Harvard & NBER. This paper surveys recent empirical studies on the economic impacts of immigration: https://www.reddit.com/r/Economics/comments/541c5q/immigrants_arent_taking_americans_jobs_new_study/d7y9b44 (see page 26/48 for conclusions).
+Kerr and Kerr 2011, Harvard & NBER. This paper surveys recent empirical studies on the economic impacts of immigration: https://old.reddit.com/r/Economics/comments/541c5q/immigrants_arent_taking_americans_jobs_new_study/d7y9b44 (see page 26/48 for conclusions).
 
 **Negative**:
 
@@ -332,9 +334,9 @@ Low-educated immigration has negative impact on youth employment: http://www.jst
 
 In the US immigrants use welfare at higher rates than natives: http://cis.org/immigrant-welfare-use-2011 - http://cis.org/Welfare-Use-Legal-Illegal-Immigrant-Households - http://www.nber.org/papers/w5372 || article disputing CIS's conclusions: https://newrepublic.com/article/122714/immigrants-dont-drain-welfare-they-fund-it
 
-No pattern between a State's wealth and its population growth rate: https://www.reddit.com/r/SandersForPresident/comments/3ewcds/bernie_sanders_explodes_a_rightwing_myth_open/ctjb8lr 
+No pattern between a State's wealth and its population growth rate: https://old.reddit.com/r/SandersForPresident/comments/3ewcds/bernie_sanders_explodes_a_rightwing_myth_open/ctjb8lr 
 
-Cultural problems with immigration: https://www.reddit.com/r/news/comments/3opmbj/nationwide_child_sex_trafficking_sting_frees_149/cvzd2was 
+Cultural problems with immigration: https://old.reddit.com/r/news/comments/3opmbj/nationwide_child_sex_trafficking_sting_frees_149/cvzd2was 
 
 **Positive**:
 
@@ -357,7 +359,7 @@ The big myth about refugees. Refugees do not take the jobs of low-skilled native
 
 Europe should see refugees as boon, not burden. Immigration benefited local populations in 19 of the 20 industrialized countries they studied. A Congressional Budget Office report in 2013 estimated that giving undocumented workers a path to citizenship and making more employment-based visas available to foreigners would raise G.D.P. by 5.4 percent and lower the federal budget deficit by $897 billion over 20 years: http://www.nytimes.com/2015/09/19/opinion/europe-should-see-refugees-as-a-boon-not-a-burden.html 
 
-Canada proportionally has many more immigrants than the US: https://www.reddit.com/r/science/comments/3swl1a/women_are_twice_as_likely_to_die_from_causes/cx16dsn – https://en.m.wikipedia.org/wiki/List_of_countries_by_immigrant_population
+Canada proportionally has many more immigrants than the US: https://old.reddit.com/r/science/comments/3swl1a/women_are_twice_as_likely_to_die_from_causes/cx16dsn – https://en.wikipedia.org/wiki/List_of_countries_by_immigrant_population
 
 
 
@@ -407,7 +409,7 @@ Six studies that show what republicans "believe" is wrong: http://www.rollingsto
 
 Republicans' latest war on facts; CBO, tax cuts: http://www.bloomberg.com/view/articles/2014-12-23/republicans-latest-war-on-facts 
 
-GOP's defense when getting fact-checked is accusations of "liberal media bias". Dems do not do the same thing when asked hard questions. GOP CNBC debate; "gotcha questions": https://www.reddit.com/r/politics/comments/3qv27d/gop_tells_nbc_next_debate_suspended_over_gotcha/cwim2he 
+GOP's defense when getting fact-checked is accusations of "liberal media bias". Dems do not do the same thing when asked hard questions. GOP CNBC debate; "gotcha questions": https://old.reddit.com/r/politics/comments/3qv27d/gop_tells_nbc_next_debate_suspended_over_gotcha/cwim2he 
 
 We in the media suck because we have rewarded their [GOP] rampant dishonesty and buffoonery with nonstop news coverage. Which, of course, has encouraged more dishonesty and buffoonery: https://www.washingtonpost.com/opinions/lessons-learned/2015/10/29/7d23d98e-7e78-11e5-b575-d8dcfedb4ea1_story.html 
 
@@ -425,21 +427,21 @@ More republicans blame Obama for mis-handling Katrina than blame Bush: http://ta
 
 Glenn Beck attributed the Texas floods to Rick Perry's prayer for rain in 2011: http://www.rightwingwatch.org/content/beck-rick-perrys-2011-prayer-proclamation-ended-texas-drought 
 
-GOP candidate claims disabled children are God's punishment to women who have abortions. Wants to ban abortion for incest victims because the sex might have been voluntary. – http://www.reddit.com/r/atheism/comments/22s3jf/gop_candidate_claims_disabled_children_are_gods/
+GOP candidate claims disabled children are God's punishment to women who have abortions. Wants to ban abortion for incest victims because the sex might have been voluntary. – http://old.reddit.com/r/atheism/comments/22s3jf/gop_candidate_claims_disabled_children_are_gods/
 
-GOP  lieutenant governor of Texas thinks god speaks to us through Duck Dynasty: https://www.reddit.com/r/politics/comments/2jvnk0/man_who_believes_god_speaks_to_us_through_duck/ 
+GOP  lieutenant governor of Texas thinks god speaks to us through Duck Dynasty: https://old.reddit.com/r/politics/comments/2jvnk0/man_who_believes_god_speaks_to_us_through_duck/ 
 
 Climate Denier Jim Inhofe Says He Could Lead Senate's Top Environment Committee Next Year | Inhofe has also said that humans lack the ability to affect the climate because control is limited to divine powers – http://thinkprogress.org/climate/2014/03/19/3416539/inhofe-senate-epw-committee/
 
-"Man can't change climate", only God can, proclaims U.S. Senator James Inhofe on the opening session of Senate. Inhofe is the new chair of the U.S. Environment & Public Works Committee. – https://www.reddit.com/r/news/comments/2tzjps/man_cant_change_climate_only_god_can_proclaims_us/ 
+"Man can't change climate", only God can, proclaims U.S. Senator James Inhofe on the opening session of Senate. Inhofe is the new chair of the U.S. Environment & Public Works Committee. – https://old.reddit.com/r/news/comments/2tzjps/man_cant_change_climate_only_god_can_proclaims_us/ 
 
-Republican senator throws snowball on senate floor claiming it disproves climate change: https://www.reddit.com/r/politics/comments/2xnyt5/a_stunt_like_inhofe_tossing_a_snowball_on_the/ 
+Republican senator throws snowball on senate floor claiming it disproves climate change: https://old.reddit.com/r/politics/comments/2xnyt5/a_stunt_like_inhofe_tossing_a_snowball_on_the/ 
 
 Rick Santorum Blames EU For Gay Marriage -- "The European Union doesn't have the word God in its Constitution...it is the reason you are seeing this assault [in the US]." Uh, Rick...God isn't in the US Constitution either: http://joemygod.blogspot.com/2015/03/frothy-mix-blames-eu-for-gay-marriage.html 
 
 Republican House Candidate Who Said Autism Was the Result of God’s Anger Over Gay Marriage Just Won Her Primary – http://www.patheos.com/blogs/friendlyatheist/2014/03/18/republican-house-candidate-who-said-autism-was-the-result-of-gods-anger-over-gay-marriage-just-won-her-primary/
 
-Republican Official Says Gays Should Be Purged From GOP, Blames Homosexuality On Satan – http://www.reddit.com/r/politics/comments/1xbpor/republican_official_says_gays_should_be_purged/
+Republican Official Says Gays Should Be Purged From GOP, Blames Homosexuality On Satan – http://old.reddit.com/r/politics/comments/1xbpor/republican_official_says_gays_should_be_purged/
 
 Senator Sylvia Allen, AZ chair of education committee believes earth is 6k years old, believes in chem trails, did not attend college, wants to make church mandatory: http://newsletters.getresponse.com/archive/info_791565/LWVAZ-News-You-Need-to-Know-March-2016-361189602.html – http://www.cnn.com/videos/politics/2015/03/27/pkg-arizona-senator-church-attendance-mandatory.ktvk – http://mic.com/articles/131150/creationist-who-believes-in-chemtrails-to-head-arizona-state-senate-education-committee#.eQ3dwHFXG 
 
