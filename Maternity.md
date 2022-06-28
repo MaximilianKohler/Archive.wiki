@@ -132,6 +132,10 @@ The American Academy of Pediatrics recommends that infants be exclusively breast
 
 The American Academy of Pediatrics' publication also lists numerous health outcomes, for both the infant and mother, associated with breastfeeding: https://pediatrics.aappublications.org/content/129/3/e827 - "Given the documented short- and long-term medical and neurodevelopmental advantages of breastfeeding, infant nutrition should be considered a public health issue and not only a lifestyle choice"
 
+The American Academy of Pediatrics issued a [policy statement](https://www.aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-calls-for-more-support-for-breastfeeding-mothers-within-updated-policy-recommendations/) Monday that extends the period of time for which breastfeeding is recommended to two years or more (Jun 2022) https://www.nytimes.com/2022/06/27/well/family/breastfeeding-age-guidance.html
+
+The WHO recommends breastfeeding up to 2 years of age or beyond https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding
+
 The Surgeon General's Call to Action to Support Breastfeeding. The Importance of Breastfeeding (2011) https://www.ncbi.nlm.nih.gov/books/NBK52687/
 
 CDC breastfeeding FAQ: https://www.cdc.gov/breastfeeding/faq/index.htm
