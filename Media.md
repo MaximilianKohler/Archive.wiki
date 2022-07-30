@@ -4,6 +4,7 @@ I'll add more when I get the time.
 ## Table of Contents:
 
 * [[General|https://github.com/MaximilianKohler/Archive/wiki/Media#General]]
+  * [[Bias|https://github.com/MaximilianKohler/Archive/wiki/Media#Bias]]
   * [[Censorship|https://github.com/MaximilianKohler/Archive/wiki/Media#Censorship]]
   * [[Fake News Sites|https://github.com/MaximilianKohler/Archive/wiki/Media#Fake-News-Sites]]
 * [[Fox News|https://github.com/MaximilianKohler/Archive/wiki/Media#Fox-news]]
@@ -13,10 +14,7 @@ I'll add more when I get the time.
 
 # General:
 
-## Censorship:
-
-Great breakdown on free speech, state censorship, corporate censorship, the first amendment, and reasons for the left-wing to be anti-censorship: https://www.youtube.com/watch?v=UNtdXdALsTQ 
-
+## Bias:
 
 Tactical framing (focus on partisanship/politics of an issue rather than the specifics/substance): https://www.youtube.com/watch?v=UpqFaf8vQfk 
 
@@ -27,14 +25,15 @@ Media bias comparison chart: https://www.allgeneralizationsarefalse.com/media-bi
 
 https://mediabiasfactcheck.com/sources-for-review/ 
 
+Check the political bias of subreddits and twitter users: https://ground.news/blindspotter/reddit
 
 90% of American media controlled by 6 corporations.
 
-https://www.businessinsider.com/these-6-corporations-control-90-of-the-media-in-america-2012-6
+* https://www.businessinsider.com/these-6-corporations-control-90-of-the-media-in-america-2012-6
 
-https://fortune.com/longform/media-company-ownership-consolidation/
+* https://fortune.com/longform/media-company-ownership-consolidation/
 
-https://www.pbs.org/independentlens/democracyondeadline/mediaownership.html
+* https://www.pbs.org/independentlens/democracyondeadline/mediaownership.html
 
 
 Comparison of liberal vs conservative news feeds; exposing the bubbles people live in: http://graphics.wsj.com/blue-feed-red-feed/ 
@@ -56,6 +55,13 @@ Summary/comparison of news channels: https://archive.ph/wip/uwX0k
 Credder.com - review site for news media. AMA: https://archive.ph/wip/96WEr 
 
 Multiple: https://archive.is/M5XAg 
+
+
+
+
+## Censorship:
+
+Great breakdown on free speech, state censorship, corporate censorship, the first amendment, and reasons for the left-wing to be anti-censorship: https://www.youtube.com/watch?v=UNtdXdALsTQ 
 
 
 
