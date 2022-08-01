@@ -444,6 +444,8 @@ The 2019 US guidelines ignored those systematic reviews & new evidence, and down
 
 [Dr Martin Blaser](https://cabm.rutgers.edu/person/martin-j-blaser) and [others](https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/) have criticized the extreme and harmful approach of *"To prevent infection in one infant, we are exposing 200 infants to the unwanted effects of antibiotics. A more balanced, more nuanced approach is possible."*
 
+Waterbirth and GBS (2010) https://pubmed.ncbi.nlm.nih.gov/21322437/ "low-risk women who give birth in water may have a far lower rate of newborn GBS than women who have a dry birth"
+
 
 
 
