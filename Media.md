@@ -21,7 +21,7 @@ Tactical framing (focus on partisanship/politics of an issue rather than the spe
 
 Study links U.S. political polarization to TV news deregulation following Telecommunications Act of 1996: https://archive.ph/wip/tVvRC
 
-Media bias comparison chart: https://www.allgeneralizationsarefalse.com/media-bias-chart-3-1-minor-updates-based-constructive-feedback/ - moved to: https://www.adfontesmedia.com/interactive-media-bias-chart-2/ 
+Media bias comparison chart: https://www.adfontesmedia.com/interactive-media-bias-chart-2/ 
 
 https://mediabiasfactcheck.com/sources-for-review/ 
 
