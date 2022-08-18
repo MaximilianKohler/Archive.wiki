@@ -225,6 +225,8 @@ Composition of breast milk microbiome varies based on a number of factors—incl
 
 Breastfeeding Practices Influence the Breast Milk Microbiota Depending on Pre-Gestational Maternal BMI and Weight Gain over Pregnancy (Apr 2021, n=136) https://www.mdpi.com/2072-6643/13/5/1518/htm "Our results confirm the importance of controlling weight during pregnancy and breastfeeding practices in terms of milk microbiota."
 
+More evidence: Mothers’ own milk is personalized medicine for very low birthweight infants (Aug 2022) https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(22)00253-1
+
 
 
 Breast milk from unhealthy mothers is bad/worse/unhealthy: https://doi.org/10.1093/ecco-jcc/jjy186 "The profile of human milk metabolome, cytokines and antibodies in inflammatory bowel diseases versus healthy mothers and potential impact on the newborn (2018)"
