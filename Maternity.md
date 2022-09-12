@@ -444,7 +444,7 @@ The 2019 US guidelines ignored those systematic reviews & new evidence, and down
 
 2008 Swedish article says antibiotics should only be given for GBS under certain conditions: https://www.dagensmedicin.se/artiklar/2019/03/01/tumme-upp-for-antidot-och-sglt-hammare/ 
 
-[Dr Martin Blaser](https://cabm.rutgers.edu/person/martin-j-blaser) and [others](https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/) have criticized the extreme and harmful approach of *"To prevent infection in one infant, we are exposing 200 infants to the unwanted effects of antibiotics. A more balanced, more nuanced approach is possible."*
+[Dr Martin Blaser](https://cabm.rutgers.edu/person/martin-j-blaser) and [others](https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/) have criticized the extreme and harmful approach of *"[To prevent infection in one infant, we are exposing 200 infants to the unwanted effects of antibiotics](https://web.archive.org/web/20220612224215/https://old.reddit.com/r/collapse/comments/bat7ml/while_antibiotic_resistance_gets_all_the/). A more balanced, more nuanced approach is possible."*
 
 Waterbirth and GBS (2010) https://pubmed.ncbi.nlm.nih.gov/21322437/ "low-risk women who give birth in water may have a far lower rate of newborn GBS than women who have a dry birth"
 
