@@ -26,6 +26,8 @@ Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust ban
 
 At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20525.12)][[2](https://archive.ph/SP7SI)] /r/The_Cabal, which was dedicated to covering mod and admin abuse as well. Recent archives [[1](https://web.archive.org/web/20210827064625/https://old.reddit.com/r/The_Cabal/)][[2](https://archive.ph/nmXbT)]. Top links of all time [[1](https://web.archive.org/web/20210117041505/https://old.reddit.com/r/The_Cabal/top/?sort=top&t=all)]. 
 
+They made it an official rule on Sep 2022 https://web.archive.org/web/20221003114134/https://www.redditinc.com/policies/moderator-code-of-conduct
+
 &#x200B;
 
 Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw 
