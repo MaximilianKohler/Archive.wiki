@@ -432,21 +432,7 @@ The health, diet, and genetics of the parents, along with birthing method, breas
 
 ## GBS (Group-B Strep):
 
-Current (April 2019) evidence does not support antibiotics for GBS:
-
-Group B streptococcal screening, intrapartum antibiotic prophylaxis, and neonatal early-onset infection rates in an Australian local health district: 2006-2016 (April 2019): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214295 "Seven of 10 term babies with EOGBS were born to mothers who screened negative. No change was detected in rates of neonatal early-onset group B streptococcal infection (EOGBS) over time and no difference in EOGBS in babies of screened and unscreened populations. Limitations of universal screening suggest alternatives be considered."
-
-Intrapartum antibiotics for known maternal Group B streptococcal colonization (2014): https://www.cochrane.org/CD007467/PREG_intrapartum-antibiotics-known-maternal-group-b-streptococcal-colonization "giving antibiotics is not supported by conclusive evidence, no clear differences in newborn deaths"
-
-The 2019 US guidelines ignored those systematic reviews & new evidence, and downplayed the harms of antibiotics: https://archive.vn/EUpRv
-
-2017 article: https://evidencebasedbirth.com/groupbstrep/
-
-2008 Swedish article says antibiotics should only be given for GBS under certain conditions: https://www.dagensmedicin.se/artiklar/2019/03/01/tumme-upp-for-antidot-och-sglt-hammare/ 
-
-[Dr Martin Blaser](https://cabm.rutgers.edu/person/martin-j-blaser) and [others](https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/) have criticized the extreme and harmful approach of *"[To prevent infection in one infant, we are exposing 200 infants to the unwanted effects of antibiotics](https://web.archive.org/web/20220612224215/https://old.reddit.com/r/collapse/comments/bat7ml/while_antibiotic_resistance_gets_all_the/). A more balanced, more nuanced approach is possible."*
-
-Waterbirth and GBS (2010) https://pubmed.ncbi.nlm.nih.gov/21322437/ "low-risk women who give birth in water may have a far lower rate of newborn GBS than women who have a dry birth"
+Moved to http://HumanMicrobiome.info/Maternity#GBS
 
 
 
