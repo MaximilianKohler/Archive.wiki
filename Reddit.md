@@ -21,13 +21,6 @@ Examples of true block being abused shortly after it went live:
 1. We need to talk about people weaponizing the block feature. https://web.archive.org/web/20220126213522/https://old.reddit.com/r/ModSupport/comments/sd7zsa/we_need_to_talk_about_people_weaponizing_the/
 2. Testing Reddit's new block feature and its effects on spreading misinformation and propaganda. https://web.archive.org/web/20220202172730/https://old.reddit.com/r/TheoryOfReddit/comments/sdcsx3/testing_reddits_new_block_feature_and_its_effects/ 
 
-
-Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there should be no posts here where users are showing off any bans from any other community". https://web.archive.org/web/20210831110123/https://old.reddit.com/r/WatchRedditDie/comments/pen9rn/removed_as_wrd_moderator_by_admins/ - https://archive.ph/ZN7I0. Archives of top links for WatchRedditDie [[1](https://archive.ph/3ivsK)][[2](https://web.archive.org/web/20210117035528/https://old.reddit.com/r/WatchRedditDie/top/?sort=top&t=all)] and DeclineIntoCensorship [[1](https://archive.ph/3JIkJ)][[2](https://web.archive.org/web/20210117084311/https://old.reddit.com/r/DeclineIntoCensorship/top/?sort=top&t=all)]. 
-
-At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20525.12)][[2](https://archive.ph/SP7SI)] /r/The_Cabal, which was dedicated to covering mod and admin abuse as well. Recent archives [[1](https://web.archive.org/web/20210827064625/https://old.reddit.com/r/The_Cabal/)][[2](https://archive.ph/nmXbT)]. Top links of all time [[1](https://web.archive.org/web/20210117041505/https://old.reddit.com/r/The_Cabal/top/?sort=top&t=all)]. 
-
-They made it an official rule on Sep 2022 https://web.archive.org/web/20221003114134/https://www.redditinc.com/policies/moderator-code-of-conduct
-
 &#x200B;
 
 Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw 
@@ -102,6 +95,17 @@ At the same time they started quarantining subs for "medical advice" https://web
 Sep 10, 2021: r/NoMandatoryVax banned. [A seemingly completely legitimate topic](https://www.nytimes.com/2021/09/10/opinion/politics/biden-vaccine-mandate.html) gets completely shut down by Reddit with the excuse that it was similar to a previously banned community. https://archive.ph/k5Buu "Now that NoNewNormal is gone, they can ban any derivative subreddit without backlash because they are still small communities. This is what Reddit always does. Kills a large community over a long period of time and then wipes out every small community that branches from it in order to wipe them all off the platform, despite if any of those derivative subreddits are actually breaking the rules or not."
 
 Mar 2022: They [quarantine](https://archive.ph/94pWY) /r/Russia, and remove a mod of that sub for acting in "bad faith". While ignoring the fact that mods manipulating subs' content according to their own biases & agendas is the norm across reddit https://web.archive.org/web/20220306013314/https://old.reddit.com/r/reddit/comments/t6mdb8/supporting_ukraine_and_our_community/
+
+&#x200B;
+
+
+Aug 2021: Admins tell /r/WatchRedditDie that they can no longer cover unjust bans: "there should be no posts here where users are showing off any bans from any other community". https://web.archive.org/web/20210831110123/https://old.reddit.com/r/WatchRedditDie/comments/pen9rn/removed_as_wrd_moderator_by_admins/ - https://archive.ph/ZN7I0. Archives of top links for WatchRedditDie [[1](https://archive.ph/3ivsK)][[2](https://web.archive.org/web/20210117035528/https://old.reddit.com/r/WatchRedditDie/top/?sort=top&t=all)] and DeclineIntoCensorship [[1](https://archive.ph/3JIkJ)][[2](https://web.archive.org/web/20210117084311/https://old.reddit.com/r/DeclineIntoCensorship/top/?sort=top&t=all)]. 
+
+At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20525.12)][[2](https://archive.ph/SP7SI)] /r/The_Cabal, which was dedicated to covering mod and admin abuse as well. Recent archives [[1](https://web.archive.org/web/20210827064625/https://old.reddit.com/r/The_Cabal/)][[2](https://archive.ph/nmXbT)]. Top links of all time [[1](https://web.archive.org/web/20210117041505/https://old.reddit.com/r/The_Cabal/top/?sort=top&t=all)]. 
+
+They made it an official rule on Sep 2022 https://web.archive.org/web/20221003114134/https://www.redditinc.com/policies/moderator-code-of-conduct
+
+Dec 2022: Reddit bans /r/banned and /r/Modsbeingdicks. Two more subs dedicated to archiving the rampant abusive mod actions all over reddit. https://archive.vn/nNZf5. A former mod details the way reddit goes about "warnings" and bans: https://archive.vn/CxJdq#selection-2927.13-2927.14 - the admins exhibiting the exact behavior of corrupt mods. 
 
 
 &#x200B;
