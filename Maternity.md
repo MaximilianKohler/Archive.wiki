@@ -21,6 +21,7 @@ Are my body and mind really in peak condition, enough to create a high functioni
 * [[C-sections|https://github.com/MaximilianKohler/Archive/wiki/Maternity#c-sections]]
 * [[Childhood environment|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Childhood-environment]]
 * [[Ear infections|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Ear-infections]]
+* [[Ethics|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Ethics]]
 * [[Father|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Father]]
 * [[Health and diet|https://github.com/MaximilianKohler/Archive/wiki/Maternity#health-and-diet]]
 * [[Home birth|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Home-birth]]
@@ -329,6 +330,11 @@ https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/589948
 https://onlinelibrary.wiley.com/doi/abs/10.1288/00005537-194909000-00007 
 
 
+
+
+# Ethics:
+
+https://old.reddit.com/r/antinatalism/
 
 
 
