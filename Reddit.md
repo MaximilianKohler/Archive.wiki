@@ -107,6 +107,8 @@ They made it an official rule on Sep 2022 https://web.archive.org/web/2022100311
 
 Dec 2022: Reddit bans /r/banned and /r/Modsbeingdicks. Two more subs dedicated to archiving the rampant abusive mod actions all over reddit. https://archive.vn/nNZf5. A former mod details the way reddit goes about "warnings" and bans: https://archive.vn/CxJdq#selection-2927.13-2927.14 - the admins exhibiting the exact behavior of corrupt mods. 
 
+Feb 2023: They came for /r/DeclineIntoCensorship: https://web.archive.org/web/20230201032749/https://old.reddit.com/r/DeclineIntoCensorship/comments/10qfrgv/update_very_important_please_read/
+
 
 &#x200B;
 
