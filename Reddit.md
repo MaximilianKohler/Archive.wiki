@@ -2,6 +2,24 @@ I've been on reddit for around a decade now. Reddit has become a cesspool of hea
 
 To me, Reddit is dead. There is nothing of value left on this website, save for a very small, and continually dwindling, handful of subs that haven't yet been corrupted. Everything else is heavily manipulated and biased. And even many of the high quality subs are suffering the same fate. A place that once revered books like 1984 and Manufacturing Consent has now been turned into the epitome of them. Most of the content is now extremely poor quality as well. The idea and general function of Reddit is fantastic, and fills an extremely useful and important niche. But the way the Admins allow it to be run, and the direction they've purposely moved it in, completely destroys all the value it has. 
 
+
+&#x200B;
+
+## Table of Contents:
+
+* [[General|https://github.com/MaximilianKohler/Archive/wiki/Reddit#General]]
+* [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddits-promises--reneging]]
+* [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit#subreddit-bans--quarantines]]
+* [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit#other-problematic-admin-behavior]]
+* [[Mod abuse - general|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
+* [[Mod abuse - long list of examples|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse---long-list-of-examples]]
+* [[Astroturfing|https://github.com/MaximilianKohler/Archive/wiki/Reddit#astroturfing]]
+
+
+
+# General:
+
+
 Abuse multireddit: https://web.archive.org/web/20210710055446/https://old.reddit.com/user/maximiliankohler/m/abuse/ - now defunct due to the admins shutting down or restricting all the subs. 
 
 [Reveddit.com](https://www.reveddit.com/) - created by /u/rhaksw 
@@ -27,18 +45,6 @@ Downfall of Reddit (Apr 2020): https://www.youtube.com/watch?v=du9SnhBHnCw
 
 Reddit Is Cringe | The Story of Why Reddit Is Trash (Feb 2021) https://www.youtube.com/watch?v=yr6WA2sMT7A 
 
-
-
-&#x200B;
-
-## Table of Contents:
-
-* [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddits-promises--reneging]]
-* [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit#subreddit-bans--quarantines]]
-* [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit#other-problematic-admin-behavior]]
-* [[Mod abuse - general|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
-* [[Mod abuse - long list of examples|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse---long-list-of-examples]]
-* [[Astroturfing|https://github.com/MaximilianKohler/Archive/wiki/Reddit#astroturfing]]
 
 
 
