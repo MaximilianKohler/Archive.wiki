@@ -30,6 +30,7 @@ Are my body and mind really in peak condition, enough to create a high functioni
   * [[GBS (Group-B Strep)|https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep]]
 * [[Placenta eating|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Placenta-eating]]
 * [[Pregnancy|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Pregnancy]]
+* [[Regret|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Regret]]
 * [[Sex ed|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sex-ed]]
 * [[Sleep|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sleep]]
 * [[Spanking|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Spanking]]
@@ -462,6 +463,15 @@ Obstetrician and gynecologist argues against it: https://www.nytimes.com/2018/09
 A new study has definitively shown that regular exposure to **THC**, the main psychoactive ingredient in **cannabis**, during pregnancy has significant impact on placental and fetal development -- led to a reduction in birth weight of 8 per cent and decreased brain and liver growth by more than 20 per cent. (Jan 2020) https://www.nature.com/articles/s41598-019-57318-6
 
 
+
+
+# Regret:
+
+Becoming a parent is a major decision that is often taken too lightly. 
+
+* [/r/regretfulparents](https://old.reddit.com/r/regretfulparents)
+* [/r/antinatalism](https://old.reddit.com/r/antinatalism)
+* [/r/childfree](https://old.reddit.com/r/childfree)
 
 
 # Sex-ed:
