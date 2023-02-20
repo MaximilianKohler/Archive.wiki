@@ -252,6 +252,8 @@ Nestle's dark history of marketing formula:
 
 It’s time to stop infant formula marketing practices that endanger our children (Mar 2022) https://www.bmj.com/content/376/bmj.o627
 
+Most health claims on infant formula products seem to have little evidence (2023) https://www.bmj.com/company/newsroom/most-health-claims-on-infant-formula-products-seem-to-have-little-or-no-supporting-evidence/ Health and nutrition claims for infant formula: international cross sectional survey. 
+
 New technologies claiming to copy human milk reuse old marketing tactics to sell baby formula and undermine breastfeeding (Jun 2021) https://theconversation.com/new-technologies-claiming-to-copy-human-milk-reuse-old-marketing-tactics-to-sell-baby-formula-and-undermine-breastfeeding-159771
 
 Black infants may be at higher risk from lead in tap water, according to HBBF’s report. That’s primarily because they are more likely to be formula-fed. Twenty-six per cent of Black infants are never breastfed, compared with 16% of Hispanic babies, 13% of non-Hispanic white infants and 10% of Asian babies, CDC figures show. Lead in these first months could cause lifetime IQ point loss for babies who consume only formula https://www.theguardian.com/us-news/2020/oct/20/led-exposure-bottle-fed-babies-black-infants-study
