@@ -56,7 +56,7 @@ On any given day, 1 in 5 American youngsters don't drink any water at all, finds
 
 Public health officials have made some progress in reducing childhood obesity rates in deprived areas of England by implementing programs to educate children at critical junctures in their development (pre-school, and transitioning from primary school to secondary school) https://www.bbc.com/news/health-48113843 
 
-https://old.reddit.com/r/California_Politics/comments/b7o7yh/follow_up_to_recent_thread_about_new_appointment/ - https://archive.ph/BL1n8 
+https://web.archive.org/web/20210223223318/https://old.reddit.com/r/California_Politics/comments/b7o7yh/follow_up_to_recent_thread_about_new_appointment/ - https://archive.ph/BL1n8 
 
 
 
