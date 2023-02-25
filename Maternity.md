@@ -441,7 +441,7 @@ The health, diet, and genetics of the parents, along with birthing method, breas
 
 ## GBS (Group-B Strep):
 
-Moved to http://HumanMicrobiome.info/Maternity#GBS
+Moved to https://humanmicrobiome.info/antibiotics/#antibiotics-for-gbs-group-b-strep
 
 
 
