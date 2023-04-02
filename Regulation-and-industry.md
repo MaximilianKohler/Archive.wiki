@@ -38,6 +38,8 @@ Chlorinated chicken - only puts bacteria into a dormant state rather than killin
 
 PBS - The stunning truth about asbestos use in the U.S. (Mar 2019): https://www.youtube.com/watch?v=yOFioumFt3Y 
 
+VICE - Why Men’s Sperm Count Is Decreasing (2023) https://www.youtube.com/watch?v=KHxu6ahbOIY
+
 
 China has an infamous reputation as one of the world’s worst food safety offenders. Earlier this year, the U.S. Food and Drug Administration (FDA) released a report on a Chinese chicken jerky manufacturer that created dog treats tied to more than 500 dogs’ deaths. https://realfarmacy.com/usda-to-allow-chickens-from-u-s-to-be-shipped-to-china-for-processing-and-back-to-u-s/ 
 
