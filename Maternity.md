@@ -1,4 +1,4 @@
-[The current ethos of "everyone has kids, I want one too", without severe consideration given to the potential health, development, and quality of life of the human being being created from unhealthy parents is problematic, unethical, and inhumane](https://medium.com/@MaximilianKohler/a-critical-look-at-the-current-and-longstanding-ethos-of-childbearing-the-repercussions-its-been-6e37f7f7b13f). 
+[The current ethos of "everyone has kids, I want one too", without severe consideration given to the potential health, development, and quality of life of the human being being created from unhealthy or incapable parents is problematic, unethical, and inhumane](https://medium.com/@MaximilianKohler/a-critical-look-at-the-current-and-longstanding-ethos-of-childbearing-the-repercussions-its-been-6e37f7f7b13f). 
 
 Questions that every potential parent should be severely considering: 
 
