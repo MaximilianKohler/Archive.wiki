@@ -476,6 +476,11 @@ Becoming a parent is a major decision that is often taken too lightly.
 * [/r/childfree](https://old.reddit.com/r/childfree)
 
 
+New study reports 1 in 5 adults don't want children, and they don't regret it later (2023) https://phys.org/news/2023-04-adults-dont-children.html Prevalence, age of decision, and interpersonal warmth judgements of childfree adults: Replication and extensions.
+
+
+
+
 # Sex-ed:
 
 Sex education:
