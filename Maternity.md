@@ -283,7 +283,9 @@ WHO recommends the c-section rate be 10%. http://www.who.int/reproductivehealth/
 
 Most countries are 2–5x over that https://www.statista.com/statistics/283123/cesarean-sections-in-oecd-countries/ — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4743929.
 
+A Million Cuts: India’s C-Section Epidemic (2023) https://www.youtube.com/watch?v=zSRfUsiiLGU The Cesarean section rate in India’s private hospitals is a whopping 47.4%, far greater than the 15% threshold recommended by the WHO. Millions of mothers are being forced to go under the knife unnecessarily, causing risk to mother/baby. [00:46:12] 
 
+&#x200B;
 
 Poor health markers are primary risk factors for c-section: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3515046/ — http://www.cnn.com/2009/HEALTH/11/11/caesarean.section.risks/
 
@@ -293,7 +295,7 @@ There are also many non-medical risk factors in places where elective c-sections
 
 A user disputes the accuracy of LeapFrog and suggests https://health.usnews.com/best-hospitals and https://www.medicare.gov/hospitalcompare/search.html instead: https://archive.fo/MxQnw#selection-1689.8-1693.0
 
-
+&#x200B;
 
 Antibiotics for c-section births are just as effective when given after the umbilical cord is clamped as before clamping - the current practice - and could benefit newborns' developing microbiomes (Dec 2020, n=55,901) Study challenges current recommendations aimed at preventing infections https://www.rutgers.edu/news/antibiotics-c-sections-effective-after-umbilical-cord-clamped
 
