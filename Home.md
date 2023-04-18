@@ -8,7 +8,7 @@ I will update with more links soon.
 
 ---
 
-My blog index: https://maximiliankohler.blogspot.com/p/blog-page.html
+My personal blog: https://maximiliankohler.blogspot.com/p/blog-page.html
 
 ### Some of the major problems:
 
