@@ -466,6 +466,28 @@ Obstetrician and gynecologist argues against it: https://www.nytimes.com/2018/09
 [Antinatalists would benefit from discussing the longevity movement with natalists. Lots of the reasons natalists give for creating children have to do with the natalist dying. Dying will soon become avoidable, and creating offspring will cease to become the default. The sooner this change occurs the better.](https://web.archive.org/web/20230404121640/https://old.reddit.com/r/Maternity/comments/12bh99g/antinatalists_would_benefit_from_discussing_the/)
 
 
+### Some of the major problems:
+
+* Infinite growth on a finite planet is suicide. Michael Moore Presents: Planet of the Humans. https://www.youtube.com/watch?v=5x7UgKfSug0 - https://www.youtube.com/watch?v=lZige9bfXmU
+
+* David Attenborough: A Life on Our Planet (2020) https://www.youtube.com/watch?v=Li5Xi9mIvDg - https://www.youtube.com/watch?v=64R2MYUt394 
+
+* Having fewer children is the most effective step against climate change https://iopppublish.wpengine.com/wp-content/uploads/2017/07/Infographic-Climate-Choices-4.jpg 
+
+* http://ioppublishing.org/the-most-effective-individual-steps-to-tackle-climate-change-arent-being-discussed/ 
+
+* http://www.everythingconnects.org/overpopulation-effects.html 
+
+* [BirthStrikers: meet the women who refuse to have children until climate change ends](https://www.theguardian.com/lifeandstyle/2019/mar/12/birthstrikers-meet-the-women-who-refuse-to-have-children-until-climate-change-ends)
+
+* [Idiocracy: a disturbingly prophetic look at the future of America – and our era of stupidity](https://www.theguardian.com/culture/2021/jul/19/idiocracy-a-disturbingly-prophetic-look-at-the-future-of-america-and-our-era-of-stupidity) 
+
+
+We've already depleted the oceans of fish, replaced them with plastic, oil, heavy metals and other industrial pollution. We're doing tremendous damage to nature, such as causing massive deforestation, killing coral reefs, and more. Causing the extinction of a huge variety of animal species. Climate change threatening both our survival and the survival of huge portion of animals and habitats on our planet. Extreme animal suffering due to horrendous factory farming conditions and habitat destruction. And causing a huge amount of human suffering, [much of which comes from the rises in chronic disease and poor health, both of which have been increasing drastically in recent decades. The vast majority of people now are nowhere near healthy enough to be ethically using their bodies to create other people](https://medium.com/@MaximilianKohler/a-critical-look-at-the-current-and-longstanding-ethos-of-childbearing-the-repercussions-its-been-6e37f7f7b13f).
+
+
+
+
 
 # Pregnancy:
 
