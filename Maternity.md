@@ -29,7 +29,8 @@ Are my body and mind really in peak condition, enough to create a high functioni
 * [[Microbiome|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Microbiome]]
   * [[GBS (Group-B Strep)|https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep]]
 * [[Placenta eating|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Placenta-eating]]
-* [[Pregnancy|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Pregnancy]]
+* [[Preconsiderations|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Pregnancy]]
+* [[Pregnancy|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Preconsiderations]]
 * [[Regret|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Regret]]
 * [[Sex ed|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sex-ed]]
 * [[Sleep|https://github.com/MaximilianKohler/Archive/wiki/Maternity#Sleep]]
@@ -457,6 +458,12 @@ Placenta eating can be dangerous: https://www.statnews.com/2017/06/29/placenta-n
 
 Obstetrician and gynecologist argues against it: https://www.nytimes.com/2018/09/06/style/placenta-eating-postpartum-placentophagy.html
 
+
+
+
+# Preconsiderations:
+
+[Antinatalists would benefit from discussing the longevity movement with natalists. Lots of the reasons natalists give for creating children have to do with the natalist dying. Dying will soon become avoidable, and creating offspring will cease to become the default. The sooner this change occurs the better.](https://web.archive.org/web/20230404121640/https://old.reddit.com/r/Maternity/comments/12bh99g/antinatalists_would_benefit_from_discussing_the/)
 
 
 
