@@ -329,6 +329,8 @@ BPA associated with obesity; alternatives not. But alternatives have other detri
 
 ## Microplastics:
 
+Plastic Particles Can Alter Sex Hormones | Amid rising evidence that additives designed to improve plastics also disrupt sex hormones, trial shows that plastic itself can do likewise when inhaled at moderate levels. https://www.technologynetworks.com/tn/news/plastic-particles-can-alter-sex-hormones-372625 Single inhalation exposure to polyamide micro and nanoplastic particles impairs vascular dilation without generating pulmonary inflammation in virgin female Sprague Dawley rats (2023)
+
 Tissue accumulation of microplastics in mice and biomarker responses suggest widespread health risks of exposure (2017) https://www.nature.com/articles/srep46687 
 
 A Detailed Review Study on Potential Effects of Microplastics and Additives of Concern on Human Health (Feb 2020) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7068600/ 
