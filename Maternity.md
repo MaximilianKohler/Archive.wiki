@@ -506,6 +506,8 @@ Becoming a parent is a major decision that is often taken too lightly.
 * [/r/antinatalism](https://old.reddit.com/r/antinatalism)
 * [/r/childfree](https://old.reddit.com/r/childfree)
 
+More than 70% of parents reported becoming unhappier after the birth of their first child https://www.goodtherapy.org/blog/does-parenthood-make-people-unhappy-0818151
+
 1 in 5 German parents regrets having children and would prefer to live their life without them. https://www.dw.com/en/poll-regrets-german-parents-increasingly-have-a-few/a-19440574
 
 New study reports 1 in 5 adults don't want children, and they don't regret it later (2023) https://phys.org/news/2023-04-adults-dont-children.html Prevalence, age of decision, and interpersonal warmth judgements of childfree adults: Replication and extensions.
