@@ -22,7 +22,9 @@ To me, Reddit is dead. There is nothing of value left on this website. Even the 
 
 Abuse multireddit: https://web.archive.org/web/20210710055446/https://old.reddit.com/user/maximiliankohler/m/abuse/ - now defunct due to the admins shutting down or restricting all the subs. 
 
-[Reveddit.com](https://www.reveddit.com/) - created by /u/rhaksw 
+[Reveddit.com](https://www.reveddit.com/) - created by /u/rhaksw. Enables you to review deleted content. 
+
+2023/05/01 Reddit kills Pushshift and reveddit. No longer are you able to see what content has been deleted. https://web.archive.org/web/20230501181536/https://old.reddit.com/r/modnews/comments/134tjpe/reddit_data_api_update_changes_to_pushshift_access/
 
 Summary thread that links out to much more: https://web.archive.org/web/20210223233517/https://old.reddit.com/r/technology/comments/apu3oz/with_the_recent_chinese_company_tencent_in_the/ - https://archive.ph/jlSHZ 
 
