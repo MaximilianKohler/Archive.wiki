@@ -321,19 +321,7 @@ Children surrounded by the high amounts of green space in childhood have up to a
 
 # Ear infections:
 
-Antibiotics for acute middle ear infection (acute otitis media) in children (2015): https://www.cochrane.org/CD000219/ARI_antibiotics-for-acute-middle-ear-infection-acute-otitis-media-in-children 
-
-Middle ear infection: Will antibiotics help relieve symptoms in babies and toddlers? (2019) https://www.ncbi.nlm.nih.gov/books/NBK279379/ - often ineffective. 
-
-Middle ear infections (otitis media) will usually clear up within a few days, with or without treatment. (2019) https://www.ncbi.nlm.nih.gov/books/NBK279379/ 
-
-Guidance for ear infections https://www.cdc.gov/antibiotic-use/community/for-patients/common-illnesses/ear-infection.html 
-
-American Academy of Pediatrics| Clinical Practice Guideline| March 01 2013 | The Diagnosis and Management of Acute Otitis Media https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis-Media "Deafness from ear infections would be uncommon. The vast majority of children feel better within 24-72 hours with very, very rare complications. The American academy of pediatrics has acknowledged this body of research and updated their guidelines in 2013. The majority of ear infections do not need antibiotics, and the positive effect of antibiotics on ear infections is actually quite modest, as antibiotics have difficulty reaching the middle ear."
-
-Hydrogen peroxide in the ear seems fairly effective unless it's a major infection:
-https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/589948
-https://onlinelibrary.wiley.com/doi/abs/10.1288/00005537-194909000-00007 
+https://humanmicrobiome.info/antibiotics/#antibiotics-for-ear-infections
 
 
 
