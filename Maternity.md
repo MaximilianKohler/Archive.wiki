@@ -77,6 +77,8 @@ Autism risk is 18% higher for children born to teen moms than moms in their 20s,
 
 Most previous research suggests that the older women are when they give birth, the greater the health risks are for their children. Childbearing at older ages is understood to increase the risk of negative pregnancy outcomes such as Down syndrome, as well as increase the risk that the children will develop Alzheimer's disease, hypertension, and diabetes later in life. A new study presents contrary evidence (2016): https://www.mpg.de/10411999/older-mothers-fitter-kids 
 
+Incidence of Down Syndrome rises dramatically after the mother turns 30: http://i2.wp.com/www.downsyndromeprenataltesting.com/wp-content/uploads/2013/07/AAFP-DS-prevalence.jpg
+
 Significantly greater overall mortality occurred in infants born to mothers younger than 20 (compared to mothers 30-34) (1983): https://www.ncbi.nlm.nih.gov/pubmed/6886903 
 
 Teenage pregnancy was associated with a significantly higher risk of PIH, PET, eclampsia, premature onset of labor, fetal deaths and premature delivery. Increased neonatal morbidity and mortality were also seen in babies delivered to teenage mothers. Younger teenager group (17 years) was most vulnerable to adverse obstetric and neonatal outcomes (2007). https://www.ncbi.nlm.nih.gov/pubmed/17978452 
@@ -85,7 +87,7 @@ Teenage mothers had better obstetric outcomes, despite the higher incidence of p
 
 Kids born to older moms and dads (40s & 50s vs 20s) have higher rates of autism (2015): http://health.usnews.com/health-news/patient-advice/articles/2015/06/17/study-parents-ages-linked-to-autism-risk 
 
-Incidence of Down Syndrome rises dramatically after the mother turns 30: http://i2.wp.com/www.downsyndromeprenataltesting.com/wp-content/uploads/2013/07/AAFP-DS-prevalence.jpg
+Men are increasingly having kids at older ages in the U.S., but doctors say that comes with health risks for the babies, including prematurity and birth defects. https://www.nbcnews.com/health/parenting/health-risks-babies-older-fathers-al-pacino-expecting-child-rcna87237
 
 
 &#x200B;
