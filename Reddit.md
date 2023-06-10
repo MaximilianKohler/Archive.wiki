@@ -777,6 +777,19 @@ Not really astroturfing, but tactics used to control the narrative and shift bla
 
 https://old.reddit.com/r/RedditAlternatives/ - get it while you can. Reddit will shut it down as soon as they feel it becomes a threat to their profits. 
 
+This is why I need a reddit alternative https://old.reddit.com/r/RedditAlternatives/comments/aphbov/this_is_why_i_need_a_reddit_alternative_this_is/ - https://archive.ph/06gdd 
+
+My list of requirements https://old.reddit.com/r/RedditAlternatives/comments/ay0bc3/what_is_one_feature_you_expect_every_reddit/ehy9aka/ - https://archive.fo/VleIc#selection-799.0-799.1 
+
+Forums: https://old.reddit.com/r/RedditAlternatives/comments/141fys3/just_remember_forums_exist/jn1dq32/ 
+
+
+## Federation: 
+
+https://archive.fo/buRGb#selection-1595.11-1595.12 
+
+Why do you believe federated solutions like Lemmy are viable Reddit replacements? https://web.archive.org/web/20230608210900/https://old.reddit.com/r/RedditAlternatives/comments/144hqpg/looking_to_learn_why_do_you_believe_federated/ - https://archive.ph/7AIXW 
+
 
 
 
