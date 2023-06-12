@@ -777,11 +777,11 @@ Not really astroturfing, but tactics used to control the narrative and shift bla
 
 https://old.reddit.com/r/RedditAlternatives/ - get it while you can. Reddit will shut it down as soon as they feel it becomes a threat to their profits. 
 
-This is why I need a reddit alternative https://old.reddit.com/r/RedditAlternatives/comments/aphbov/this_is_why_i_need_a_reddit_alternative_this_is/ - https://archive.ph/06gdd 
+This is why I need a reddit alternative https://web.archive.org/web/20210224164835/https://old.reddit.com/r/RedditAlternatives/comments/aphbov/this_is_why_i_need_a_reddit_alternative_this_is/ - https://archive.ph/06gdd 
 
-My list of requirements https://old.reddit.com/r/RedditAlternatives/comments/ay0bc3/what_is_one_feature_you_expect_every_reddit/ehy9aka/ - https://archive.fo/VleIc#selection-799.0-799.1 
+My list of requirements https://web.archive.org/web/20230612080035/https://old.reddit.com/r/RedditAlternatives/comments/ay0bc3/what_is_one_feature_you_expect_every_reddit/ehy9aka/ - https://archive.fo/VleIc#selection-799.0-799.1 
 
-Forums: https://old.reddit.com/r/RedditAlternatives/comments/141fys3/just_remember_forums_exist/jn1dq32/ 
+Forums: https://web.archive.org/web/20230612080021/https://old.reddit.com/r/RedditAlternatives/comments/141fys3/just_remember_forums_exist/jn1dq32/ 
 
 
 ## Federation: 
