@@ -114,7 +114,7 @@ At the same time they banned [[1](https://archive.ph/ZN7I0#selection-20525.11-20
 
 They made it an official rule on Sep 2022 https://web.archive.org/web/20221003114134/https://www.redditinc.com/policies/moderator-code-of-conduct
 
-Dec 2022: Reddit bans /r/banned and /r/Modsbeingdicks. Two more subs dedicated to archiving the rampant abusive mod actions all over reddit. https://archive.vn/nNZf5. A former mod details the way reddit goes about "warnings" and bans: https://archive.vn/CxJdq#selection-2927.13-2927.14 - the admins exhibiting the exact behavior of corrupt mods. 
+Dec 2022: Reddit bans /r/banned and /r/Modsbeingdicks. Two more subs dedicated to archiving the rampant abusive mod actions all over reddit. https://archive.vn/nNZf5. A former mod details the way reddit goes about "warnings" and bans: https://archive.vn/CxJdq#selection-2927.13-2927.14 - the admins exhibiting the exact behavior of corrupt mods. Screenshots: [[1](https://web.archive.org/web/20230624192619/https://old.reddit.com/r/ModCoord/comments/14hxiy3/you_all_are_learning_how_abusive_u/)][[2](https://archive.ph/cthqK)]
 
 Feb 2023: They came for /r/DeclineIntoCensorship: https://web.archive.org/web/20230201032749/https://old.reddit.com/r/DeclineIntoCensorship/comments/10qfrgv/update_very_important_please_read/ -- https://web.archive.org/web/20230318003856/https://old.reddit.com/r/DeclineIntoCensorship/comments/11tuklk/state_of_the_sub/
 
