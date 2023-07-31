@@ -29,7 +29,8 @@ We've already depleted the oceans of fish, replaced them with plastic, oil, heav
 
 ---
 
-### My general goals:<br>
+### My general goals: 
+
 Copied from a recent discussion. 
 > It would generally be based off of this: https://medium.com/@MaximilianKohler/a-critical-look-at-the-current-and-longstanding-ethos-of-childbearing-the-repercussions-its-been-6e37f7f7b13f and https://maximiliankohler.medium.com/eugenics-past-present-and-future-74d0ea5998b4
 > 
