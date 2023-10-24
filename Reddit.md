@@ -118,6 +118,7 @@ Dec 2022: Reddit bans /r/banned and /r/Modsbeingdicks. Two more subs dedicated t
 
 Feb 2023: They came for /r/DeclineIntoCensorship: https://web.archive.org/web/20230201032749/https://old.reddit.com/r/DeclineIntoCensorship/comments/10qfrgv/update_very_important_please_read/ -- https://web.archive.org/web/20230318003856/https://old.reddit.com/r/DeclineIntoCensorship/comments/11tuklk/state_of_the_sub/
 
+Oct 2023: r/ModsAreKillingReddit has been permanently banned without warning. https://web.archive.org/web/20231024223300/https://old.reddit.com/r/RedditCensorship/comments/17fjqsz/rmodsarekillingreddit_has_been_permanently_banned/
 
 &#x200B;
 
