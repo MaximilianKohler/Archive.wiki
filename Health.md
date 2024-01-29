@@ -64,4 +64,91 @@ https://web.archive.org/web/20210223223318/https://old.reddit.com/r/California_P
 
 
 
+
+# Obesity:
+
+PSA https://www.youtube.com/watch?v=xUmp67YDlHY
+
+Microbiome: https://humanmicrobiome.info/obesity/
+
+Nationwide obesity rates have more than tripled since the 1960s. https://usafacts.org/articles/obesity-rate-nearly-triples-united-states-over-last-50-years/
+
+Review, 2018: Microbiome dynamics in obesity https://www.science.org/doi/full/10.1126/science.aav6870 "The prevalence of obesity has increased at an astounding rate over the past decades. More than 44% of the global population is estimated to be overweight, and more than 300 million individuals are affected by morbid adiposity"
+
+Overweight and obesity is associated with increased risk of all cause mortality:<br>
+BMI and all cause mortality: systematic review and non-linear dose-response meta-analysis of 230 cohort studies with 3.74 million deaths among 30.3 million participants (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856854/ 
+
+Body-Mass Index and Mortality among 1.46 Million White Adults (2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3066051/
+
+Less Than 3 Percent of Americans Live a ‘Healthy Lifestyle’: http://www.theatlantic.com/health/archive/2016/03/less-than-3-percent-of-americans-live-a-healthy-lifestyle/475065/ 
+
+Those with inadequate access to food likely to suffer from obesity (2019): https://medicalxpress.com/news/2019-01-inadequate-access-food-obesity.html 
+
+Why Low-Income and Food-Insecure People are Vulnerable to Poor Nutrition and Obesity http://frac.org/obesity-health/low-income-food-insecure-people-vulnerable-poor-nutrition-obesity 
+
+The increasing use of plus-sized models in advertising campaigns may be contributing to growing rates of obesity, suggests a Canadian new study (2015) https://www.sciencedaily.com/releases/2015/12/151209183550.htm. The (Ironic) Dove Effect: Use of Acceptance Cues for Larger Body Types Increases Unhealthy Behaviors https://journals.sagepub.com/doi/10.1509/jppm.14.020
+
+
+
+## Maternal obesity:
+
+Maternal obesity compromises babies' immune system at time of birth (2015): http://www.mdnewsdaily.com/articles/3253/20150518/maternal-obesity-compromises-babies-immune-system-at-time-of-birth.htm
+
+Excess weight among pregnant women may interfere with child's developing brain https://www.sciencedaily.com/releases/2020/08/200811120149.htm An examination of maternal prenatal BMI and human fetal brain development (Aug, 2020, n=109). 
+
+The impact of maternal obesity on childhood neurodevelopment (review, Nov 2020) https://www.nature.com/articles/s41372-020-00871-0 "The prevalence of obesity during pregnancy is increasing rapidly, which may have health consequences not just for mothers, but for their offspring, even across generations"
+
+
+
+
+## Childhood obesity:
+
+Childhood obesity: a life-long health risk (2012) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010330/
+
+Childhood obesity linked to higher risk of anxiety, depression and premature death (Mar 2020) https://news.ki.se/childhood-obesity-linked-to-higher-risk-of-anxiety-depression-and-premature-death 
+
+Early life exercise may promote lasting brain and metabolic health through gut bacterial metabolites (2015) https://www.sciencedaily.com/releases/2015/12/151229204252.htm
+
+Obesity, Early Life Gut Microbiota, and Antibiotics (review, 2021) https://www.mdpi.com/2076-2607/9/2/413
+
+
+
+
+## Obesity and brain function:
+
+Scientists have shown that physical fitness is associated with better brain structure and brain functioning in young adults. Increasing fitness levels may lead to improved cognitive ability, such as memory and problem solving, as well as improved structural changes in the brain. (Sep 2019) https://www.eurekalert.org/pub_releases/2019-09/econ-tfa090919.php. White matter microstructure mediates the association between physical fitness and cognition in healthy, young adults. 
+
+Adolescents with high levels of physical activity perform better in school over two academic years https://www.jyu.fi/en/current/archive/2019/09/adolescents-with-high-levels-of-physical-activity-perform-better-in-school-over-two-academic-years. Longitudinal associations of physical activity and pubertal development with academic achievement in adolescents (Jul 2019). 
+
+Regular physical activity seems to enhance cognition in children who need it most http://www.tsukuba.ac.jp/en/research-list/p202007151123 Baseline Cognitive Performance Moderates the Effects of Physical Activity on Executive Functions in Children (Jul 2020, n=292) 
+
+"Published studies have long found a correlation between obesity in children and decreased executive function" https://medicalxpress.com/news/2019-12-obesity-affect-brain-children.html  
+
+Body Weight Has Surprising, Alarming Impact on Brain Function. Higher BMI is linked to decreased cerebral blood flow, which is associated with increased risk of Alzheimer's disease and mental illness (Aug 2020) https://www.iospress.nl/ios_news/body-weight-has-surprising-alarming-impact-on-brain-function/ 
+
+Changes in the immune system explain why belly fat is bad for thinking, suggests a new study (n=4,431), which have found for the first time that people mostly in their 40s and 50s who had higher amounts of fat in their mid-section had worse fluid intelligence, linked to changes in white blood cells. (Dec 2019) https://fshn.hs.iastate.edu/news/2019/12/16/changes-in-the-immune-system-explain-why-belly-fat-is-bad-for-thinking/ 
+
+Obesity is Associated with Reduced Plasticity of the Human Motor Cortex (Aug 2020, n=30) https://medicalxpress.com/news/2020-09-world-links-obesity-brain-plasticity.html 
+
+Obesity Impairs Short-Term and Working Memory through Gut Microbial Metabolism of Aromatic Amino Acids (Oct 2020) https://www.cell.com/cell-metabolism/fulltext/S1550-4131(20)30480-0 
+
+Obesity is associated with reduced cerebral blood flow – modified by physical activity (Apr 2021, n=495) https://www.sciencedirect.com/science/article/pii/S0197458021001238 
+
+Visceral and Subcutaneous Abdominal Fat Predict Brain Volume Loss at Midlife in 10,001 Individuals (2023) https://www.aginganddisease.org/EN/10.14336/AD.2023.0820 - Study finds abdominal body fat linked to brain shrinkage, possible dementia https://www.pacificneuroscienceinstitute.org/blog/neuroscience-research/study-finds-abdominal-body-fat-linked-to-brain-shrinkage-possible-dementia/ 
+
+
+
+## Fat but fit:
+
+Excess body weight linked with worse heart health even in people who exercise (2021, N=527,662) https://www.sciencedaily.com/releases/2021/01/210121210500.htm Joint association of physical activity and body mass index with cardiovascular risk: a nationwide population-based cross-sectional study.
+
+'Fat but fit' are at increased risk of heart disease (2017, N=520,000) https://www.imperial.ac.uk/news/181111/fat-increased-risk-heart-disease/ Separate and combined associations of obesity and metabolic health with coronary heart disease: a pan-European case-cohort analysis.
+
+Fat and Fit is a Myth (2018, N=11,687) https://www.einsteinmed.edu/research-briefs/1471/fat-and-fit-is-a-myth/ Muscle mass, BMI, and mortality among adults in the United States: A population-based cohort study.
+
+
+
+
+
 &#x200B;
+
