@@ -956,8 +956,7 @@ Reddit permanently bans account of user advocating Lemmy migration, and bans r/L
 * https://web.archive.org/web/20230607010020/https://lemmy.ml/post/1152281 - https://archive.ph/muM1C 
 * https://old.reddit.com/r/RedditAlternatives/comments/142o19u/reddit_permanently_bans_account_of_user/ 
 * https://www.videogamer.com/news/reddit-ban-subreddit-user-for-alternative-platforms/ 
-They only unbanned him because of the bad publicity:
-* https://web.archive.org/web/20230607214425/https://old.reddit.com/r/RedditAlternatives/comments/14316ai/the_guy_that_got_permanently_suspended_for/ - https://archive.ph/hyOa6 
+* They only unbanned him because of the bad publicity: https://web.archive.org/web/20230607214425/https://old.reddit.com/r/RedditAlternatives/comments/14316ai/the_guy_that_got_permanently_suspended_for/ - https://archive.ph/hyOa6 
 
 Banned /r/KbinMigration: https://web.archive.org/web/20230610072804/https://old.reddit.com/r/KbinMigration - https://web.archive.org/web/20230612051407/https://old.reddit.com/r/KbinMigration/comments/146unlm/the_sub_is_finally_back_up/ 
 
