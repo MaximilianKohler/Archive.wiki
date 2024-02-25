@@ -5,14 +5,17 @@
 
 ## Table of Contents:
 
-* [[General|https://github.com/MaximilianKohler/Archive/wiki/Reddit#General]]
-* [[Reddit's promises & reneging|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddits-promises--reneging]]
-* [[Subreddit bans & quarantines|https://github.com/MaximilianKohler/Archive/wiki/Reddit#subreddit-bans--quarantines]]
-* [[Other problematic admin behavior|https://github.com/MaximilianKohler/Archive/wiki/Reddit#other-problematic-admin-behavior]]
-* [[Mod abuse - general|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse]]
-* [[Mod abuse - long list of examples|https://github.com/MaximilianKohler/Archive/wiki/Reddit#mod-abuse---long-list-of-examples]]
-* [[Astroturfing|https://github.com/MaximilianKohler/Archive/wiki/Reddit#astroturfing]]
-* [[Reddit Alternatives|https://github.com/MaximilianKohler/Archive/wiki/Reddit#reddit-alternatives]]
+<sup>_[How-to easily create a TOC](https://imthenachoman.github.io/nGitHubTOC/)_.</sup>
+
+* [General](#General)
+* [Reddit's promises & reneging](#reddits-promises--reneging)
+* [Subreddit bans & quarantines](#subreddit-bans--quarantines)
+* [Other problematic admin behavior](#other-problematic-admin-behavior)
+* [Mod abuse - general](#mod-abuse)
+* [Mod abuse - long list of examples](#mod-abuse---long-list-of-examples)
+* [Astroturfing](#astroturfing)
+* [Reddit Alternatives](#reddit-alternatives)
+
 
 
 
@@ -689,6 +692,16 @@ Permanently banned and muted from r/SandersForPresident for complaining about ha
 
 Permanently banned from /r/Ontario https://old.reddit.com/message/messages/15k6ke4 for questioning a "proof of /r/NoNewNormal brigading" https://archive.ph/KLHuY 
 
+
+&#x200B;
+
+/r/modcoord:
+
+This is supposed to be a sub where moderators organize to protest against Reddit during the [2023 sitewide mod protests](https://web.archive.org/web/20230612044608/https://old.reddit.com/r/AskHistorians/comments/142w159/askhistorians_and_uncertainty_surrounding_the/). 
+
+Reddit is so untrustworthy. r/modcoord thread purges all pro-fediverse comments, then r/redditalternatives removes the thread exposing it. https://web.archive.org/web/20240225011242/https://lemmy.world/post/10779347 - https://archive.fo/bzG9K 
+
+You all are learning how abusive u/ModeratorCodeofConduct is. Here's the interaction they had with the mods of r/banned before that sub was removed. That account pretending to be helpful only to be abusive is nothing new. Banning mods for no reason was happening long before the current protest. https://web.archive.org/web/20230624192619/https://old.reddit.com/r/ModCoord/comments/14hxiy3/you_all_are_learning_how_abusive_u/ - https://archive.ph/cthqK | /r/ModCoord mods removed the thread and banned the OP: https://archive.is/7W6cX 
 
 
 
