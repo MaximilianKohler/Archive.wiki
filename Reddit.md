@@ -966,7 +966,7 @@ User permanently banned https://archive.ph/ST01Q shortly after posting popular t
 
 Banned for 7 days for "harassment" for commenting "Stop forcefully removing mods without their consent" https://archive.ph/9oeMG - https://web.archive.org/web/20230805020121/https://old.reddit.com/r/ModCoord/comments/15i91xz/criticise_reddit_and_get_banned/ 
 
-Reddit is suspending accounts that edit all their comments in protest. Eg https://web.archive.org/web/20220711145519/https://old.reddit.com/user/snowiekitten - https://archive.ph/G9dtE 
+Reddit is suspending accounts that edit all their comments in protest. Eg https://archive.ph/G9dtE - https://archive.fo/MtARc - https://archive.is/VZ1K4 - https://archive.fo/2fZPe - https://archive.fo/FKErX - https://archive.fo/osB79
 
 
 
