@@ -14,6 +14,13 @@
 * [Mod abuse - general](#mod-abuse)
 * [Mod abuse - long list of examples](#mod-abuse---long-list-of-examples)
 * [Astroturfing](#astroturfing)
+  - [2023 mod protests](#2023-mod-protests)
+    - [More bots](#more-bots)
+* [2023 API changes and protests](#2023-api-changes-and-protests)
+  - [Apollo app dev](#apollo-app-dev)
+  - [Louis Rossmann](#louis-rossmann)
+  - [Reddit removes protesting mods](#reddit-removes-protesting-mods)
+  - [Other admin actions](#other-admin-actions)
 * [Reddit Alternatives](#reddit-alternatives)
 
 
@@ -133,6 +140,8 @@ Study says bans are effective and don't unleash quarantined communities onto the
 
 
 # Other problematic admin behavior:
+
+Reddit’s CEO edited comments that criticized him https://www.theverge.com/2016/11/23/13739026/reddit-ceo-steve-huffman-edit-comments 
 
 /u/AmitabhBakchod critically replies to admin comment, is banned 2 hours later. [/r/bestof] https://archive.fo/jbGMh - https://web.archive.org/web/20210831114244/https://old.reddit.com/r/undelete/comments/9c3g2y/662130279_uamitabhbakchod_critically_replies_to/ - https://archive.ph/wip/6E1FU 
 
@@ -769,6 +778,196 @@ At least 89 subs have been targeted by Russian propaganda. (2019): https://www.e
 Stormfront raiding reddit: https://web.archive.org/web/20210831122621/https://old.reddit.com/r/news/comments/4nw1ah/facebook_and_reddit_accused_of_censorship_after/d47fl85/?context=3 – https://archive.ph/wip/BbaBh - http://imgur.com/a/VQUgh 
 
 Not really astroturfing, but tactics used to control the narrative and shift blame: https://archive.vn/EnucL 
+
+
+## 2023 mod protests:
+
+/u/NotMyFirstTimeDude and /u/Fluffy-Dimension9010 are 2-day old accounts that commented in /r/modsupport in favor of the admins. They're a mod of no subs https://archive.ph/mIHJf - https://archive.is/zD5gs which means their comments automatically get removed from /r/modsupport. So it's either an admin account or the admin manually approved their comments. https://archive.ph/e0fXP#selection-20505.10-20509.0 
+
+Another user comments on more widespread astroturfing in favor of the admins, from new accounts: https://archive.ph/hgPtH#selection-6797.264-6797.265 - r/RedditAlternatives/comments/14ab2ku
+
+"We're seeing massive astroturfing going on everywhere" https://web.archive.org/web/20230619005238/https://old.reddit.com/r/RedditAlternatives/comments/14chd8q/rmodcoord_is_now_restrictedsubreddits_are_still/ 
+
+This is an astroturf account, new user low comment posting the same comment over and over and over and over again. This is part of a deliberate site-wide effort to paint this as a "user vs mod" issue rather than the issue of "admins vs users" which is what it really is. https://web.archive.org/web/20230621234904/https://old.reddit.com/r/undelete/comments/14eraf7/reddit_has_started_to_remove_mods_wholesale_from/ - /u/Straight_Pudding_632 page not found https://archive.ph/mVqIl | Their comments: https://archive.ph/X12fk - https://archive.ph/BwGR3 
+
+* This is why I don't trust anything on reddit. A r/modcoord thread full of anti-fediverse comments, and all of my pro-fediverse comments are removed and the mods won't answer why. https://web.archive.org/web/20240111205116/https://old.reddit.com/r/RedditAlternatives/comments/193iuf1/this_is_why_i_dont_trust_anything_on_reddit_a/ - https://archive.ph/peErm - https://archive.ph/wvv27 
+* Deleted content of post https://archive.ph/cV8X6 
+* Removed comments https://web.archive.org/web/20240111211111/https://www.reveddit.com/y/briangutaccess/ 
+* https://web.archive.org/web/20240111205609/https://old.reddit.com/user/briangutaccess - https://archive.ph/AeXdU 
+
+
+
+Reddit CEO seeks to end site protest by allowing users to vote out moderators (and of course Reddit will just use bots to sway the votes):
+
+* https://web.archive.org/web/20230616213722/https://old.reddit.com/r/RedditAlternatives/comments/14au912/reddit_ceo_seeks_to_end_site_protest_by_allowing/ 
+* https://web.archive.org/web/20230616184807/https://old.reddit.com/r/ModSupport/comments/14ai5pt/could_an_admin_clarify_spezs_recent_comments_he/ 
+
+Massive bot network activated during the protests: 
+
+* https://web.archive.org/web/20230616030112/https://old.reddit.com/r/ModSupport/comments/14a6pfg/over_1500_chatgpt_bot_accounts_banned_during_the/
+* https://web.archive.org/web/20230616220154/https://old.reddit.com/r/ModSupport/comments/14a61cq/chatgpt_bots_in_the_comments_are_out_of_control/
+
+"ChatGPT bots are running rampant and almost always spreading pro-admin statements about this protest that are clearly written by ChatGPT." https://web.archive.org/web/20230626231507/https://old.reddit.com/r/ModCoord/comments/14jm3ut/several_communities_have_surfaced_an_open_letter/ - https://archive.fo/W2tve#selection-5421.7-5423.1
+
+This sub seems like it’s getting brigaded by Reddit employee alt accounts. https://web.archive.org/web/20230702050239/https://old.reddit.com/r/apolloapp/comments/14o376e/this_sub_seems_like_its_getting_brigaded_by/ - https://archive.ph/9bcYC 
+
+Reddit makes r/programming private after top post exposed chatgpt astroturfing:
+
+* https://archive.ph/e4OsN#selection-16049.11-16049.12 
+* https://news.ycombinator.com/item?id=36361247 
+* https://web.archive.org/web/20230612074029/https://old.reddit.com/r/programming/
+* https://web.archive.org/web/20230611210834/https://old.reddit.com/r/programming/comments/146wn9s/meta_who_is_astroturfing_rprogramming_and_why/ 
+* https://archive.ph/kDKM8 
+* https://web.archive.org/web/20230612080526/https://i.imgur.com/4e9jO7P.jpg 
+
+
+### More bots:
+
+* https://web.archive.org/web/20230704080112/https://old.reddit.com/r/ModSupport/comments/14pqrsk/my_sub_is_being_targeted_by_thousanda_of_spambots/ - https://archive.ph/WlJ6N
+* https://web.archive.org/web/20230704080544/https://old.reddit.com/r/ModSupport/comments/14pkvjt/hello_my_sub_is_being_bombarded_by_spammers/ - https://archive.ph/XNQwn 
+
+Worldnews:
+
+* https://web.archive.org/web/20230611222119/https://old.reddit.com/r/worldnews/comments/146jx02/rworldnews_live_thread_russian_invasion_of/jnu1fe7/ - https://archive.ph/CZwu1
+* https://web.archive.org/web/20230704080215/https://old.reddit.com/r/worldnews/comments/14kz36b/rworldnews_live_thread_russian_invasion_of/jpx72zh/ - https://archive.ph/MNxJP 
+* https://web.archive.org/web/20230704080406/https://old.reddit.com/r/worldnews/comments/14goa5g/rworldnews_live_thread_russian_invasion_of/jpakcyq/ - https://archive.ph/7l2Tl 
+
+Friends, we are far beyond drowning in bots. Please help. I do not care about any reply unless it comes from an admin. https://web.archive.org/web/20230720185227/https://old.reddit.com/r/ModSupport/comments/154bp7n/friends_we_are_far_beyond_drowning_in_bots_please/ - https://archive.ph/wzPTG 
+
+
+
+BotDefense is wrapping up operations https://web.archive.org/web/20230706103022/https://old.reddit.com/r/ModCoord/comments/14rkdpl/botdefense_is_wrapping_up_operations/ - https://archive.ph/uVomW 
+
+A whole host of bots have appeared after the demise of BotDefense and others https://web.archive.org/web/20230722225433/https://old.reddit.com/r/ModSupport/comments/156sig4/some_of_the_new_bots/ 
+
+
+
+
+
+&#x200B;
+
+# 2023 API changes and protests
+
+I left out many links covering the protests to try to keep this section short.
+
+* Reddit’s API updates: all the news about changes that have infuriated Redditors https://www.theverge.com/2023/6/8/23754780/reddit-api-updates-changes-news-announcements 
+* 2023 Reddit API Pricing Blackout https://knowyourmeme.com/memes/events/2023-reddit-api-pricing-blackout
+* CEO doubles down on Apollo attack https://techcrunch.com/2023/06/09/reddit-ceo-doubles-down-on-attack-on-apollo-developer-in-drama-filled-ama/
+* Major Reddit communities will go dark  https://www.theverge.com/2023/6/5/23749188/reddit-subreddit-private-protest-api-changes-apollo-charges
+* The Reddit App War Is Getting Messy https://www.wired.com/story/the-reddit-app-war-is-getting-messy/ 
+
+AskHistorians on why the blackout due to lack of API access https://web.archive.org/web/20230612044608/https://old.reddit.com/r/AskHistorians/comments/142w159/askhistorians_and_uncertainty_surrounding_the/ - https://archive.fo/Byr9H 
+
+AskHistorians will go private https://web.archive.org/web/20230612032844/https://old.reddit.com/r/AskHistorians/comments/146xzgk/meta_tomorrow_askhistorians_will_go_private/ - https://archive.fo/ky8Uf 
+
+Several communities have surfaced an open letter to Reddit. + list of problems with reddit - "itemized list of things I'm specifically upset about" https://web.archive.org/web/20230626231507/https://old.reddit.com/r/ModCoord/comments/14jm3ut/several_communities_have_surfaced_an_open_letter/ - https://archive.fo/W2tve#selection-5421.7-5423.1 
+
+Reddit responds: Addressing the community about changes to our API https://web.archive.org/web/20230609212035/https://old.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/ - https://archive.ph/NxV6x 
+
+"We’ll continue to be profit-driven until profits arrive" https://web.archive.org/web/20230609221913/https://old.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/jnkd09c/ 
+
+
+
+## Apollo app dev:
+
+Reddit blatantly publicly lying about Apollo app dev threatening them: https://web.archive.org/web/20230608190548/https://old.reddit.com/r/apolloapp/comments/144f6xm/apollo_will_close_down_on_june_30th_reddits/ - https://archive.ph/kFCWl 
+
+Apollo app dev: "I want to address Reddit's continued, provably false statements" https://web.archive.org/web/20230619212136/https://old.reddit.com/r/apolloapp/comments/14dkqrw/i_want_to_debunk_reddits_claims_and_talk_about/ 
+
+Lots of dishonesty in their AMA comments: https://web.archive.org/web/20240108184054/https://old.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/ - https://archive.fo/b9LsX 
+
+Reddit CEO doubles down on attack on Apollo developer in drama-filled AMA https://web.archive.org/web/20230610010443/https://old.reddit.com/r/technology/comments/145hyey/reddit_ceo_doubles_down_on_attack_on_apollo/ "All the replies were copy-pasted legal/PR speak. Nothing was genuine. He got caught copy-pasting answers from a pre-written Q/A script by accidentally including the "A:" in his reply. As soon as he was called out on it, he attempted to destroy the evidence." https://archive.fo/aSzi5#selection-2959.1-2965.1 
+
+
+**Reaction**:
+
+/r/videos: "it has become clear that Reddit doesn’t intend to act in good faith" https://web.archive.org/web/20230610233702/https://old.reddit.com/r/videos/comments/145vns0/the_future_of_rvideos/ 
+
+"There is not one reason why we should seriously listen to a single word from this chronic liar" https://archive.ph/6f3Iq#selection-8963.12-8967.0 
+
+"They have also outright lied and failed to deliver on many things regarding the health of the site, such as custom CSS for “New reddit” or allowing the very protest we are discussing but then threatening subreddits to re-open anyway" https://web.archive.org/web/20230619224547/https://old.reddit.com/r/GlobalOffensive/comments/14dirg6/welcome_back/ 
+
+
+
+## Louis Rossmann:
+
+* A word on reddit, blackouts, & effective protesting https://www.youtube.com/watch?v=U06rCBIKM5M 
+* Reddit is killing their brand in the worst possible way https://www.youtube.com/watch?v=JqL-G3GFqRU 
+* Reddit forcibly breaks strike; this is an UNINVESTABLE company! https://www.youtube.com/watch?v=JPLbnNDjo5Y
+* Reddit CEO calls unpaid moderators' concerns "noise" - time to send a message he won't forget. https://www.youtube.com/watch?v=ZOm_UKGyrZg
+* Reddit CEO learns going to war with the internet is a LOSING battle https://www.youtube.com/watch?v=Cb458PRJ43s
+* What pisses me off about the failed Reddit protest... https://www.youtube.com/watch?v=VYij7Ic5p8k 
+* Redditor's reaction demonstrates a LOSING, selfish mentality - this is not how you win in life! https://www.youtube.com/watch?v=RqUiVkDeGk8
+
+
+
+## Reddit removes protesting mods:
+
+Reddit Threatens to Remove Moderators From Subreddits Continuing Apollo-Related Blackouts https://www.macrumors.com/2023/06/15/reddit-threatens-to-remove-subreddit-moderators/
+
+Reddit will remove mods of private communities unless they reopen https://www.theverge.com/2023/6/29/23778997/reddit-remove-mods-private-communities-unless-reopen
+
+"Mods will be removed one way or another: Spez responds. For the longest time, moderators on reddit have been assured that they are free to manage and run their communities as they see fit" https://web.archive.org/web/20230617181550/https://old.reddit.com/r/ModCoord/comments/14ahqjo/mods_will_be_removed_one_way_or_another_spez/ 
+
+Here’s the note Reddit sent to moderators threatening them if they don’t reopen https://www.theverge.com/2023/6/16/23763538/reddit-blackout-api-protest-mod-replacement-threat
+
+We are getting vague threats https://web.archive.org/web/20230621010705/https://old.reddit.com/r/ModSupport/comments/14esjby/we_are_getting_vague_threats/ 
+
+"Many subreddits won’t even allow mention of the blackout, or reddits actions, presumably due to fear of having their community stolen from them" https://web.archive.org/web/20230619001039/https://old.reddit.com/r/ModSupport/comments/14crmzu/huffmans_threat_to_remove_mod_teams_that_dont/ - https://archive.ph/A4JIQ 
+
+Reddit goes nuclear https://www.pcmag.com/news/reddit-goes-nuclear-removes-moderators-of-subreddits-that-continued-to 
+
+Entire subs are being deplatformed of their mods. The sub was open, moderated, and active. The things you b*stards asked from us. https://web.archive.org/web/20230621040914/https://old.reddit.com/r/ModSupport/comments/14eqom8/entire_subs_are_being_deplatformed_of_their_mods/ 
+
+Admins have taken over r/AdviceAnimals, re-opened the sub to the public, bans any mention of it. https://knowyourmeme.com/news/reddit-admins-accused-of-taking-over-reopening-radviceanimals-amidst-subreddit-protest-blackouts
+
+/r/malefashionadvice: Reddit takes over one of the biggest protesting subreddits https://www.theverge.com/2023/7/20/23802370/reddit-over-reopens-subreddit-protest-male-fashion-advice 
+
+/r/bestof: 
+
+* Held out for a long time with daily scheduled posts. Then the admins suspended /u/GodOfAtheism and forced the sub back to normal: https://web.archive.org/web/20231106174356/https://old.reddit.com/r/bestof/ - https://archive.ph/yydY3 
+* https://web.archive.org/web/20231107072437/https://old.reddit.com/r/bestof/comments/17p3qc2/child_psychiatrist_udigitlnoize_breaks_down_adhd/ - https://archive.ph/9dCD3 
+* Suspended /u/GodOfAtheism: https://archive.ph/V7ZP7 - for bogus reason https://imgur.com/a/Q3DRoyO 
+
+[Incomplete] lists of whole mod teams removed by reddit for protesting:
+
+* https://web.archive.org/web/20240225014913/https://old.reddit.com/r/ModCoord/comments/155sl7f/rcanning_mods_have_officially_been_sacked/jszcqwd/ - https://archive.fo/67JXR 
+* https://web.archive.org/web/20240225014944/https://old.reddit.com/r/ModCoord/comments/14eyx90/comprehensive_list_of_all_subs_with_mod_teams/ - https://archive.ph/DKYnI 
+* https://web.archive.org/web/20230706102815/https://old.reddit.com/r/ModCoord/comments/14rm619/mods_removed_from_subs_that_stayed_private/ - https://archive.ph/piimJ - https://archive.fo/tLy8L 
+
+
+
+
+## Other admin actions:
+
+Admins have started removing posts insulting Spez and all comments containing "F--- Spez" are now being filtered https://web.archive.org/web/20230621233502/https://old.reddit.com/r/SubredditDrama/comments/14fi8d4/admins_have_started_removing_posts_insulting_spez/ 
+
+The admins in charge of demodded subreddits are mass-removing images of Huffman previously shared on them https://web.archive.org/web/20230622002712/https://old.reddit.com/r/ModCoord/comments/14fafpp/the_admins_in_charge_of_demodded_subreddits_are/ - https://archive.ph/Z0DWb 
+
+Forbid making subs NSFW: https://web.archive.org/web/20230622002915/https://old.reddit.com/r/ModCoord/comments/14fdn2l/public_statement_from_modcodeofconduct_that/ - https://archive.ph/TDgrM 
+
+Excerpt from a post from r/doctorwho's mod team. The admins shouldn't be allowed to do this kind of shit https://archive.ph/7Ki9X - https://web.archive.org/web/20230624193713/https://old.reddit.com/r/ModCoord/comments/14he9k5/excerpt_from_a_post_from_rdoctorwhos_mod_team_the/ - mod team receiving threats & harassment from trolls. <br>
+https://web.archive.org/web/20230624193755/https://old.reddit.com/r/doctorwho/comments/14hdd0i/the_past_week_and_a_request_for_all_of_you_to/ - https://archive.ph/Nl6KO 
+
+Why did you approve rape and death threats? https://archive.li/8S5FP - removed https://web.archive.org/web/20230717163812/https://old.reddit.com/r/ModSupport/comments/151obxs/why_did_you_approve_rape_and_death_threats/ but comments list many other instances of reddit allowing abuse towards mods. 
+
+Reddit permanently bans account of user advocating Lemmy migration, and bans r/LemmyMigration:
+
+* https://web.archive.org/web/20230607010020/https://lemmy.ml/post/1152281 - https://archive.ph/muM1C 
+* https://old.reddit.com/r/RedditAlternatives/comments/142o19u/reddit_permanently_bans_account_of_user/ 
+* https://www.videogamer.com/news/reddit-ban-subreddit-user-for-alternative-platforms/ 
+They only unbanned him because of the bad publicity:
+* https://web.archive.org/web/20230607214425/https://old.reddit.com/r/RedditAlternatives/comments/14316ai/the_guy_that_got_permanently_suspended_for/ - https://archive.ph/hyOa6 
+
+Banned /r/KbinMigration: https://web.archive.org/web/20230610072804/https://old.reddit.com/r/KbinMigration - https://web.archive.org/web/20230612051407/https://old.reddit.com/r/KbinMigration/comments/146unlm/the_sub_is_finally_back_up/ 
+
+My Reddit account was banned after adding my subs to the protest https://news.ycombinator.com/item?id=36192312 
+
+User permanently banned https://archive.ph/ST01Q shortly after posting popular thread encouraging people to move to a reddit alternative: https://web.archive.org/web/20230609152615/https://old.reddit.com/r/apolloapp/comments/13yaytk/people_need_to_start_taking_rredditalternatives/ - https://archive.ph/y3Glz 
+
+Banned for 7 days for "harassment" for commenting "Stop forcefully removing mods without their consent" https://archive.ph/9oeMG - https://web.archive.org/web/20230805020121/https://old.reddit.com/r/ModCoord/comments/15i91xz/criticise_reddit_and_get_banned/ 
+
+Reddit is suspending accounts that edit all their comments in protest. Eg https://web.archive.org/web/20220711145519/https://old.reddit.com/user/snowiekitten - https://archive.ph/G9dtE 
 
 
 
