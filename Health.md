@@ -116,6 +116,8 @@ Obesity, Early Life Gut Microbiota, and Antibiotics (review, 2021) https://www.m
 
 ## Obesity and brain function:
 
+Higher Abdominal Fat Associated with Cognitive Decline. Association between abdominal adiposity and cognitive decline in older adults: a 10-year community-based study (Mar 2024, n=873) https://www.lifespan.io/news/higher-abdominal-fat-associated-with-cognitive-decline/
+
 Scientists have shown that physical fitness is associated with better brain structure and brain functioning in young adults. Increasing fitness levels may lead to improved cognitive ability, such as memory and problem solving, as well as improved structural changes in the brain. (Sep 2019) https://www.eurekalert.org/pub_releases/2019-09/econ-tfa090919.php. White matter microstructure mediates the association between physical fitness and cognition in healthy, young adults. 
 
 Adolescents with high levels of physical activity perform better in school over two academic years https://www.jyu.fi/en/current/archive/2019/09/adolescents-with-high-levels-of-physical-activity-perform-better-in-school-over-two-academic-years. Longitudinal associations of physical activity and pubertal development with academic achievement in adolescents (Jul 2019). 
