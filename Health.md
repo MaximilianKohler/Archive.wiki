@@ -73,6 +73,8 @@ Microbiome: https://humanmicrobiome.info/obesity/
 
 Nationwide obesity rates have more than tripled since the 1960s. https://usafacts.org/articles/obesity-rate-nearly-triples-united-states-over-last-50-years/
 
+More than one billion people around the world are now suffering from obesity with the number having more than quadrupled since 1990 (Mar 2024) https://medicalxpress.com/news/2024-03-billion-afflicted-obesity-lancet.html
+
 Review, 2018: Microbiome dynamics in obesity https://www.science.org/doi/full/10.1126/science.aav6870 "The prevalence of obesity has increased at an astounding rate over the past decades. More than 44% of the global population is estimated to be overweight, and more than 300 million individuals are affected by morbid adiposity"
 
 Overweight and obesity is associated with increased risk of all cause mortality:<br>
