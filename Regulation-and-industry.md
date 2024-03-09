@@ -269,6 +269,10 @@ Precancerous growths in 40% of rats. Is added to skim milk: https://archive.fo/D
 
 # Plastic:
 
+The Minderoo-Monaco Commission on Plastics and Human Health https://annalsofglobalhealth.org/articles/10.5334/aogh.4056 "It is now clear that plastics are also responsible for significant harms to human health, the economy, and the earth’s environment"
+
+Landmark study links microplastics to serious health problems. (Mar 2024, n=304) https://www.nature.com/articles/d41586-024-00650-3 Microplastics and Nanoplastics in Atheromas and Cardiovascular Events.
+
 Problems with plastic; toxicity, pollution. The Recycling Scam. The promotion of recycling has proven particularly useful to the industry in shifting responsibility for the waste to consumers, but much of what is “recycled” ends up in landfills or incinerators, and we’re well past the point where anything short of limiting production will alleviate the problem. (Jul 2019) https://theintercept.com/2019/07/20/plastics-industry-plastic-recycling/ 
 
 Sperm counts are on the decline – could plastics be to blame? A recent study that tested both men and dogs added to concerns that chemicals in the environment are damaging the quality and quantity of sperm (May 2019) https://www.theguardian.com/us-news/2019/may/24/toxic-america-sperm-counts-plastics-research 
