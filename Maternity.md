@@ -364,6 +364,8 @@ Immunological Tolerance, Pregnancy, and Preeclampsia: The Roles of Semen Microbe
 
 # Health and diet:
 
+Obesity and the microbiome: https://humanmicrobiome.info/maternity/#obesity
+
 Healthy diet and exercise during pregnancy could lead to healthier children: New research shows improving the lifestyle of women with obesity during pregnancy could mean long-term cardiovascular benefits for their children (Sep 2020) https://www.kcl.ac.uk/news/healthy-diet-exercise-pregnancy-lead-to-healthier-children
 
 African refugee women have healthier pregnancies than U.S. women. The likely reason? An unhealthy U.S. culture (Mar 2019): http://www.buffalo.edu/news/releases/2019/03/021.html 
