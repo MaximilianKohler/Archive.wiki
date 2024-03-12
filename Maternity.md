@@ -153,7 +153,7 @@ Review, 2019: "Variations in human milk (HM) immune and microbial composition ma
 
 https://en.wikipedia.org/wiki/Breastfeeding#Health_effects 
 
-Microbiota-related benefits: https://archive.fo/wQrGJ - http://HumanMicrobiome.info/Maternity 
+Microbiota-related benefits: https://archive.fo/wQrGJ - https://HumanMicrobiome.info/Maternity 
 
 2008 Large Randomized Trial concludes "strong evidence that prolonged and exclusive breastfeeding improves children's cognitive development": https://jamanetwork.com/journals/jamapsychiatry/fullarticle/482695 
 
@@ -304,7 +304,7 @@ Antibiotics for c-section births are just as effective when given after the umbi
 
 
 
-See http://HumanMicrobiome.info/Maternity for more on c-sections. 
+See https://HumanMicrobiome.info/Maternity for more on c-sections. 
 
 
 
@@ -431,7 +431,7 @@ A retrospective comparison of water birth and conventional vaginal birth among w
 
 Everything related to the impact of microbes - Allergy & asthma, Antibiotics, Breastfeeding, C-section vs Vaginal birth, Vaginal Seeding, Diet, Obesity, Probiotics, Vaginal Microbiome.
 
-The health, diet, and genetics of the parents, along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child: http://HumanMicrobiome.info/Maternity
+The health, diet, and genetics of the parents, along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child: https://HumanMicrobiome.info/Maternity
 
 
 ## GBS (Group-B Strep):
