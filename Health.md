@@ -44,6 +44,8 @@ The incidence of urinary stone disease (USD) has increased four-fold in 50 years
 
 Dramatic rise in cancer in people under 50 (Sep 2022) https://news.harvard.edu/gazette/story/2022/09/researchers-report-dramatic-rise-in-early-onset-cancers/
 
+'Very Concerning' Neurological Study Finds Disorders Increasing Worldwide (Mar 2024) https://www.newsweek.com/neurological-disorders-common-worldwide-health-1878910 Global, regional, and national burden of disorders affecting the nervous system, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021.
+
 An analysis of some 730,000 IQ test results by researchers from the Ragnar Frisch Centre for Economic Research in Norway reveals the Flynn effect hit its peak for people born during the mid-1970s, and has significantly declined ever since [[1](https://www.sciencealert.com/iq-scores-falling-in-worrying-reversal-20th-century-intelligence-boom-flynn-effect-intelligence)][[2](https://www.pnas.org/content/115/26/6674)]. 
 
 
