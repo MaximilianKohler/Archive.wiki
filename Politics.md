@@ -46,7 +46,9 @@ Religious fundamentalists and dogmatic individuals are more likely to believe fa
 
 &#x200B;
 
-Study predicts political beliefs with 83% accuracy using brain scans: http://old.reddit.com/r/science/comments/18n7of/study_predicts_political_beliefs_with_83_percent/ 
+Facial recognition technology can accurately "read" a person's political affiliation just by looking at their face https://gizmodo.com/ai-can-tell-your-political-affiliation-just-by-looking-1851430714 - https://awspntest.apa.org/fulltext/2024-65164-001.html
+
+Study predicts political beliefs with 83% accuracy using brain scans: https://www.smithsonianmag.com/science-nature/study-predicts-political-beliefs-with-83-percent-accuracy-17536124/ - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052970 
 
 Brain scans of people taken while they performed various tasks – and even did nothing – accurately predicted whether they were politically conservative or liberal, according to the largest study of its kind. (Jun 2022, n=174) https://news.osu.edu/brain-scans-remarkably-good-at-predicting-political-ideology/ Functional Connectivity Signatures of Political Ideology. 
 
@@ -54,7 +56,7 @@ Disgust response predicts left or right wing with 95% accuracy: http://www.newsc
 
 &#x200B;
 
-Public opinion has a near zero affect on policy/law, except for the top 10% income earners, who mostly get what they want: https://www.youtube.com/watch?v=5tu32CCA_Ig&feature=youtu.be 
+Public opinion has a near zero affect on policy/law, except for the top 10% income earners, who mostly get what they want: https://www.youtube.com/watch?v=5tu32CCA_Ig
 
 The wealthy turnout to vote at a rate of almost 99% while those making below $10,000 vote at a rate of 49%: http://www.vox.com/2014/10/24/7055091/class-and-turnout
 
