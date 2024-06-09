@@ -131,8 +131,6 @@ It may be safer to use whole foods, and source spices from trustworthy sources t
 
 # Breastfeeding:
 
-Buy breast milk: https://www.onlythebreast.com/ 
-
 The American Academy of Pediatrics recommends that infants be exclusively breastfed for about the first 6 months with continued breastfeeding alongside introduction of complementary foods for at least 1 year, but only 25% of US infants meet this goal https://www.cdc.gov/breastfeeding/data/reportcard.htm
 
 The American Academy of Pediatrics' publication also lists numerous health outcomes, for both the infant and mother, associated with breastfeeding: https://pediatrics.aappublications.org/content/129/3/e827 - "Given the documented short- and long-term medical and neurodevelopmental advantages of breastfeeding, infant nutrition should be considered a public health issue and not only a lifestyle choice"
