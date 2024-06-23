@@ -27,12 +27,12 @@ Full archive: https://docs.google.com/document/d/19vNGyPbHPtcaTbIM2z6vUMJxZZD8rk
 
 **Mice I've used:**
 
-a4tech 750bf, IE 1.1, 3.0, razer copperhead, diamondback 3g, DA, mx518, g5 or g500, Sidewinder, ikari optical (10th), xai, AM, FK, rival, avior 7000, G502, G102/203, G403, FK1, KPM, aurora, FM2015 (20th), DA 3.5g, DA 4g, HT-M Hati 3360, Model O. 
+a4tech 750bf, IE 1.1, 3.0, razer copperhead, diamondback 3g, DA, mx518, g5 or g500, Sidewinder, ikari optical (10th), xai, AM, FK, rival, avior 7000, G502, G102/203, G403, FK1, KPM, aurora, FM2015 (20th), DA 3.5g, DA 4g, HT-M Hati 3360, Model O, Viper v3 pro, DA v3. 
 
 Of the ones I've tested recently (sensor performance rank only):
  
 * 1.) MLT04, HT-M Hati 3360, G102/203, G403
-* 1.5) Model O. 
+* 1.5) Model O, Viper v3 pro, DA v3. 
 * 2.) FinalMouse 2015, DA4g
 * 3.) KPM, Aurora
 * 4.) 3366/g502, Avior/Naos 7k pre-firmware update that is said to have improved the mouse, but I had already returned mine so I couldn't test it.
