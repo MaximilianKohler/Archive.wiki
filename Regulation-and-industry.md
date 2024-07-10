@@ -58,7 +58,7 @@ Study finds that welders exposed to airborne manganese at estimated levels below
 ## My experiences:
 FDA publicly lies about "no illnesses regarding these products (Prescript-Assist probiotic) have been reported to date". (2018): https://archive.fo/Tg30u 
 
-FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019): https://archive.fo/KRy7n  
+FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019): https://forum.humanmicrobiome.info/threads/another-letter-to-the-nih-and-fda-cancer-patients-as-fmt-donors-if-you.59/
 
 
 
@@ -68,7 +68,7 @@ Post-Hurricane Harvey, NASA tried to fly a pollution-spotting plane over Houston
 
 
 ## FDA:
-Clinical Trial Transparency:The FDA Should and Can Do More (2017): https://law.yale.edu/system/files/area/center/ghjp/documents/kapczynski_kim_fda_blueprint_commentary.pdf 
+Clinical Trial Transparency: The FDA Should and Can Do More (2017): https://law.yale.edu/system/files/area/center/ghjp/documents/kapczynski_kim_fda_blueprint_commentary.pdf 
 
 FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019) https://forum.humanmicrobiome.info/threads/another-letter-to-the-nih-and-fda-cancer-patients-as-fmt-donors-if-you.59/
 
@@ -94,7 +94,7 @@ Majority of doctors who oversee FDA drug approval receive payments from companie
 
 Hidden conflicts? Pharma payments to FDA advisers after drug approvals spark ethical concerns (2018): https://www.sciencemag.org/news/2018/07/hidden-conflicts-pharma-payments-fda-advisers-after-drug-approvals-spark-ethical 
 
-As of 2017, 3/4th of the FDA budget (approximately $700 million) is funded by the pharmaceutical companies due to the Prescription Drug User Fee Act https://en.wikipedia.org/wiki/Food_and_Drug_Administration 
+As of 2017, 3/4th of the FDA budget (approximately $700 million) is funded by pharmaceutical companies due to the Prescription Drug User Fee Act https://www.forbes.com/sites/johnlamattina/2022/09/22/why-is-biopharma-paying-75-of-the-fdas-drug-division-budget/ - https://en.wikipedia.org/wiki/Food_and_Drug_Administration 
 
 95 percent of baby foods tested contain toxic metals (Oct 2019) https://www.nbcnews.com/health/kids-health/new-report-95-percent-baby-foods-tested-contain-toxic-metals-n1068306 For nearly 90 percent of the baby foods tested, the FDA has not issued guidance or set standards for the maximum safe limit of heavy metals, according to the report. "The FDA should be doing more," Brody said. "It's the FDA’s job to set rules that make food safe."
 
