@@ -70,7 +70,7 @@ Post-Hurricane Harvey, NASA tried to fly a pollution-spotting plane over Houston
 ## FDA:
 Clinical Trial Transparency:The FDA Should and Can Do More (2017): https://law.yale.edu/system/files/area/center/ghjp/documents/kapczynski_kim_fda_blueprint_commentary.pdf 
 
-FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019) https://archive.fo/KRy7n 
+FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019) https://forum.humanmicrobiome.info/threads/another-letter-to-the-nih-and-fda-cancer-patients-as-fmt-donors-if-you.59/
 
 Medtronic Pump recall: The Food and Drug Administration quietly took steps to keep critical information out of the public light. Hidden Reports Masked The Scope Of Widespread Harm From Faulty Heart Device (May 2019): https://archive.fo/oQnBj - https://khn.org/news/hidden-fda-database-medical-device-injuries-malfunctions/ 
 
@@ -101,6 +101,10 @@ As of 2017, 3/4th of the FDA budget (approximately $700 million) is funded by th
 "Congress, Wary of Tainted Chinese Drugs, Is Baffled by Lack of Oversight - Following major recalls of Chinese-manufactured medication that contained carcinogenic ingredients, lawmakers express alarm & disbelief at the FDA's inability to regulate foreign suppliers" (Oct 2019) https://www.newsweek.com/congress-spooked-tainted-chinese-drugs-eyeing-pharmaceutical-supply-chain-1468753 
 
 LASIK eye surgery should be taken off market, former FDA adviser says (Nov 2019) https://www.cbsnews.com/news/lasik-eye-surgery-retired-fda-adviser-says-procedure-should-be-taken-off-market/ "Essentially we ignored the data on vision distortions that persisted for years"
+
+A third member of a panel of outside advisers to the U.S. Food and Drug Administration has resigned in protest over the agency’s decision to approve Biogen Inc’s (BIIB.O) Alzheimer’s disease treatment despite the committee’s recommendation against doing so. (Jun 2021) https://www.reuters.com/world/us/third-member-us-fda-advisory-panel-resigns-over-alzheimers-drug-approval-2021-06-10/ 
+
+FDA allows addictive ‘gas station heroin’ supplement to be widely available in U.S. (Feb 2024) https://www.pbs.org/newshour/show/fda-warns-addictive-gas-station-heroin-supplement-widely-available-in-u-s 
 
 
 ## FAA: 
