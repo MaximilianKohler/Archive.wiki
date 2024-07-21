@@ -378,6 +378,8 @@ Unhealthy diet during pregnancy could be linked to ADHD (2016) https://www.kcl.a
 
 Processed foods may hold key to rise in autism. UCF researchers are now a step closer to showing the link between the food pregnant women consume and the effects on a fetus' developing brain. (June 2019, Propionic Acid) https://www.eurekalert.org/pub_releases/2019-06/uocf-pfm062019.php
 
+Study suggests prenatal diet may play a role in autism (2024) https://forum.humanmicrobiome.info/threads/study-suggests-prenatal-diet-may-play-a-role-in-autism-jul-2024-n-9600.498/ Healthy Prenatal Dietary Pattern and Offspring Autism.
+
 Moms’ Obesity in Pregnancy Is Linked to Lag in Sons’ Development and IQ (Dec 2019) https://www.mailman.columbia.edu/public-health-now/news/moms%E2%80%99-obesity-pregnancy-linked-lag-sons%E2%80%99-development-and-iq
 
 Excess weight among pregnant women may interfere with child's developing brain https://www.sciencedaily.com/releases/2020/08/200811120149.htm An examination of maternal prenatal BMI and human fetal brain development (Aug, 2020, n=109). 
