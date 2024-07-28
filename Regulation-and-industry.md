@@ -63,14 +63,20 @@ FMT donor quality, cancer patients as FMT donors, clinical trial oversight and e
 
 
 ## Corruption:
+
 Post-Hurricane Harvey, NASA tried to fly a pollution-spotting plane over Houston. The EPA said no. | The key decision-maker was Honeycutt, known for his energy industry-friendly views on toxic chemicals and pollutants. (Mar 2019) https://www.latimes.com/local/california/la-me-nasa-jet-epa-hurricane-harvey-20190305-story.html 
 
 
 
 ## FDA:
+
 Clinical Trial Transparency: The FDA Should and Can Do More (2017): https://law.yale.edu/system/files/area/center/ghjp/documents/kapczynski_kim_fda_blueprint_commentary.pdf 
 
 FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019) https://forum.humanmicrobiome.info/threads/another-letter-to-the-nih-and-fda-cancer-patients-as-fmt-donors-if-you.59/
+
+It’s Time to Break Up the FDA to Increase Food Safety https://www.mamavation.com/food/pfas-found-in-cooking-oils-non-toxic-guide.html#Its_Time_to_Break_Up_the_FDA_to_Increase_Food_Safety "Our scientific advisor Linda Birnbaum, who served as Director of the National Institute of Environmental Health Sciences and National Toxicology Program (NIEHS), [wrote an op-ed](https://www.ehn.org/fda-chemical-regulation-2657184101.html) about the FDA and how they have failed to protect consumers from chemical health risks, such as PFAS. She goes on to state how the FDA has refused to review additives and contaminants that are known to present long-term risks."
+
+It’s Time to Fix FDA by Breaking It Up. A new investigation about the agency’s failures underscores the need for a separate agency to keep our food safe. https://www.politico.com/news/magazine/2022/04/11/fix-fda-break-it-up-00024423 "Presently the running joke in Washington is the “F” is silent in “FDA” meaning they don’t really care much about food. They spend most of their time evaluating and regulating prescription drugs."
 
 Medtronic Pump recall: The Food and Drug Administration quietly took steps to keep critical information out of the public light. Hidden Reports Masked The Scope Of Widespread Harm From Faulty Heart Device (May 2019): https://archive.fo/oQnBj - https://khn.org/news/hidden-fda-database-medical-device-injuries-malfunctions/ 
 
