@@ -726,6 +726,9 @@ https://web.archive.org/web/20190428040941/https://old.reddit.com/r/videos/comme
 
 Disinformation on Reddit and How we Can Beat It Together - Smarter Every Day 232 (Mar 2020) https://web.archive.org/web/20210212054739/https://old.reddit.com/r/videos/comments/hn4vs7/disinformation_on_reddit_and_how_we_can_beat_it/ - https://archive.ph/TCEm3 - https://www.youtube.com/watch?v=soYkEqDp760 
 
+Pro-Putin Disinformation Warriors Take War of Aggression to Reddit. Reddit seems strangely indifferent to Russian disinformation groups. https://cepa.org/article/pro-putin-disinformation-warriors-take-war-of-aggression-to-reddit/ 
+
+
 Vote botting is easy: https://web.archive.org/web/20210831122139/https://old.reddit.com/r/undelete/comments/6ko7wl/reddit_admins_delete_subredditpost_after/ - https://archive.ph/wip/kbRlP - https://www.soar.sh/service/buy-reddit-upvotes/ 
 
 Reddit is Being Manipulated By Big Financial Services Companies: http://www.forbes.com/sites/jaymcgregor/2017/02/20/reddit-is-being-manipulated-by-big-financial-services-companies - https://archive.fo/muNt5 
