@@ -84,6 +84,8 @@ Medical Devices: Last Week Tonight with John Oliver (HBO) https://www.youtube.co
 
 FDA corruption: https://archive.fo/PdBtl – http://i.bnet.com/blogs/cert-fda-letter-to-the-president-4-2-09-and-trans-team-1-7-09.pdf 
 
+The FDA's top regulator for medical devices is married to a lawyer whose firm represents medical device companies. Ethics rules barred Dr. Jeffrey E. Shuren from working on matters involving clients of his wife’s law firm. But he did not always step aside. (Aug 2024) https://forum.humanmicrobiome.info/threads/the-fdas-top-regulator-for-medical-devices-is-married-to-a-lawyer-whos.550/
+
 Part 1: Bottle of Lies: How Poor FDA Oversight & Fraud in Generic Drug Industry Threaten Patients’ Health (May 2019): https://www.youtube.com/watch?v=lCrTuT5ywvI - see video description for more. https://www.democracynow.org/2019/5/20/bottle_of_lies_how_poor_fda 
 
 Part 2: Why Did the FDA Go Easy on Generic Drug Makers After Inspections Exposed Quality & Safety Concerns? (May 2019): https://www.youtube.com/watch?v=_g0HlA5xaMo - https://www.democracynow.org/2019/5/20/why_did_the_fda_go_easy 
