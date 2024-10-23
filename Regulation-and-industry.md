@@ -53,9 +53,13 @@ Guess who makes the "**generally recognized as safe**" determination? It’s not
 
 Study finds that welders exposed to airborne manganese at estimated levels below federal occupational safety standards exhibit neurological problems similar to Parkinson’s disease. The more they are exposed to manganese-containing welding fumes, the faster the workers’ signs and symptoms worsen. https://medicine.wustl.edu/news/low-levels-manganese-welding-fumes-cause-neurological-problems/
 
+You Won't Believe What We Found Hidden In This Ohio Town https://www.youtube.com/watch?v=J4tXtSFM5NE. More Perfect Union covers the lack of regulation surrounding fracking and the waste it produces.
+
+
 
 
 ## My experiences:
+
 FDA publicly lies about "no illnesses regarding these products (Prescript-Assist probiotic) have been reported to date". (2018): https://archive.fo/Tg30u 
 
 FMT donor quality, cancer patients as FMT donors, clinical trial oversight and enforcement of adverse event reporting (2019): https://forum.humanmicrobiome.info/threads/another-letter-to-the-nih-and-fda-cancer-patients-as-fmt-donors-if-you.59/
