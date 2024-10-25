@@ -73,6 +73,8 @@ No safe amount of alcohol during pregnancy (2019): https://neurosciencenews.com/
 
 **Age of mother**:
 
+More on the Human Microbiome wiki: https://humanmicrobiome.info/maternity/#age
+
 Autism risk is 18% higher for children born to teen moms than moms in their 20s, compared to 15% higher for children born to moms over 40 (2015): http://www.npr.org/sections/health-shots/2015/06/10/413205921/more-evidence-that-parents-ages-could-influence-autism-risk 
 
 Most previous research suggests that the older women are when they give birth, the greater the health risks are for their children. Childbearing at older ages is understood to increase the risk of negative pregnancy outcomes such as Down syndrome, as well as increase the risk that the children will develop Alzheimer's disease, hypertension, and diabetes later in life. A new study presents contrary evidence (2016): https://www.mpg.de/10411999/older-mothers-fitter-kids 
