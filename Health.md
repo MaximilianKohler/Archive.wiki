@@ -142,6 +142,8 @@ Obesity is associated with reduced cerebral blood flow – modified by physical 
 
 Visceral and Subcutaneous Abdominal Fat Predict Brain Volume Loss at Midlife in 10,001 Individuals (2023) https://www.aginganddisease.org/EN/10.14336/AD.2023.0820 - Study finds abdominal body fat linked to brain shrinkage, possible dementia https://www.pacificneuroscienceinstitute.org/blog/neuroscience-research/study-finds-abdominal-body-fat-linked-to-brain-shrinkage-possible-dementia/ 
 
+Higher body mass index is associated with reduced brain volume and increased damage to white matter (Mar 2024, n=1,074) https://forum.humanmicrobiome.info/threads/higher-body-mass-index-is-associated-with-smaller-brain-volume-mar-202.683/ Association between Body Mass Index and Brain Health in Adults: A 16-Year Population-Based Cohort and Mendelian Randomization Study.
+
 
 
 ## Fat but fit:
