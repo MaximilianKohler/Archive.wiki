@@ -18,6 +18,16 @@ This stuff is way out of date. My text files are much larger. Maybe when I get t
 
 # General:
 
+Facial recognition technology can accurately "read" a person's political affiliation just by looking at their face https://gizmodo.com/ai-can-tell-your-political-affiliation-just-by-looking-1851430714 - https://awspntest.apa.org/fulltext/2024-65164-001.html
+
+Study predicts political beliefs with 83% accuracy using brain scans: https://www.smithsonianmag.com/science-nature/study-predicts-political-beliefs-with-83-percent-accuracy-17536124/ - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052970 
+
+Brain scans of people taken while they performed various tasks – and even did nothing – accurately predicted whether they were politically conservative or liberal, according to the largest study of its kind. (Jun 2022, n=174) https://news.osu.edu/brain-scans-remarkably-good-at-predicting-political-ideology/ Functional Connectivity Signatures of Political Ideology. 
+
+Disgust response predicts left or right wing with 95% accuracy: http://www.newscientist.com/article/dn26481-left-or-rightwing-brains-disgust-response-tells-all.html 
+
+&#x200B;
+
 Bias; politics makes people lose their ability to do math: http://www.motherjones.com/politics/2013/09/new-study-politics-makes-you-innumerate 
 
 Bias; Study finds that when people don't like the political implications of the solution to a problem, they are more likely to deny the problem exists at all: http://today.duke.edu/2014/11/solutionaversion 
@@ -43,16 +53,6 @@ People who believe in conspiracy theories are also more likely to believe in pse
 Cognitive Ability and Vulnerability to Fake News: Researchers identify a major risk factor for pernicious effects of misinformation - people who scored low on a test of cognitive ability continued to be influenced by damaging information after they were explicitly told the information was false. https://www.scientificamerican.com/article/cognitive-ability-and-vulnerability-to-fake-news/ - (2017) https://www.sciencedirect.com/science/article/abs/pii/S0160289617301617
 
 Religious fundamentalists and dogmatic individuals are more likely to believe fake news, finds a new study, which suggests the inability to detect false information is related to a failure to be actively open-minded. https://www.psypost.org/2018/10/study-religious-fundamentalists-and-dogmatic-individuals-are-more-likely-to-believe-fake-news-52426
-
-&#x200B;
-
-Facial recognition technology can accurately "read" a person's political affiliation just by looking at their face https://gizmodo.com/ai-can-tell-your-political-affiliation-just-by-looking-1851430714 - https://awspntest.apa.org/fulltext/2024-65164-001.html
-
-Study predicts political beliefs with 83% accuracy using brain scans: https://www.smithsonianmag.com/science-nature/study-predicts-political-beliefs-with-83-percent-accuracy-17536124/ - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052970 
-
-Brain scans of people taken while they performed various tasks – and even did nothing – accurately predicted whether they were politically conservative or liberal, according to the largest study of its kind. (Jun 2022, n=174) https://news.osu.edu/brain-scans-remarkably-good-at-predicting-political-ideology/ Functional Connectivity Signatures of Political Ideology. 
-
-Disgust response predicts left or right wing with 95% accuracy: http://www.newscientist.com/article/dn26481-left-or-rightwing-brains-disgust-response-tells-all.html 
 
 &#x200B;
 
