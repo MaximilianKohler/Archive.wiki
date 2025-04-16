@@ -516,6 +516,7 @@ The IPBES report noted that 300-400 million tonnes of industrial waste, such as 
 
 Air pollution causes ‘huge’ reduction in intelligence, study reveals (2018): https://www.theguardian.com/environment/2018/aug/27/air-pollution-causes-huge-reduction-in-intelligence-study-reveals 
 
+Parkinson’s is a man-made disease - air pollution, industrial solvents, and pesticides. (Apr 2025) Parkinson’s Disease Is Predominantly an Environmental Disease https://forum.humanmicrobiome.info/threads/parkinsons-is-a-man-made-disease-air-pollution-industrial-solvents-and.973/
 
 Impact of air pollution on health may be far worse than thought, study suggests. Results chime with earlier review indicating almost every cell in the body may be affected by dirty air (Nov 2019, BMJ) https://www.theguardian.com/environment/2019/nov/27/impact-of-air-pollution-on-health-may-be-far-worse-than-thought-study-suggests 
 
