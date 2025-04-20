@@ -508,8 +508,9 @@ In 2014 dry turmeric roots that had been boiled and polished but not ground had 
 
 The IPBES report noted that 300-400 million tonnes of industrial waste, such as heavy metals, toxic sludge, and solvents are put into the ocean each year. Fertilizers leak into coastal ecosystems and have caused over 400 dead zones, areas in which even the simplest of marine life cannot survive. An estimated 250,000 tonnes of plastic are also in the ocean. About 33% of fish populations are being harvested at unsustainable levels. http://thehappyneuron.com/2019/06/05/the-6th-great-extinction/
 
+Global soil pollution by toxic metals threatens agriculture and human health (Apr 2025) https://forum.humanmicrobiome.info/threads/global-soil-pollution-by-toxic-metals-threatens-agriculture-and-human.983/
 
-
+Chemical pollution: A growing peril and potential catastrophic risk to humanity (May 2021) https://www.sciencedirect.com/science/article/pii/S0160412021002415 
 
 
 ## Air pollution: 
