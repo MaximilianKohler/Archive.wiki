@@ -18,13 +18,15 @@ This stuff is way out of date. My text files are much larger. Maybe when I get t
 
 # General:
 
-Facial recognition technology can accurately "read" a person's political affiliation just by looking at their face https://gizmodo.com/ai-can-tell-your-political-affiliation-just-by-looking-1851430714 - https://awspntest.apa.org/fulltext/2024-65164-001.html
+Study predicts political beliefs with 83% accuracy using brain scans (2013) https://www.smithsonianmag.com/science-nature/study-predicts-political-beliefs-with-83-percent-accuracy-17536124/ - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052970
 
-Study predicts political beliefs with 83% accuracy using brain scans: https://www.smithsonianmag.com/science-nature/study-predicts-political-beliefs-with-83-percent-accuracy-17536124/ - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052970 
+Disgust response predicts left or right wing with 95% accuracy (2014) http://www.newscientist.com/article/dn26481-left-or-rightwing-brains-disgust-response-tells-all.html 
+
+Facial recognition technology can expose political orientation from naturalistic facial images (2021, 72% accuracy) https://www.nature.com/articles/s41598-020-79310-1
 
 Brain scans of people taken while they performed various tasks – and even did nothing – accurately predicted whether they were politically conservative or liberal, according to the largest study of its kind. (Jun 2022, n=174) https://news.osu.edu/brain-scans-remarkably-good-at-predicting-political-ideology/ Functional Connectivity Signatures of Political Ideology. 
 
-Disgust response predicts left or right wing with 95% accuracy: http://www.newscientist.com/article/dn26481-left-or-rightwing-brains-disgust-response-tells-all.html 
+Facial recognition technology can accurately "read" a person's political affiliation just by looking at their face (2024) https://gizmodo.com/ai-can-tell-your-political-affiliation-just-by-looking-1851430714 - https://awspntest.apa.org/fulltext/2024-65164-001.html
 
 &#x200B;
 
