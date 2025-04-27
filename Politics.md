@@ -18,6 +18,8 @@ This stuff is way out of date. My text files are much larger. Maybe when I get t
 
 # General:
 
+_There are lots of studies relating political preferences to intelligence. I have not included them here in an attempt to keep this as neutral as possible. You can [contact me](https://michaelharrop.com/) directly for them._
+
 Study predicts political beliefs with 83% accuracy using brain scans (2013) https://www.smithsonianmag.com/science-nature/study-predicts-political-beliefs-with-83-percent-accuracy-17536124/ - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052970
 
 Disgust response predicts left or right wing with 95% accuracy (2014) http://www.newscientist.com/article/dn26481-left-or-rightwing-brains-disgust-response-tells-all.html 
