@@ -28,6 +28,10 @@ Brain scans of people taken while they performed various tasks – and even did 
 
 Facial recognition technology can accurately "read" a person's political affiliation just by looking at their face (2024) https://gizmodo.com/ai-can-tell-your-political-affiliation-just-by-looking-1851430714 - https://awspntest.apa.org/fulltext/2024-65164-001.html
 
+Authoritarian attitudes linked to altered brain anatomy. Authoritarianism and the brain: Structural MR correlates associated with polarized left- and right-wing ideology traits (2025) https://www.psypost.org/authoritarian-attitudes-linked-to-altered-brain-anatomy-neuroscientists-reveal/
+
+Pathogens and Politics: Further Evidence That Parasite Prevalence Predicts Authoritarianism (2013) https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0062275
+
 &#x200B;
 
 Bias; politics makes people lose their ability to do math: http://www.motherjones.com/politics/2013/09/new-study-politics-makes-you-innumerate 
