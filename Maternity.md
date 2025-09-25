@@ -366,6 +366,8 @@ Immunological Tolerance, Pregnancy, and Preeclampsia: The Roles of Semen Microbe
 
 Obesity and the microbiome: https://humanmicrobiome.info/maternity/#obesity
 
+A large-scale analysis involving over 3.6 million mother-child pairs shows maternal obesity before and during pregnancy nearly doubles the risk of autism in offspring and increases ADHD risk by up to 57% (Sep 2024) https://www.unisa.edu.au/media-centre/Releases/2024/obesity-in-mums-doubles-the-risk-of-autism-in-babies/
+
 Maternal obesity linked to children's heightened risk of infection-related hospitalizations (Jun 2025, 9540 children and 9037 mothers) https://www.news-medical.net/news/20250603/Maternal-obesity-linked-to-childrens-heightened-risk-of-infection-related-hospitalizations.aspx Association between maternal body mass index and hospital admissions for infection in offspring: longitudinal cohort study.
 
 Healthy diet and exercise during pregnancy could lead to healthier children: New research shows improving the lifestyle of women with obesity during pregnancy could mean long-term cardiovascular benefits for their children (Sep 2020) https://www.kcl.ac.uk/news/healthy-diet-exercise-pregnancy-lead-to-healthier-children
