@@ -96,7 +96,7 @@ The increasing use of plus-sized models in advertising campaigns may be contribu
 
 ## Maternal obesity:
 
-A large-scale analysis involving over 3.6 million mother-child pairs shows maternal obesity before and during pregnancy nearly doubles the risk of autism in offspring and increases ADHD risk by up to 57% (Sep 2024) https://www.unisa.edu.au/media-centre/Releases/2024/obesity-in-mums-doubles-the-risk-of-autism-in-babies/
+A large-scale analysis involving over 3.6 million mother-child pairs shows maternal obesity before and during pregnancy nearly doubles the risk of autism in offspring and increases ADHD risk by up to 57% (Sep 2024) https://forum.humanmicrobiome.info/threads/obesity-during-pregnancy-doubles-autism-risk-and-increases-adhd-risk-b.1176/
 
 Maternal obesity compromises babies' immune system at time of birth (2015): http://www.mdnewsdaily.com/articles/3253/20150518/maternal-obesity-compromises-babies-immune-system-at-time-of-birth.htm
 
