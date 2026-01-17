@@ -338,6 +338,8 @@ https://old.reddit.com/r/antinatalism/
 
 # Father:
 
+Tiny RNA molecules in sperm have big impact on baby health. Findings provide strong evidence for epigenetic inheritance of paternal environmental effects (Oct 2025) Epididymal dynamics and preimplantation roles of a sperm-enriched 5′ fragment of tRNA-valine https://forum.humanmicrobiome.info/threads/tiny-rna-molecules-in-sperm-have-big-impact-on-baby-health-findings-pr.1266/
+
 Paternal obesity is an independent risk factor for autism spectrum disorders (ASDs) in children (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006442. Parental Obesity and Risk of Autism Spectrum Disorder.
 
 Father's diet could affect the long-term health of his offspring (2018): https://medicalxpress.com/news/2018-08-father-diet-affect-long-term-health.html 
