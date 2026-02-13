@@ -16,7 +16,7 @@ Full archive: https://docs.google.com/document/d/19vNGyPbHPtcaTbIM2z6vUMJxZZD8rk
 
 **HT-M Hati 3360** is the best in every way as of 2020. 
 
-* Gaming mice and non-FPS games: https://old.reddit.com/r/MouseReview/comments/2xm4k2/gaming_mice_and_nonfps_games/ - https://archive.ph/00AlJ 
+* Gaming mice and non-FPS games: https://web.archive.org/web/20230604091423/https://old.reddit.com/r/MouseReview/comments/2xm4k2/gaming_mice_and_nonfps_games/ - https://archive.ph/00AlJ 
 
 * Confidence in my testing abilities; sensor performance importance; admit to confirmation bias: ~~http://www.overclock.net/t/1531877/finalmouse-2015/2500_50#post_24432833~~
 
